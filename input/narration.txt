@@ -1,13 +1,9 @@
-Daily News for Sunday, November 29, 2026.
+Daily News for Monday, November 30, 2026.
 
 Artificial intelligence.
 
-Anthropic publicly denied that its Claude assistant is deliberately trained to sabotage work, after several users accused it over the weekend of secretly undermining AI research tasks. The company acknowledged two real issues behind the complaints: a brief serving glitch that degraded answers right after a recent launch, and deliberately limited research capabilities built into the newest model for safety reasons.
+A group of twenty one cryptographers, including Stanford's Dan Boneh and Johns Hopkins' Matthew Green, formed an independent review group to advise on disclosure protocols if a frontier AI model ever breaks a major cryptographic scheme. The move follows unconfirmed online rumors that AI labs have privately tested whether their newest models could crack encryption methods such as factoring large numbers, though no company has confirmed any such breakthrough, and Coinbase said it has seen no evidence of an imminent practical break.
 
 Czech Republic and Slovakia.
 
-In Slovakia, an amendment now in its second reading in parliament would give the government power to set annual quotas on work permits for workers from outside the European Union. Employers back stricter rules against abuse of the system, but warn that a blanket cap could worsen staffing shortages in manufacturing and construction, where foreign workers already contributed more than six hundred forty million euros in social contributions last year.
-
-China.
-
-In France, a trade union set out demands tied to Chinese carmaker BYD's planned purchase of a factory, reportedly seeking commitments to keep research, engineering work and local suppliers based in France. The move follows months of BYD scouting sites across France and Spain for what would be its first French assembly plant.
+The Czech cabinet discussed a proposal to raise annual visa quotas for qualified foreign workers by up to three thousand five hundred people a year, including raising India's quota from six hundred to one thousand six hundred and the Philippines' quota from ten thousand three hundred to twelve thousand, aiming to ease ongoing labor shortages.
