@@ -1,9 +1,41 @@
-Daily News for Monday, November 30, 2026.
+Daily News for Tuesday, December 1, 2026.
 
 Artificial intelligence.
 
-A group of twenty one cryptographers, including Stanford's Dan Boneh and Johns Hopkins' Matthew Green, formed an independent review group to advise on disclosure protocols if a frontier AI model ever breaks a major cryptographic scheme. The move follows unconfirmed online rumors that AI labs have privately tested whether their newest models could crack encryption methods such as factoring large numbers, though no company has confirmed any such breakthrough, and Coinbase said it has seen no evidence of an imminent practical break.
+Anthropic delayed pretraining of its next frontier model to January, citing safety testing, and CEO Dario Amodei published a policy essay proposing industry-wide pacing rules, including a sixty to ninety day limit on using today's most capable models to help build their own successors. OpenAI's Sam Altman and Greg Brockman responded hours later with their own set of safety principles, echoing the call for shared standards but without committing to specific limits.
+
+OpenAI is struggling to close its twenty billion dollar funding round at a one point two five trillion dollar valuation, as investor doubts grow, a situation reportedly worsened by Anthropic's stock market debut pricing lower than hoped.
+
+Amazon Web Services unveiled AI-native productivity apps called Quick Docs, Quick Sheets and Quick Slides, built from scratch so humans and AI agents can co-edit the same file, with agent changes shown as tracked edits. The apps enter preview over the next two months, aimed squarely at Microsoft 365 and Google Workspace.
+
+Nvidia and cloud partners Crusoe and Nebius announced plans to deploy more than two hundred thousand advanced Nvidia chips across Israeli data centers by 2030, part of a broader national AI infrastructure buildout already underway with multiple partners.
+
+Quantum computing.
+
+British quantum error correction company Riverlane closed a hundred and forty million dollar funding round at a valuation above one point two billion dollars, led by Planet First Partners with Nvidia and AMD Ventures among the backers, to scale its real-time error decoding hardware and software.
+
+Q Control demonstrated, on real IBM quantum hardware, a fault-tolerant logical quantum state built through magic state cultivation and moved into a surface code with over ninety nine percent fidelity, decoding it more than a thousand times faster than a prior benchmark method, a meaningful step toward practical, large-scale quantum error correction.
+
+A cryptography review group formed earlier this week to look into rumors of AI progress against encryption said Anthropic has found a theoretical quantum algorithm attacking the structured-lattice math underlying national post-quantum encryption standards. The group concluded the practical risk to today's deployed systems is currently negligible, though it recommends continued migration to stronger protections.
+
+United States stock market.
+
+Wall Street rallied on the final trading day of November, with the Nasdaq up about one and a half percent and the S and P 500 up around two thirds of one percent. Even so, the rebound was not enough to prevent both indexes from posting their worst November performance since the 2008 financial crisis, after a sharp mid-month selloff in AI-related stocks.
+
+Alphabet shares jumped more than seven percent that same day, the single biggest driver of the market's advance, reportedly on optimism about AI-driven improvements to its search business.
 
 Czech Republic and Slovakia.
 
-The Czech cabinet discussed a proposal to raise annual visa quotas for qualified foreign workers by up to three thousand five hundred people a year, including raising India's quota from six hundred to one thousand six hundred and the Philippines' quota from ten thousand three hundred to twelve thousand, aiming to ease ongoing labor shortages.
+The Czech energy regulator set next year's regulated component of electricity and gas bills, raising it about two point eight percent for electricity and three point six percent for gas. Some suppliers have separately signaled commercial price increases of up to twenty percent on top of that regulated portion.
+
+A Czech bill giving all pensioners a one-time two thousand koruna payment and raising benefits in January for those over eighty is at risk of delay, with a Chamber of Deputies vote due around December third and a possible extraordinary Senate session if it is rejected.
+
+The Czech Chamber of Deputies passed the second reading of the twenty twenty seven state budget with about one hundred fifty amendments, keeping the deficit at three hundred eighty six billion koruna while reallocating spending within it, including funding restored transport fare discounts from the pension reserve.
+
+Czech Finance Minister Alena Schillerova is pushing to submit a one hundred billion koruna fiscal consolidation package by year end for mid twenty twenty seven effect, including new taxes on banks, arms makers and energy firms, though her coalition partners remain divided on the plan.
+
+China.
+
+Nvidia announced an expanded national security and export control compliance program, including a chip-tracking tool for non U.S. cloud providers to verify hardware location and three new senior security and compliance oversight roles. The move comes ahead of CEO Jensen Huang's expected congressional hearings over allegations of China-linked chip diversion.
+
+The European Commission's trade chief voiced support for the Dutch government's resistance to a proposed U.S. law that would force the Netherlands to further restrict ASML's chip-making equipment sales to China, including servicing machines already installed there.
