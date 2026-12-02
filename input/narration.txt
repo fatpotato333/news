@@ -1,41 +1,41 @@
-Daily News for Tuesday, December 1, 2026.
+Daily News for Wednesday, December 2, 2026.
 
 Artificial intelligence.
 
-Anthropic delayed pretraining of its next frontier model to January, citing safety testing, and CEO Dario Amodei published a policy essay proposing industry-wide pacing rules, including a sixty to ninety day limit on using today's most capable models to help build their own successors. OpenAI's Sam Altman and Greg Brockman responded hours later with their own set of safety principles, echoing the call for shared standards but without committing to specific limits.
+At its re:Invent conference in Las Vegas, Amazon and Nvidia made Nvidia's new Vera Rubin processors generally available on Amazon's cloud through new EC2 instances, claiming more than double the computing power of the prior Blackwell generation for training and running large AI systems.
 
-OpenAI is struggling to close its twenty billion dollar funding round at a one point two five trillion dollar valuation, as investor doubts grow, a situation reportedly worsened by Anthropic's stock market debut pricing lower than hoped.
+Amazon also released Ergo, its first large open-weight AI model, built with roughly one trillion parameters and aimed at coding and autonomous agent tasks, pairing it with a new in-house chip system called Trainium three S R and positioning it as a faster, cheaper alternative to rival open models from Chinese labs.
 
-Amazon Web Services unveiled AI-native productivity apps called Quick Docs, Quick Sheets and Quick Slides, built from scratch so humans and AI agents can co-edit the same file, with agent changes shown as tracked edits. The apps enter preview over the next two months, aimed squarely at Microsoft 365 and Google Workspace.
-
-Nvidia and cloud partners Crusoe and Nebius announced plans to deploy more than two hundred thousand advanced Nvidia chips across Israeli data centers by 2030, part of a broader national AI infrastructure buildout already underway with multiple partners.
+OpenAI and Amazon Web Services expanded their partnership, bringing OpenAI's cybersecurity-focused models to Amazon's cloud platform, along with embedded engineering support and up to twenty five million dollars in cloud credits for customers.
 
 Quantum computing.
 
-British quantum error correction company Riverlane closed a hundred and forty million dollar funding round at a valuation above one point two billion dollars, led by Planet First Partners with Nvidia and AMD Ventures among the backers, to scale its real-time error decoding hardware and software.
+French photonics startup Quandela raised one hundred thirty million euros from a group of new and existing investors to advance its fault-tolerant quantum computing roadmap, expand manufacturing, and scale up internationally.
 
-Q Control demonstrated, on real IBM quantum hardware, a fault-tolerant logical quantum state built through magic state cultivation and moved into a surface code with over ninety nine percent fidelity, decoding it more than a thousand times faster than a prior benchmark method, a meaningful step toward practical, large-scale quantum error correction.
+Atom Computing said an AI agent built with Nvidia improved the fidelity of one of its quantum operations more than fifteenfold, by autonomously diagnosing a hardware problem and identifying the fix.
 
-A cryptography review group formed earlier this week to look into rumors of AI progress against encryption said Anthropic has found a theoretical quantum algorithm attacking the structured-lattice math underlying national post-quantum encryption standards. The group concluded the practical risk to today's deployed systems is currently negligible, though it recommends continued migration to stronger protections.
+Finnish quantum computer maker IQM will deploy a fifty four qubit superconducting system for Turkey's national science and technology research council, marking IQM's first deployment in the country and set to become its largest quantum computer once it goes live in 2027.
 
 United States stock market.
 
-Wall Street rallied on the final trading day of November, with the Nasdaq up about one and a half percent and the S and P 500 up around two thirds of one percent. Even so, the rebound was not enough to prevent both indexes from posting their worst November performance since the 2008 financial crisis, after a sharp mid-month selloff in AI-related stocks.
+Berkshire Hathaway announced that its chairman emeritus, Warren Buffett, died on December first at age ninety six; the company's market value stood at about one point two trillion dollars at that day's close. Howard Buffett, now chairman, and chief executive Greg Abel continue to lead Berkshire following the succession completed over the past year.
 
-Alphabet shares jumped more than seven percent that same day, the single biggest driver of the market's advance, reportedly on optimism about AI-driven improvements to its search business.
+Wall Street extended its rally for a fourth straight day, with the Nasdaq up about one point three percent, the S and P 500 up zero point eight percent, and the Dow up zero point two percent, as semiconductor exchange traded funds led gains and AI stocks kept rebounding from November's valuation driven selloff.
 
-Czech Republic and Slovakia.
-
-The Czech energy regulator set next year's regulated component of electricity and gas bills, raising it about two point eight percent for electricity and three point six percent for gas. Some suppliers have separately signaled commercial price increases of up to twenty percent on top of that regulated portion.
-
-A Czech bill giving all pensioners a one-time two thousand koruna payment and raising benefits in January for those over eighty is at risk of delay, with a Chamber of Deputies vote due around December third and a possible extraordinary Senate session if it is rejected.
-
-The Czech Chamber of Deputies passed the second reading of the twenty twenty seven state budget with about one hundred fifty amendments, keeping the deficit at three hundred eighty six billion koruna while reallocating spending within it, including funding restored transport fare discounts from the pension reserve.
-
-Czech Finance Minister Alena Schillerova is pushing to submit a one hundred billion koruna fiscal consolidation package by year end for mid twenty twenty seven effect, including new taxes on banks, arms makers and energy firms, though her coalition partners remain divided on the plan.
+AI infrastructure stocks surged after reports that SpaceX will use several gigawatts of Bloom Energy fuel cells to power a Texas data center, while data center operator Hut 8 jumped on a seven point two billion dollar, eighteen year leasing deal with an AI model developer.
 
 China.
 
-Nvidia announced an expanded national security and export control compliance program, including a chip-tracking tool for non U.S. cloud providers to verify hardware location and three new senior security and compliance oversight roles. The move comes ahead of CEO Jensen Huang's expected congressional hearings over allegations of China-linked chip diversion.
+The United States issued a new advisory warning American companies about risks from six recent Chinese regulatory decrees, covering supply chain exit restrictions, asset seizure powers, and new entry and exit bans tied to export control violations. China's commerce ministry rejected the warning as interference, arguing Washington's own sanctions and export controls are the real source of uncertainty, and saying compliant foreign firms have nothing to worry about.
 
-The European Commission's trade chief voiced support for the Dutch government's resistance to a proposed U.S. law that would force the Netherlands to further restrict ASML's chip-making equipment sales to China, including servicing machines already installed there.
+Nvidia chief executive Jensen Huang testified before a House committee over his ties to an executive at the Chinese firm Megaspeed, who is alleged to be a Chinese intelligence asset. Huang denied wrongdoing and defended the company's export control compliance, with further Senate testimony scheduled; Nvidia shares still rose about two point seven percent that day.
+
+Czech Republic and Slovakia.
+
+Slovakia finalized the value used to calculate pensions granted in 2027, raising it almost six percent, meaning new retirees next year will get noticeably higher monthly payments than people retiring this year under the old value.
+
+A change to Czech building rules means homeowners can now build garages up to sixty square meters without a construction permit, up from the previous forty square meter limit, as long as the garage is one story plus an optional attic, set back from the property line, and used only for storage rather than business.
+
+Slovakia's parliament approved extending child allowance payments to age twenty six, up from twenty five, starting in January, while tightening rules on school truancy and on checks for children in foster care.
+
+Slovakia's parliament also finalized a zoning law overhaul that nearly triples the maximum state housing loan for rental unit infrastructure, from twelve thousand to thirty thousand euros per unit, and clarifies when local development fees are owed, taking effect in January.

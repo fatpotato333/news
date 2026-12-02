@@ -2,162 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "anthropic-claude-fable-mythos-5-1-release",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "AI",
-      "entities": [
-        "Anthropic"
-      ],
-      "event_type": "model_release",
-      "canonical_summary": "Anthropic released Claude Fable 5.1 (generally available) and the more restricted Claude Mythos 5.1 as its most advanced models for coding and long-running technical work, reporting 52.6% on Terminal-Bench-Science 0.1 (company-reported, not independently verified) and cutting cache-read pricing 75%, from $1.00 to $0.25 per million tokens.",
-      "source_url": "https://www.marktechpost.com/2026/09/01/anthropic-releases-claude-fable-5-1-and-claude-mythos-5-1-52-6-on-terminal-bench-science-and-75-cheaper-cache-reads/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "pwc-ai-datacenter-capex-forecast-2050",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-02",
-      "category": "AI",
-      "entities": [
-        "PwC"
-      ],
-      "event_type": "forecast_report",
-      "canonical_summary": "PwC published a report forecasting global AI-driven data center investment will rise from about $800 billion this year to $1.8 trillion annually by 2050, totaling $31.6 trillion cumulatively, with the United States accounting for about $15.1 trillion of the total.",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-09-02/data-center-spending-to-reach-31-6-trillion-by-2050-on-ai-boom",
-      "material_update_of": null
-    },
-    {
-      "event_id": "qcware-ionq-hybrid-quantum-chemistry-drug-discovery",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "Quantum Computing",
-      "entities": [
-        "QC Ware",
-        "IonQ"
-      ],
-      "event_type": "research_demonstration",
-      "canonical_summary": "QC Ware and IonQ demonstrated a hybrid quantum-classical workflow, combining QC Ware's Promethium platform with IonQ's Forte trapped-ion computer via Amazon Braket, modeling the heme active site of the drug-metabolism enzyme cytochrome P450nor to within 0.5 kcal/mol of classical benchmarks, clearing the 1 kcal/mol chemical-accuracy threshold using an 8-qubit active space.",
-      "source_url": "https://www.prnewswire.com/news-releases/qc-ware-and-ionq-demonstrate-high-precision-hybrid-quantum-workflow-for-drug-discovery-302866066.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "apple-ternus-ceo-cook-executive-chairman-transition",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "US Stock Market",
-      "entities": [
-        "Apple",
-        "John Ternus",
-        "Tim Cook"
-      ],
-      "event_type": "executive_change",
-      "canonical_summary": "John Ternus's appointment as Apple CEO (announced in April 2026) took effect on September 1, 2026, succeeding Tim Cook, who became Executive Chairman after 15 years as CEO; Apple shares rose roughly 2.5-3% as investors welcomed the smooth handoff, with Apple's market cap above $4 trillion.",
-      "source_url": "https://www.npr.org/2026/09/01/g-s1-141411/apple-ceo-tim-cook-john-ternus",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ftc-states-sue-amazon-ad-pricing-manipulation",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-08-31",
-      "category": "US Stock Market",
-      "entities": [
-        "Federal Trade Commission",
-        "Amazon"
-      ],
-      "event_type": "litigation_filed",
-      "canonical_summary": "The FTC and 22 state attorneys general sued Amazon on August 31, 2026, alleging it secretly added an undisclosed 'soft reserve price' auction surcharge in 2019 that overcharged roughly 1.2 million advertisers more than $20 billion; Amazon disputes the claims and its shares fell about 3%.",
-      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-states-sue-amazon-over-secret-ad-surcharge-scheme",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-hlidackovne-studying-parent-benefit-launch",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Labor Office",
-        "Czech Ministry of Labour and Social Affairs"
-      ],
-      "event_type": "benefit_launch",
-      "canonical_summary": "Applications opened September 1, 2026 for the new Czech 'hlidackovne' benefit (Podpora studujiciho rodice), paying 7,467 crowns a month (rising to about 8,300 crowns from January 2027) to full-time university or VOS students under 26 who are also drawing parental allowance for a child under three, applied for through the Labor Office.",
-      "source_url": "https://up.gov.cz/podpora-studujiciho-rodice-hlidackovne",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-household-energy-tariff-declaration-rule",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Slovak government",
-        "President Peter Pellegrini"
-      ],
-      "event_type": "regulation_effective",
-      "canonical_summary": "A provision of a Slovak energy-law amendment (signed by President Pellegrini in June 2026) took effect September 1, 2026, requiring households to sign a declaration confirming they use electricity and gas for personal, non-business, consumption in order to keep the discounted household tariff, with penalties for suppliers who misclassify customers.",
-      "source_url": "https://www.startitup.sk/pellegrini-specatil-nove-pravidla-pre-energie-ak-mas-lacnejsiu-tarifu-statu-budes-musiet-dokazat-tuto-vec/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-2027-state-budget-cabinet-approval",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-08-31",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech government",
-        "Czech Ministry of Finance"
-      ],
-      "event_type": "budget_approval",
-      "canonical_summary": "The Czech cabinet approved its 2027 state budget draft on August 31, 2026, setting a deficit of 389 billion crowns (about 2.8% of GDP), the second-highest deficit in Czech history, with record capital spending of 289.6 billion crowns, plus increased healthcare and pension funding, ahead of a Parliament vote expected in late September.",
-      "source_url": "https://zpravy.kurzy.cz/872969-rozpocet-2027-deficit-389-mld-kc--2-8--hdp-rekordni-investice-dostupnejsi-zdravotnictvi/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "daines-china-ai-space-firms-visit-xi-summit-groundwork",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "China",
-      "entities": [
-        "Steve Daines",
-        "China"
-      ],
-      "event_type": "diplomatic_visit",
-      "canonical_summary": "US Senator Steve Daines, a Trump ally, toured Chinese AI and space companies including autonomous-aircraft maker EHang in Hangzhou and Guangzhou, laying groundwork for Xi Jinping's planned September 24 visit to Washington, notably gaining access that a July congressional delegation had been denied.",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3366009/trump-envoy-daines-visits-chinese-ai-space-firms-lay-groundwork-xi-summit-us",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-venezuela-oil-concession-guarantee-demand",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-01",
-      "category": "China",
-      "entities": [
-        "China Ministry of Foreign Affairs",
-        "Venezuela",
-        "North American Blue Energy Partners"
-      ],
-      "event_type": "diplomatic_statement",
-      "canonical_summary": "China's foreign ministry demanded guarantees for its oil interests in Venezuela after Venezuela's interim authorities granted US-backed North American Blue Energy Partners 100-year concessions over 17 oilfields (about 65 billion barrels) previously operated jointly with Chinese state firms CNPC and China Concord Petroleum.",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3365995/china-demands-rights-guarantee-us-firm-secures-100-year-venezuelan-oil-deal",
-      "material_update_of": null
-    },
-    {
-      "event_id": "xi-putin-trump-trilateral-apec-shenzhen-discussion",
-      "reported_date": "2026-09-02",
-      "event_date": "2026-09-02",
-      "category": "China",
-      "entities": [
-        "Xi Jinping",
-        "Vladimir Putin",
-        "Donald Trump",
-        "Kremlin"
-      ],
-      "event_type": "diplomatic_statement",
-      "canonical_summary": "The Kremlin said Xi Jinping and Vladimir Putin discussed the possibility of a three-way meeting with Donald Trump at the APEC summit in Shenzhen on November 18-19, with Putin signaling intent to attend while Trump's attendance remains unconfirmed.",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3366039/xi-trump-and-putin-may-hold-trilateral-meeting-next-apec-forum-kremlin-says",
-      "material_update_of": null
-    },
-    {
       "event_id": "google-gemini-3-8-flash-release",
       "reported_date": "2026-09-03",
       "event_date": "2026-09-02",
@@ -12981,6 +12825,218 @@
       "canonical_summary": "The European Commission's trade chief voiced support for the Dutch government's resistance to the proposed US MATCH Act, which would force the Netherlands to match US restrictions on ASML's China sales, including servicing already-installed lithography tools.",
       "source_url": "https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business",
       "material_update_of": "asml-ceo-china-chip-strategy-dutch-match-act"
+    },
+    {
+      "event_id": "nvidia-aws-vera-rubin-ec2-general-availability",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "AI",
+      "entities": [
+        "NVIDIA",
+        "Amazon",
+        "AWS"
+      ],
+      "event_type": "hardware_deployment",
+      "canonical_summary": "NVIDIA and AWS announced general availability of Amazon EC2 P7 instances built on NVIDIA's Vera Rubin NVL72 platform, claiming roughly 2.3 to 2.6 times the GPU compute of the prior Blackwell generation for AI training and inference.",
+      "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "amazon-ergo-open-weight-model-launch",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "AI",
+      "entities": [
+        "Amazon",
+        "AWS"
+      ],
+      "event_type": "model_release",
+      "canonical_summary": "Amazon released Ergo, its first large open-weight frontier-scale AI model (reportedly about 1.1 trillion parameters, MoE) aimed at coding and agentic tasks, paired with a new Trainium3SR inference chip system, marking a strategic shift toward open-weight models.",
+      "source_url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "openai-aws-reinvent-cyber-partnership",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "AI",
+      "entities": [
+        "OpenAI",
+        "Amazon",
+        "AWS"
+      ],
+      "event_type": "partnership",
+      "canonical_summary": "OpenAI and AWS expanded their partnership at re:Invent 2026, bringing OpenAI's Daybreak cyber-defense models to Amazon Bedrock integrated with AWS Continuum, offering up to $25 million in AWS credits and a joint forward-deployed-engineering program.",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "quandela-130m-fault-tolerant-funding",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Quantum Computing",
+      "entities": [
+        "Quandela"
+      ],
+      "event_type": "funding",
+      "canonical_summary": "Paris-based photonic quantum computing company Quandela announced a 130 million euro funding round to advance its fault-tolerant quantum computing roadmap, expand manufacturing, and scale internationally.",
+      "source_url": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "atom-computing-nvidia-ai-agent-fidelity",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Quantum Computing",
+      "entities": [
+        "Atom Computing",
+        "NVIDIA"
+      ],
+      "event_type": "hardware_milestone",
+      "canonical_summary": "Atom Computing deployed an internal AI agent built on NVIDIA's Ising model family that autonomously diagnosed a fidelity problem in a quantum operation and identified corrections improving that operation's fidelity by more than fifteenfold.",
+      "source_url": "https://atom-computing.com/atom-computing-deploys-advanced-ai-agent-to-accelerate-utility-scale-quantum-computing-roadmap-with-nvidia-ising/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "iqm-turkiye-radiance-r3-deployment",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Quantum Computing",
+      "entities": [
+        "IQM",
+        "TUBITAK"
+      ],
+      "event_type": "hardware_milestone",
+      "canonical_summary": "IQM will deploy a 54-qubit Radiance R3 superconducting quantum computer for TUBITAK, Turkiye's national science and technology research council, becoming operational in 2027 as the country's largest quantum computer.",
+      "source_url": "https://iqm.tech/press-releases/iqm-to-deploy-turkiyes-largest-quantum-computer-as-the-country-builds-its-quantum-capabilities/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "warren-buffett-dies-age-96",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "US Stock Market",
+      "entities": [
+        "Warren Buffett",
+        "Berkshire Hathaway"
+      ],
+      "event_type": "notable_event",
+      "canonical_summary": "Berkshire Hathaway announced that Chairman Emeritus Warren Buffett died on December 1, 2026 at age 96; Berkshire's market value stood at about $1.2 trillion at that day's close.",
+      "source_url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-rally-fourth-day-ai-chips-dec1",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "US Stock Market",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average"
+      ],
+      "event_type": "market_move",
+      "canonical_summary": "US stocks extended their rally for a fourth straight day on December 1: the Nasdaq rose about 1.3%, the S&P 500 0.8%, and the Dow 0.2%, led by rebounding AI and semiconductor stocks.",
+      "source_url": "https://upstox.com/news/market-news/stocks/can-dalal-street-recover-losses-today-gift-nifty-futures-signal-weak-open-on-dec-2-key-things-that-could-move-markets/article-204280/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "bloom-energy-hut8-ai-infrastructure-surge-dec1",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "US Stock Market",
+      "entities": [
+        "Bloom Energy",
+        "SpaceX",
+        "Hut 8"
+      ],
+      "event_type": "market_move",
+      "canonical_summary": "AI-infrastructure stocks surged after Bloomberg reported SpaceX will use about 4.3 GW of Bloom Energy fuel cells to power a Texas data center, and Hut 8 rose on a $7.2 billion, 18-year data-center lease with an AI model developer.",
+      "source_url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-china-business-risk-advisory-mofcom-rejection",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-11-30",
+      "category": "China",
+      "entities": [
+        "United States",
+        "China",
+        "China Ministry of Commerce"
+      ],
+      "event_type": "geopolitical",
+      "canonical_summary": "The US State Department, DHS and USTR jointly issued an advisory warning companies of risks from six recent Chinese regulatory decrees covering supply-chain exit restrictions and asset-seizure powers; China's Commerce Ministry rejected the advisory as interference on December 1.",
+      "source_url": "https://nbcnews.com/world/asia/trump-administration-issues-new-warning-us-companies-risks-china-rcna612143",
+      "material_update_of": null
+    },
+    {
+      "event_id": "huang-congress-testimony-china-spy-allegations",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "China",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Megaspeed"
+      ],
+      "event_type": "geopolitical",
+      "canonical_summary": "Nvidia CEO Jensen Huang testified before a US House committee over his relationship with a Megaspeed executive alleged to be a Chinese intelligence asset, denying wrongdoing and defending Nvidia's export-control compliance.",
+      "source_url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-futures-slip-after-strong-december-start-markets-watch-huang-s-congress-testimony-brk-b-crdo-nlst-bb-stocks-in-focus/cN5TPDIR9Yi",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-2027-pension-calculation-value-increase",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Socialna poistovna"
+      ],
+      "event_type": "economic_data",
+      "canonical_summary": "Slovakia's Socialna poistovna set the 2027 pension calculation value at 20.9360 euros, up 5.9% from 19.7633 euros in 2026, meaning new retirees next year will receive noticeably higher monthly pensions than those retiring this year.",
+      "source_url": "https://www.teraz.sk/ekonomika/dochodkova-hodnota-na-rok-2027-sa-zvy/1011977-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-garage-permit-free-rule-effective-dec2026",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Ministerstvo pro mistni rozvoj"
+      ],
+      "event_type": "regulation",
+      "canonical_summary": "A Czech building-law change took effect allowing standalone garages up to 60 square meters, used only for home storage, to be built without a construction permit, up from the prior 40-square-meter threshold.",
+      "source_url": "https://energozrouti.cz/clanek/stavba-garaze-bez-stavebniho-povoleni-novela",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-child-allowance-age-26-final-approval",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Narodna rada SR"
+      ],
+      "event_type": "legislation",
+      "canonical_summary": "Slovakia's parliament gave final approval to extending child-allowance payment eligibility from age 25 to 26, effective January 2027, while tightening rules around school truancy and foster-care checks.",
+      "source_url": "https://www.teraz.sk/ekonomika/pridavok-na-dieta-sa-bude-vyplacat-d/1012056-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-zoning-law-final-approval-sfrb-loan-cap-hike",
+      "reported_date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Narodna rada SR",
+        "SFRB"
+      ],
+      "event_type": "legislation",
+      "canonical_summary": "Slovakia's parliament finalized a zoning-law overhaul, nearly tripling the maximum state housing loan for rental-unit technical infrastructure from 12,000 to 30,000 euros per unit, effective January 2027.",
+      "source_url": "https://www.teraz.sk/ekonomika/podmienky-uzemneho-planovania-sa-zmen/1012046-clanok.html",
+      "material_update_of": "slovakia-sfrb-loan-cap-increase-proposal"
     }
   ]
 }
