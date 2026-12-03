@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
 
     <item>
+      <title>Daily News — 2026-12-03</title>
+      <description>Concise daily news briefing for 2026-12-03.</description>
+      <pubDate>Thu, 03 Dec 2026 07:22:19 +0100</pubDate>
+      <guid isPermaLink="false">daily-news-2026-12-03</guid>
+      <enclosure url="https://github.com/fatpotato333/news/releases/download/daily-podcast/daily-news-2026-12-03.mp3" length="3094604" type="audio/mpeg" />
+      <itunes:duration>00:04:18</itunes:duration>
+    </item>
+
+    <item>
       <title>Daily News — 2026-12-02</title>
       <description>Concise daily news briefing for 2026-12-02.</description>
       <pubDate>Wed, 02 Dec 2026 07:21:46 +0100</pubDate>
@@ -63,15 +72,6 @@
       <guid isPermaLink="false">daily-news-2026-11-27</guid>
       <enclosure url="https://github.com/fatpotato333/news/releases/download/daily-podcast/daily-news-2026-11-27.mp3" length="2537324" type="audio/mpeg" />
       <itunes:duration>00:03:31</itunes:duration>
-    </item>
-
-    <item>
-      <title>Daily News — 2026-11-26</title>
-      <description>Concise daily news briefing for 2026-11-26.</description>
-      <pubDate>Thu, 26 Nov 2026 07:24:14 +0100</pubDate>
-      <guid isPermaLink="false">daily-news-2026-11-26</guid>
-      <enclosure url="https://github.com/fatpotato333/news/releases/download/daily-podcast/daily-news-2026-11-26.mp3" length="3100076" type="audio/mpeg" />
-      <itunes:duration>00:04:18</itunes:duration>
     </item>
   </channel>
 </rss>
