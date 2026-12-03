@@ -1,41 +1,41 @@
-Daily News for Wednesday, December 2, 2026.
+Daily News for Thursday, December 3, 2026.
 
 Artificial intelligence.
 
-At its re:Invent conference in Las Vegas, Amazon and Nvidia made Nvidia's new Vera Rubin processors generally available on Amazon's cloud through new EC2 instances, claiming more than double the computing power of the prior Blackwell generation for training and running large AI systems.
+AWS and Anthropic unveiled on premises deployment for Claude, letting enterprises run Claude based agents inside their own data centers through a new AWS service, with hardware level isolation keeping prompts and data private from both companies.
 
-Amazon also released Ergo, its first large open-weight AI model, built with roughly one trillion parameters and aimed at coding and autonomous agent tasks, pairing it with a new in-house chip system called Trainium three S R and positioning it as a faster, cheaper alternative to rival open models from Chinese labs.
+OpenAI rolled out its autonomous Dots agent broadly to ChatGPT Plus subscribers, adding an activity tracker, password manager sign ins, and, for United States subscribers, the ability to make purchases directly through ChatGPT, a product OpenAI says now reaches 1.2 billion weekly users.
 
-OpenAI and Amazon Web Services expanded their partnership, bringing OpenAI's cybersecurity-focused models to Amazon's cloud platform, along with embedded engineering support and up to twenty five million dollars in cloud credits for customers.
+Perplexity disclosed it fended off a sustained, AI driven hacking campaign that tried to hijack its Amazon Bedrock account using an autonomous attack tool, warning that at least two other companies with frontier model access were targeted the same way.
+
+OpenAI reversed plans to cut its models off from the coding tool Cursor, now renamed Grok Build after SpaceX's acquisition, striking a new deal that keeps OpenAI models available there and expands access to its Astra models.
 
 Quantum computing.
 
-French photonics startup Quandela raised one hundred thirty million euros from a group of new and existing investors to advance its fault-tolerant quantum computing roadmap, expand manufacturing, and scale up internationally.
+Quantinuum said it achieved real time, GPU decoded fault tolerant computation on its Helios processor, using Nvidia hardware to correct errors fast enough to keep pace with operations, cutting its logical error rate per operation from nearly eleven percent to under one percent in testing.
 
-Atom Computing said an AI agent built with Nvidia improved the fidelity of one of its quantum operations more than fifteenfold, by autonomously diagnosing a hardware problem and identifying the fix.
+Qarakal Quantum demonstrated a superconducting qubit reset in sixty eight nanoseconds, a forty five times speedup over the previous baseline that removes a major bottleneck in quantum error correction cycles.
 
-Finnish quantum computer maker IQM will deploy a fifty four qubit superconducting system for Turkey's national science and technology research council, marking IQM's first deployment in the country and set to become its largest quantum computer once it goes live in 2027.
+Japan's NEC demonstrated the country's first outdoor, daytime free space quantum key distribution, transmitting secure quantum signals over three hundred forty meters in sunlight using coherent detection instead of single photon detectors, across sunny, cloudy and rainy conditions.
+
+IBM laid out a three wave enterprise roadmap for migrating to post quantum cryptography by 2029, after an internal scan of more than forty seven million lines of code across nearly six thousand repositories flagged thousands of cryptographic weaknesses needing remediation.
 
 United States stock market.
 
-Berkshire Hathaway announced that its chairman emeritus, Warren Buffett, died on December first at age ninety six; the company's market value stood at about one point two trillion dollars at that day's close. Howard Buffett, now chairman, and chief executive Greg Abel continue to lead Berkshire following the succession completed over the past year.
+US stocks were mixed Wednesday: the Dow closed above fifty one thousand two hundred, extending its winning streak to seven straight sessions, even as a semiconductor selloff dragged the Nasdaq down nearly half a percent, after lawmakers accused Nvidia chief executive Jensen Huang of willful blindness toward chip diversion to China during closed door testimony, erasing roughly three hundred twenty billion dollars in chip sector value. Huang faces a Senate Banking Committee hearing on export controls later today.
 
-Wall Street extended its rally for a fourth straight day, with the Nasdaq up about one point three percent, the S and P 500 up zero point eight percent, and the Dow up zero point two percent, as semiconductor exchange traded funds led gains and AI stocks kept rebounding from November's valuation driven selloff.
+The ten year Treasury yield climbed to just over five percent as traders began pricing a Federal Reserve rate hike at next week's meeting as nearly certain, with prediction markets putting the odds above ninety percent, even as a private payrolls report showed November hiring slowing to about seventy six thousand jobs.
 
-AI infrastructure stocks surged after reports that SpaceX will use several gigawatts of Bloom Energy fuel cells to power a Texas data center, while data center operator Hut 8 jumped on a seven point two billion dollar, eighteen year leasing deal with an AI model developer.
-
-China.
-
-The United States issued a new advisory warning American companies about risks from six recent Chinese regulatory decrees, covering supply chain exit restrictions, asset seizure powers, and new entry and exit bans tied to export control violations. China's commerce ministry rejected the warning as interference, arguing Washington's own sanctions and export controls are the real source of uncertainty, and saying compliant foreign firms have nothing to worry about.
-
-Nvidia chief executive Jensen Huang testified before a House committee over his ties to an executive at the Chinese firm Megaspeed, who is alleged to be a Chinese intelligence asset. Huang denied wrongdoing and defended the company's export control compliance, with further Senate testimony scheduled; Nvidia shares still rose about two point seven percent that day.
+Ford shares fell more than three percent after the company recalled over seven hundred thousand Bronco Sport and Escape SUVs over a carbon monoxide defect.
 
 Czech Republic and Slovakia.
 
-Slovakia finalized the value used to calculate pensions granted in 2027, raising it almost six percent, meaning new retirees next year will get noticeably higher monthly payments than people retiring this year under the old value.
+The Czech Chamber of Deputies gave final approval to a pension law adding a one time two thousand crown payment for pensioners in 2027, on top of regular indexation, plus new age based top ups at eighty, ninety and ninety five, sending the bill on to the Senate and the president.
 
-A change to Czech building rules means homeowners can now build garages up to sixty square meters without a construction permit, up from the previous forty square meter limit, as long as the garage is one story plus an optional attic, set back from the property line, and used only for storage rather than business.
+The Chamber also passed the 2027 state budget in its final reading by a vote of 104 to 88, locking in a deficit of three hundred eighty six billion crowns and inflation expected to rise to three point one percent next year, driven by higher household energy and food prices; it now goes to President Petr Pavel, who has said he will not veto it.
 
-Slovakia's parliament approved extending child allowance payments to age twenty six, up from twenty five, starting in January, while tightening rules on school truancy and on checks for children in foster care.
+China.
 
-Slovakia's parliament also finalized a zoning law overhaul that nearly triples the maximum state housing loan for rental unit infrastructure, from twelve thousand to thirty thousand euros per unit, and clarifies when local development fees are owed, taking effect in January.
+China's Commerce Ministry will require export licenses for legged robots, robotic joints and related software starting December twenty ninth, a move mirroring an earlier US ban on Chinese made humanoid and quadruped robots entering the American market; China is estimated to supply roughly eighty five percent of the world's humanoid robot components.
+
+Chinese government bond yields sank to record lows, with the benchmark ten year yield easing to one point five six percent, on growth worries and rate cut bets, even as corporate bond funds suffered a record seventeen point six billion dollar monthly outflow in November, ending a nine month streak of inflows.
