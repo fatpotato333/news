@@ -1,41 +1,31 @@
-Daily News for Thursday, December 3, 2026.
+Daily News for Friday, December 4, 2026.
 
 Artificial intelligence.
 
-AWS and Anthropic unveiled on premises deployment for Claude, letting enterprises run Claude based agents inside their own data centers through a new AWS service, with hardware level isolation keeping prompts and data private from both companies.
-
-OpenAI rolled out its autonomous Dots agent broadly to ChatGPT Plus subscribers, adding an activity tracker, password manager sign ins, and, for United States subscribers, the ability to make purchases directly through ChatGPT, a product OpenAI says now reaches 1.2 billion weekly users.
-
-Perplexity disclosed it fended off a sustained, AI driven hacking campaign that tried to hijack its Amazon Bedrock account using an autonomous attack tool, warning that at least two other companies with frontier model access were targeted the same way.
-
-OpenAI reversed plans to cut its models off from the coding tool Cursor, now renamed Grok Build after SpaceX's acquisition, striking a new deal that keeps OpenAI models available there and expands access to its Astra models.
+Nvidia CEO Jensen Huang testified publicly before the Senate Banking Committee on Thursday about chip export controls to China. He acknowledged one known case of a system maker diverting Nvidia chips to China, while denying the company knowingly sold to diverters and saying it is difficult to track where chips end up. Several senators said they did not believe his account and signaled further investigation ahead.
 
 Quantum computing.
 
-Quantinuum said it achieved real time, GPU decoded fault tolerant computation on its Helios processor, using Nvidia hardware to correct errors fast enough to keep pace with operations, cutting its logical error rate per operation from nearly eleven percent to under one percent in testing.
+Atom Computing will invest about 200 million dollars over five years to expand its Boulder, Colorado operations and add more than 200 jobs, as it scales toward utility scale fault tolerant quantum computing following a logical qubit system sale to Denmark's QuNorth initiative.
 
-Qarakal Quantum demonstrated a superconducting qubit reset in sixty eight nanoseconds, a forty five times speedup over the previous baseline that removes a major bottleneck in quantum error correction cycles.
+Private equity firms including Blackstone Strategic Partners and Coller EQT backed a one point one billion euro continuation fund for Bluefors, the Finnish maker of cryogenic refrigerators essential to superconducting quantum computers, to fund its next growth phase.
 
-Japan's NEC demonstrated the country's first outdoor, daytime free space quantum key distribution, transmitting secure quantum signals over three hundred forty meters in sunlight using coherent detection instead of single photon detectors, across sunny, cloudy and rainy conditions.
+French cat qubit company Alice and Bob joined Hewlett Packard Enterprise's Quantum Scaling Alliance and will work with HPE to link its fault tolerant processors to HPE's supercomputers, though no performance results have been published yet.
 
-IBM laid out a three wave enterprise roadmap for migrating to post quantum cryptography by 2029, after an internal scan of more than forty seven million lines of code across nearly six thousand repositories flagged thousands of cryptographic weaknesses needing remediation.
+Pasqal researchers ran a molecular analysis algorithm on real quantum hardware from its Fresnel processor, matching simulated results and modestly outperforming classical methods on some tests, in work to be presented at the NeurIPS conference next week.
 
 United States stock market.
 
-US stocks were mixed Wednesday: the Dow closed above fifty one thousand two hundred, extending its winning streak to seven straight sessions, even as a semiconductor selloff dragged the Nasdaq down nearly half a percent, after lawmakers accused Nvidia chief executive Jensen Huang of willful blindness toward chip diversion to China during closed door testimony, erasing roughly three hundred twenty billion dollars in chip sector value. Huang faces a Senate Banking Committee hearing on export controls later today.
-
-The ten year Treasury yield climbed to just over five percent as traders began pricing a Federal Reserve rate hike at next week's meeting as nearly certain, with prediction markets putting the odds above ninety percent, even as a private payrolls report showed November hiring slowing to about seventy six thousand jobs.
-
-Ford shares fell more than three percent after the company recalled over seven hundred thousand Bronco Sport and Escape SUVs over a carbon monoxide defect.
+US stocks were mixed Thursday. The Dow fell about a fifth of a percent to 51,156, snapping a seven day winning streak after Salesforce dropped about 5 percent on weak guidance, while the Nasdaq rose as semiconductor stocks rallied nearly 4 percent.
 
 Czech Republic and Slovakia.
 
-The Czech Chamber of Deputies gave final approval to a pension law adding a one time two thousand crown payment for pensioners in 2027, on top of regular indexation, plus new age based top ups at eighty, ninety and ninety five, sending the bill on to the Senate and the president.
+Czech Railways will cut up to 900 jobs starting in January as it restructures ahead of new competition on several routes. The operator says severance will exceed the legal minimum under its union agreement.
 
-The Chamber also passed the 2027 state budget in its final reading by a vote of 104 to 88, locking in a deficit of three hundred eighty six billion crowns and inflation expected to rise to three point one percent next year, driven by higher household energy and food prices; it now goes to President Petr Pavel, who has said he will not veto it.
+Orlen Unipetrol asked the European Commission to block the Czech Republic's new windfall tax on refinery profits, arguing it illegally targets only its two domestic refineries without affecting foreign competitors.
+
+Slovakia will double the excise tax on nicotine pouches and raise the e liquid tax by half, starting in February. Retailers must report unsold stock by the end of January or face fines.
 
 China.
 
-China's Commerce Ministry will require export licenses for legged robots, robotic joints and related software starting December twenty ninth, a move mirroring an earlier US ban on Chinese made humanoid and quadruped robots entering the American market; China is estimated to supply roughly eighty five percent of the world's humanoid robot components.
-
-Chinese government bond yields sank to record lows, with the benchmark ten year yield easing to one point five six percent, on growth worries and rate cut bets, even as corporate bond funds suffered a record seventeen point six billion dollar monthly outflow in November, ending a nine month streak of inflows.
+Chinese automaker BYD told Hungary's new prime minister Peter Magyar that its Szeged factory will begin production in 2027, later than planned, while pledging more investment and a larger local supplier base after months of government scrutiny over the project.
