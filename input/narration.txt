@@ -1,31 +1,23 @@
-Daily News for Friday, December 4, 2026.
-
-Artificial intelligence.
-
-Nvidia CEO Jensen Huang testified publicly before the Senate Banking Committee on Thursday about chip export controls to China. He acknowledged one known case of a system maker diverting Nvidia chips to China, while denying the company knowingly sold to diverters and saying it is difficult to track where chips end up. Several senators said they did not believe his account and signaled further investigation ahead.
+Daily News for Saturday, December 5, 2026.
 
 Quantum computing.
 
-Atom Computing will invest about 200 million dollars over five years to expand its Boulder, Colorado operations and add more than 200 jobs, as it scales toward utility scale fault tolerant quantum computing following a logical qubit system sale to Denmark's QuNorth initiative.
-
-Private equity firms including Blackstone Strategic Partners and Coller EQT backed a one point one billion euro continuation fund for Bluefors, the Finnish maker of cryogenic refrigerators essential to superconducting quantum computers, to fund its next growth phase.
-
-French cat qubit company Alice and Bob joined Hewlett Packard Enterprise's Quantum Scaling Alliance and will work with HPE to link its fault tolerant processors to HPE's supercomputers, though no performance results have been published yet.
-
-Pasqal researchers ran a molecular analysis algorithm on real quantum hardware from its Fresnel processor, matching simulated results and modestly outperforming classical methods on some tests, in work to be presented at the NeurIPS conference next week.
+Finland's VTT Technical Research Centre and IQM Quantum Computers commissioned a 150 qubit superconducting quantum computer in Espoo, the first phase of a planned 300 qubit system, alongside the launch of the 500 million euro Kvanttinova quantum and chip fabrication hub, attended by Finland's president.
 
 United States stock market.
 
-US stocks were mixed Thursday. The Dow fell about a fifth of a percent to 51,156, snapping a seven day winning streak after Salesforce dropped about 5 percent on weak guidance, while the Nasdaq rose as semiconductor stocks rallied nearly 4 percent.
+November payrolls fell by 6,000 versus an expected gain of 86,000, and unemployment ticked down to 4 percent only because the labor force shrank, raising doubts about the Federal Reserve's December rate decision.
+
+Nvidia missed its second consecutive SEC filing deadline amid an ongoing investigation tied to CEO Jensen Huang, triggering a semiconductor sector selloff that pulled the Nasdaq down about 2.3 percent while the S&P 500 fell 1.4 percent and the Dow slipped 0.7 percent.
 
 Czech Republic and Slovakia.
 
-Czech Railways will cut up to 900 jobs starting in January as it restructures ahead of new competition on several routes. The operator says severance will exceed the legal minimum under its union agreement.
+Czech average wages for the third quarter of 2026 rose 5.8 percent, or 3.7 percent in real terms, to 50,463 koruna, coming in below forecasts and signaling cooling wage growth ahead of the central bank's December meeting.
 
-Orlen Unipetrol asked the European Commission to block the Czech Republic's new windfall tax on refinery profits, arguing it illegally targets only its two domestic refineries without affecting foreign competitors.
-
-Slovakia will double the excise tax on nicotine pouches and raise the e liquid tax by half, starting in February. Retailers must report unsold stock by the end of January or face fines.
+Slovakia's energy regulator finalized 2027 household prices. Electricity falls about 1 percent and regulated gas for vulnerable customers drops nearly 10 percent, though eligibility for energy aid will be reassessed using updated income data.
 
 China.
 
-Chinese automaker BYD told Hungary's new prime minister Peter Magyar that its Szeged factory will begin production in 2027, later than planned, while pledging more investment and a larger local supplier base after months of government scrutiny over the project.
+A truck fire inside the Jikeng highway tunnel in Fujian province killed 26 people overnight, after flames and smoke trapped vehicles near the tunnel exit.
+
+The Dutch government rejected a US compromise that would have let ASML service already installed lithography machines in China in exchange for accepting the broader Match Act export controls, demanding instead that the bill be dropped entirely.
