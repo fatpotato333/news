@@ -2,24 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "china-deep-space-lab-cislunar-cubesat-network",
-      "reported_date": "2026-09-06",
-      "event_date": "2026-09-04",
-      "category": "China",
-      "entities": [
-        "China Deep Space Exploration Laboratory",
-        "Egypt",
-        "Indonesia",
-        "Senegal",
-        "Serbia",
-        "Thailand"
-      ],
-      "event_type": "project_announcement",
-      "canonical_summary": "China's Deep Space Exploration Laboratory announced an international project to build a 3D CubeSat constellation of about 30 small satellites spanning low Earth orbit to roughly 2 million kilometers from Earth (cislunar space), to monitor solar activity and cosmic explosions, with confirmed partner countries Egypt, Indonesia, Senegal, Serbia and Thailand; deployment is planned over about four years.",
-      "source_url": "https://www.scmp.com/news/china/science/article/3366483/china-launches-plan-3d-satellite-network-monitor-sun-and-cosmic-explosions",
-      "material_update_of": null
-    },
-    {
       "event_id": "deepseek-huawei-ascend-950dt-chip-order",
       "reported_date": "2026-09-07",
       "event_date": "2026-09-04",
@@ -12954,6 +12936,124 @@
       "canonical_summary": "The Dutch government rejected a US compromise that would have let ASML service already-installed lithography machines in China in exchange for accepting the MATCH Act's broader export-control provisions, instead demanding the bill be dropped entirely.",
       "source_url": "https://mlq.ai/news/dutch-minister-rejects-us-changes-to-asml-export-bill-wants-it-dropped/",
       "material_update_of": "eu-backs-netherlands-asml-match-act-dispute"
+    },
+    {
+      "event_id": "openai-anthropic-cryptography-vulnerability-disclosure",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-05",
+      "category": "AI",
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "event_type": "security_disclosure",
+      "canonical_summary": "OpenAI and Anthropic jointly disclosed previously unknown weaknesses in the underlying mathematics of some internet cryptography, discovered separately while each tested unreleased frontier models; both said the flaws are not an immediate widespread threat, notified the US government, and committed to migrating their own systems to post-quantum cryptography by the first half of 2027.",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "material_update_of": "ai-cryptographers-form-cirg-encryption-rumors"
+    },
+    {
+      "event_id": "uk-proqure-quantum-140m-11-firms",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-05",
+      "category": "Quantum Computing",
+      "entities": [
+        "UK government",
+        "Rigetti",
+        "IonQ",
+        "Quantinuum",
+        "IQM",
+        "Oxford Quantum Circuits"
+      ],
+      "event_type": "government_investment",
+      "canonical_summary": "The UK government awarded more than GBP 140 million across 11 quantum computing firms under its new ProQure Phase 1 program to build independent hardware testbeds spanning superconducting, trapped-ion, photonic, neutral-atom and silicon-spin platforms, gating access to Phase 2 awards of up to GBP 75 million per company; Rigetti separately won an up-to-GBP 8.5 million contract to deploy a 108-qubit chiplet testbed targeting real-time error correction.",
+      "source_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+      "material_update_of": null
+    },
+    {
+      "event_id": "ibm-structured-integer-factoring-resource-reduction",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-04",
+      "category": "Quantum Computing",
+      "entities": [
+        "IBM Research"
+      ],
+      "event_type": "algorithm_research",
+      "canonical_summary": "IBM Research published a preprint describing a fault-tolerant quantum algorithm for factoring a narrow class of structured integers (N = A squared times B, B square-free) using roughly 50% fewer logical qubits and about 40% fewer Toffoli/CCZ gates than prior constructions; the technique does not extend to general-purpose factoring and poses no new threat to standard RSA encryption.",
+      "source_url": "https://arxiv.org/pdf/2612.06046v1",
+      "material_update_of": null
+    },
+    {
+      "event_id": "openai-gpt62-revenue-stall-ai-stock-selloff-dec",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-04",
+      "category": "US Stock Market",
+      "entities": [
+        "OpenAI",
+        "Broadcom",
+        "AMD",
+        "CoreWeave",
+        "SoftBank Group"
+      ],
+      "event_type": "ai_stock_move",
+      "canonical_summary": "A Wall Street Journal report citing people familiar with the matter said OpenAI's annualized revenue has stalled near $50 billion, roughly 20% below its internal fourth-quarter target, tied to a lukewarm reception for its GPT-6.2 model released in mid-November; the report triggered a fresh AI-infrastructure stock selloff on December 4, with Broadcom falling about 7.9%, AMD about 8%, and CoreWeave over 12%, while SoftBank swung from an intraday gain to a loss.",
+      "source_url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets",
+      "material_update_of": "openai-revenue-shortfall-ai-stock-selloff"
+    },
+    {
+      "event_id": "eu-cbam-finished-goods-appliances-expansion",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-05",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "European Union",
+        "Czech and Slovak consumers"
+      ],
+      "event_type": "regulatory_agreement",
+      "canonical_summary": "EU Council and Parliament negotiators reached a provisional deal to widen the carbon border adjustment mechanism to roughly 417 finished-product tariff lines, including washing machines, fridge-freezers and heat pumps, effective 2028; the expansion is expected to add to the cost of imported appliances for Czech and Slovak consumers and still needs formal approval.",
+      "source_url": "https://www.novinky.cz/clanek/ekonomika-pracky-nebo-lednicky-mohou-brzo-zdrazit-eu-chce-na-jejich-dovoz-uhlikove-clo-40612184",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-temu-shein-eu-customs-duty-shift",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-05",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech consumers",
+        "Temu",
+        "Shein"
+      ],
+      "event_type": "consumer_trend",
+      "canonical_summary": "Survey data show Czech shoppers sharply cutting back on Temu and Shein orders since the EU began charging customs duty and a flat per-parcel fee on low-value non-EU parcels in 2026, with Temu's user share falling from 10% in June to 4% in September and Shein's from 6% to 2.5%, as spending shifts toward discount chains, physical stores and EU marketplaces.",
+      "source_url": "https://www.novinky.cz/clanek/ekonomika-cesi-omezuji-nakupy-na-temu-a-sheinu-kvuli-clu-miri-do-diskontu-40612066",
+      "material_update_of": null
+    },
+    {
+      "event_id": "shanghai-court-data-sovereignty-us-arbitration-block",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-04",
+      "category": "China",
+      "entities": [
+        "Shanghai No. 1 Intermediate People's Court"
+      ],
+      "event_type": "legal_precedent",
+      "canonical_summary": "The Shanghai No. 1 Intermediate People's Court refused to enforce a roughly $70 million US arbitration award against a Shanghai-based AI company on data-sovereignty grounds, reported as the first publicly known ruling of its kind in China and a new risk factor for foreign firms relying on international arbitration against Chinese counterparties.",
+      "source_url": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-connected-vehicle-security-act-china-auto-ban-vote",
+      "reported_date": "2026-12-06",
+      "event_date": "2026-12-04",
+      "category": "China",
+      "entities": [
+        "US House of Representatives",
+        "Chinese automakers"
+      ],
+      "event_type": "legislation",
+      "canonical_summary": "The US House of Representatives is fast-tracking bipartisan legislation, the Connected Vehicle Security Act, that would bar Chinese-linked vehicles, software and hardware from the US market for up to 15 years for companies with at least 20% Chinese ownership, with a vote expected the week of December 7.",
+      "source_url": "https://businesstoday.in/world/story/us-lawmakers-move-to-block-chinese-automakers-from-roads-until-2042-in-key-house-vote-571156-2026-12-04",
+      "material_update_of": null
     }
   ]
 }

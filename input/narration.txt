@@ -1,23 +1,21 @@
-Daily News for Saturday, December 5, 2026.
+Daily News for Sunday, December 6, 2026.
+
+Artificial intelligence.
+
+OpenAI and Anthropic jointly disclosed previously unknown weaknesses in the mathematics underlying some internet cryptography, found while testing unreleased frontier models. Both companies say the flaws are not an immediate widespread threat, have notified the United States government, and will migrate their own systems to post quantum cryptography by mid 2027.
 
 Quantum computing.
 
-Finland's VTT Technical Research Centre and IQM Quantum Computers commissioned a 150 qubit superconducting quantum computer in Espoo, the first phase of a planned 300 qubit system, alongside the launch of the 500 million euro Kvanttinova quantum and chip fabrication hub, attended by Finland's president.
+The United Kingdom awarded more than 140 million pounds to eleven quantum computing firms, including Rigetti, IQM, IonQ, and Quantinuum, to build independent hardware testbeds across superconducting, trapped ion, photonic, and neutral atom platforms, as a gateway to further funding of up to 75 million pounds per company. Separately, IBM Research published a fault tolerant algorithm that cuts the logical qubits and gate count needed to factor a narrow class of structured integers by roughly half, a theoretical efficiency gain that does not extend to breaking standard encryption like RSA.
 
 United States stock market.
 
-November payrolls fell by 6,000 versus an expected gain of 86,000, and unemployment ticked down to 4 percent only because the labor force shrank, raising doubts about the Federal Reserve's December rate decision.
-
-Nvidia missed its second consecutive SEC filing deadline amid an ongoing investigation tied to CEO Jensen Huang, triggering a semiconductor sector selloff that pulled the Nasdaq down about 2.3 percent while the S&P 500 fell 1.4 percent and the Dow slipped 0.7 percent.
+A Wall Street Journal report that OpenAI's annualized revenue has stalled near 50 billion dollars, about 20 percent below its internal fourth quarter target, tied to a lukewarm reception for its GPT 6.2 model, triggered a fresh sell off in AI infrastructure stocks, with Broadcom falling nearly 8 percent, AMD 8 percent, and CoreWeave over 12 percent.
 
 Czech Republic and Slovakia.
 
-Czech average wages for the third quarter of 2026 rose 5.8 percent, or 3.7 percent in real terms, to 50,463 koruna, coming in below forecasts and signaling cooling wage growth ahead of the central bank's December meeting.
-
-Slovakia's energy regulator finalized 2027 household prices. Electricity falls about 1 percent and regulated gas for vulnerable customers drops nearly 10 percent, though eligibility for energy aid will be reassessed using updated income data.
+European Union negotiators provisionally agreed to extend the carbon border tariff to finished goods including washing machines, fridges, and heat pumps starting in 2028, a move expected to add to the price of imported appliances. Separately, survey data show Czech shoppers pulling back sharply from Temu and Shein as new European Union customs duties on low value parcels take effect, shifting spending toward discount chains and physical stores.
 
 China.
 
-A truck fire inside the Jikeng highway tunnel in Fujian province killed 26 people overnight, after flames and smoke trapped vehicles near the tunnel exit.
-
-The Dutch government rejected a US compromise that would have let ASML service already installed lithography machines in China in exchange for accepting the broader Match Act export controls, demanding instead that the bill be dropped entirely.
+A Shanghai court refused to enforce a roughly 70 million dollar United States arbitration award against a Shanghai based AI company, citing data sovereignty, in what is reported as the first ruling of its kind in China. Separately, the United States House of Representatives is fast tracking a bipartisan bill that would bar Chinese linked connected vehicles, software, and hardware from the American market for up to fifteen years, with a vote expected the week of December 7th.
