@@ -1,7 +1,39 @@
-Daily News for Monday, December 7, 2026.
+Daily News for Tuesday, December 8, 2026.
+
+Artificial intelligence.
+
+The National Security Agency is reportedly weighing formal restrictions, including security clearances, on artificial intelligence research into cryptography, following disclosures by OpenAI and Anthropic of weaknesses in encryption math. Bitcoin briefly fell as much as twenty percent on fears that AI could threaten wallet security, while Google said it has not paused its own research and has moved up its shift to post-quantum encryption, now targeting 2029.
+
+Quantum computing.
+
+IonQ signed a multi-year agreement with Utah's Notch Compute to deploy a hundred qubit Tempo quantum computer, a two node quantum key distribution system, and an optical atomic clock, combining quantum computing, networking, and precision timing at a single site.
+
+Quantum chip foundry Anderon and Rigetti Computing signed a manufacturing agreement giving Rigetti access to Anderon's three hundred millimeter wafer production line in Albany, New York, with Rigetti completing its first processor tapeout there.
+
+Canadian quantum computing startup Nord Quantique more than doubled its Series A funding to sixty four million dollars at a valuation of one point four billion dollars, backing its error corrected bosonic qubit hardware.
+
+United States stock market.
+
+Nvidia shares fell nearly six percent Monday, dragging chipmakers lower, as fallout continued from its disclosure of material weaknesses in financial controls tied to the investigation of CEO Jensen Huang. Nvidia is now searching for its first chief compliance officer, and Huang faces a closed door House Intelligence Committee hearing on December 10.
+
+Traders now overwhelmingly expect the Federal Reserve to raise interest rates a quarter point at Wednesday's meeting, reversing earlier bets on a cut, even as President Trump publicly called for a large rate cut over the weekend.
+
+Czech Republic and Slovakia.
+
+Slovakia's labor ministry says at least two hundred thousand pensions will be recalculated in 2027, and eventually around one million, mostly for mothers, after maternity and parental leave periods were found to improperly lower pension amounts. Back payments will be retroactive to January 2026.
+
+Prague's water and sewage rate will rise four point two percent next year, to about one hundred forty six crowns per cubic meter, under a schedule set in 2022 to fund infrastructure renewal.
+
+The Czech government canceled this year's auction supporting new wind power capacity, with the industry minister calling last year's clearing price of over three thousand crowns per megawatt hour too expensive compared with new nuclear power.
+
+Slovakia's parliament passed a measure letting the state appoint a special recipient for child allowance payments or restrict them over a parent's conduct. Disability rights advocates have asked President Pellegrini not to sign it, warning that children could bear the consequences.
+
+PPF Group.
+
+PPF's new asset manager, Arvum, launched its first two retail mutual funds, a bond fund and an equity fund, to be distributed through PPF banka and Air Bank, with four more funds in the regulatory pipeline.
 
 China.
 
-China's premier air show, Airshow China, opened today in Zhuhai for its thirtieth anniversary, running through December 13th. Highlights include the J-20A stealth fighter's first public flight demonstration, the J-35A stealth fighter's first static display, the first appearance of People's Liberation Army Navy warships at the event, and newly unveiled humanoid and quadruped military robots, among more than 3,000 pieces of equipment on display.
+China named Vice Premier Zhang Guoqing as Shanghai's Communist Party secretary, replacing Chen Jining, who was placed under a corruption investigation. Analysts see the appointment as a possible step toward a future seat on the Politburo Standing Committee.
 
-Chinese authorities released new details on last week's deadly tunnel fire in Fujian province. A preliminary investigation found the truck driver responsible detached his cab and fled the scene, letting a burning trailer fill the Jikeng tunnel with smoke; the fire killed twenty six people. Four suspects, including the truck and bus drivers, have been detained as a provincial investigation team reviews the emergency response.
+German Foreign Minister Johann Wadephul met China's Wang Yi in Beijing for their ninth strategic dialogue, focused on reducing the bilateral trade imbalance and securing cooperation on rare earth and critical raw material supplies.

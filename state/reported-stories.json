@@ -2,74 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "sparrow-quantum-500m-photon-source",
-      "reported_date": "2026-09-08",
-      "event_date": "2026-09-07",
-      "category": "Quantum Computing",
-      "entities": [
-        "Sparrow Quantum",
-        "Ruhr University Bochum"
-      ],
-      "event_type": "hardware_breakthrough",
-      "canonical_summary": "Sparrow Quantum and Ruhr University Bochum unveiled a deterministic single-photon source delivering over 500 million usable photons per second into optical fiber, the highest single-photon flux reported to date.",
-      "source_url": "https://thequantuminsider.com/2026/09/07/sparrow-quantum-sets-record-with-500-million-usable-photons-per-second/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-august-trade-surplus-surge",
-      "reported_date": "2026-09-08",
-      "event_date": "2026-09-08",
-      "category": "China",
-      "entities": [
-        "China General Administration of Customs"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "China's customs agency reported August exports rose 25% year-over-year and imports rose 28.2%, widening the trade surplus to $119.1 billion, driven by demand for autos, semiconductors and AI infrastructure hardware.",
-      "source_url": "https://www.clickorlando.com/business/2026/09/08/chinas-exports-pick-up-in-august-jumping-25-on-strong-demand-for-autos-and-high-tech-goods/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-wuhan-yangtze-dumping-investigation",
-      "reported_date": "2026-09-08",
-      "event_date": "2026-09-07",
-      "category": "China",
-      "entities": [
-        "Wuhan Ecology and Environment Bureau"
-      ],
-      "event_type": "environmental_incident",
-      "canonical_summary": "Chinese authorities in Wuhan launched an investigation after drone footage showed barges dumping an unidentified black substance into the Yangtze River near an islet supplying the city's drinking water.",
-      "source_url": "https://www.scmp.com/news/china/article/3366675/rare-drone-film-suspected-dumping-spurs-chinese-agencies-investigation",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-2027-minimum-wage-24900",
-      "reported_date": "2026-09-08",
-      "event_date": "2026-09-07",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech government",
-        "Ales Juchelka"
-      ],
-      "event_type": "economic_policy",
-      "canonical_summary": "The Czech government approved a 2027 minimum wage of 24,900 crowns per month, an 11.2% increase, effective January 1, 2027, with related insurance-payment increases for self-employed workers.",
-      "source_url": "https://www.mesec.cz/aktuality/minimalni-mzda-vzroste-o-2500-kc-na-24-900-korun-zvysuji-se-i-zalohy-pro-obzp-a-osvc/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-fuel-margin-cap-rejected",
-      "reported_date": "2026-09-08",
-      "event_date": "2026-09-07",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech government",
-        "Andrej Babis"
-      ],
-      "event_type": "policy_decision",
-      "canonical_summary": "The Czech government decided not to reinstate caps on fuel retailer margins, with PM Andrej Babis attributing rising pump prices to refinery capacity shortages and Middle East supply disruption rather than retailer markups.",
-      "source_url": "https://www.respekt.cz/informacni-servis/marze-prodejcu-paliv-vlada-stropovat-nebude-jsou-pry-nizke-2026-09-07-14-20",
-      "material_update_of": null
-    },
-    {
       "event_id": "openai-navier-stokes-proof-claim-dispute",
       "reported_date": "2026-09-09",
       "event_date": "2026-09-08",
@@ -12934,6 +12866,191 @@
       "canonical_summary": "Chinese state media disclosed new findings on the December 5 Jikeng Tunnel truck fire in Fujian that killed 26 people: a preliminary investigation found the truck driver detached his cab and fled, leaving a burning trailer to fill the tunnel with smoke, and authorities have detained four suspects, including the truck and bus drivers, as a provincial investigation team reviews the emergency response.",
       "source_url": "https://www.houstonpublicmedia.org/npr/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
       "material_update_of": "china-fujian-tunnel-fire-26-dead"
+    },
+    {
+      "event_id": "nsa-ai-cryptography-restrictions-bitcoin-selloff",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "AI",
+      "entities": [
+        "NSA",
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "event_type": "regulatory_development",
+      "canonical_summary": "The NSA is reportedly weighing formal restrictions, including security clearances, on AI cryptography research after OpenAI and Anthropic disclosed encryption weaknesses; Bitcoin briefly fell as much as 20% on related fears, while Google said it has not paused research and moved up its post-quantum migration target to 2029.",
+      "source_url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+      "material_update_of": "openai-anthropic-cryptography-vulnerability-disclosure"
+    },
+    {
+      "event_id": "ionq-notch-compute-utah-deployment",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "Quantum Computing",
+      "entities": [
+        "IonQ",
+        "Notch Compute"
+      ],
+      "event_type": "product_deployment",
+      "canonical_summary": "IonQ signed a multi-year, multi-product agreement with Utah's Notch Compute to deploy a 100-qubit Tempo quantum computer, a two-node Clavis XGR QKD networking system, and an Evergreen-30 optical atomic clock at one site.",
+      "source_url": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Notch-Compute-Sign-a-Multi-Year-Multi-Product-Agreement-to-Bring-Quantum-Computing-Networking-and-Sensing-to-Utah/default.aspx",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anderon-rigetti-300mm-wafer-manufacturing",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "Quantum Computing",
+      "entities": [
+        "Anderon",
+        "Rigetti Computing"
+      ],
+      "event_type": "manufacturing_agreement",
+      "canonical_summary": "Anderon and Rigetti Computing signed a manufacturing agreement giving Rigetti access to Anderon's 300mm superconducting qubit wafer line in Albany, NY, with Rigetti completing its first QPU tapeout on the line.",
+      "source_url": "https://www.newswire.ca/news-releases/anderon-and-rigetti-computing-sign-manufacturing-agreement-to-accelerate-commercial-production-of-quantum-processors-877315066.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nord-quantique-series-a-64m",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "Quantum Computing",
+      "entities": [
+        "Nord Quantique"
+      ],
+      "event_type": "funding_round",
+      "canonical_summary": "Nord Quantique more than doubled its Series A to $64M at a $1.4B valuation, backing its hardware-efficient error-corrected bosonic-qubit approach targeting fault tolerance by 2030.",
+      "source_url": "https://www.nordquantique.com/articles/nord-quantique-more-than-doubles-series-a-to-us64m-as-additional-investors-join/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nvidia-cco-search-house-intel-hearing-dec10",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "US Stock Market",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "event_type": "corporate_governance_update",
+      "canonical_summary": "Nvidia shares fell nearly 6% Dec 7 as fallout continued from its material-weakness/10-Q delay disclosure; Nvidia began searching for its first chief compliance officer, and Huang is now scheduled for a closed-door House Intelligence Committee hearing on Dec 10.",
+      "source_url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
+      "material_update_of": "nvidia-second-missed-10q-deadline-chip-selloff"
+    },
+    {
+      "event_id": "fed-rate-hike-pricing-shift-dec2026",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "US Stock Market",
+      "entities": [
+        "Federal Reserve"
+      ],
+      "event_type": "monetary_policy_expectation",
+      "canonical_summary": "Traders shifted to overwhelmingly pricing a quarter-point Fed rate hike (not a cut) at the Dec 9 FOMC meeting, reversing earlier cut expectations, as Trump publicly called for a large rate cut.",
+      "source_url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-pension-childcare-period-recalculation",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Slovakia Ministry of Labour",
+        "Socialna poistovna"
+      ],
+      "event_type": "policy_implementation",
+      "canonical_summary": "Slovakia's labor ministry said at least 200,000 pensions will be recalculated in 2027, eventually about 1 million (mostly mothers), after maternity/parental leave periods were found to improperly lower pension amounts; back payments retroactive to Jan 2026.",
+      "source_url": "https://www.teraz.sk/ekonomika/e-tomas-v-roku-2027-by-malo-prepoc/1013504-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "prague-water-sewage-rate-hike-2027",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Prague Water Supply and Sewerage (PVK)"
+      ],
+      "event_type": "price_change",
+      "canonical_summary": "Prague's water and sewage rate will rise 4.2% in 2027 to CZK 146.26 per cubic meter, under a 2022 schedule funding infrastructure renewal.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/vodne-a-stocne-v-praze-vzroste-pristi-rok-o-42-procenta-na-14626-kc/2912023",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-wind-power-auction-cancelled-2026",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Ministry of Industry and Trade"
+      ],
+      "event_type": "regulatory_decision",
+      "canonical_summary": "The Czech government canceled this year's auction supporting up to 335 MW of new wind capacity, with the industry minister calling last year's clearing price (over CZK 3,000/MWh) too expensive versus new nuclear power.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/stat-letos-nevypise-aukci-na-podporu-novych-vetrnych-elektraren/2911918",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-child-allowance-special-recipient-law",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Slovakia National Council",
+        "President Peter Pellegrini"
+      ],
+      "event_type": "legislation",
+      "canonical_summary": "Slovakia's parliament passed an amendment widening grounds for the state to appoint a 'special recipient' for child allowance payments or restrict them over a parent's conduct; disability-rights advocates asked President Pellegrini not to sign it.",
+      "source_url": "https://www.teraz.sk/ekonomika/z-stavrovska-poziadala-prezidenta-ab/1013553-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "ppf-arvum-mutual-funds-launch",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "PPF Group",
+      "entities": [
+        "PPF Group",
+        "Arvum",
+        "PPF banka",
+        "Air Bank"
+      ],
+      "event_type": "product_launch",
+      "canonical_summary": "PPF's asset manager Arvum launched its first two retail mutual funds (a bond fund and an equity fund) for distribution via PPF banka and Air Bank, with four more funds in the regulatory pipeline.",
+      "source_url": "https://www.ppf.eu/en/press-release/investicni-spolecnost-arvum-uvadi-na-trh-sve-prvni-podilove-fondy",
+      "material_update_of": "ppf-arvum-cnb-fund-approval"
+    },
+    {
+      "event_id": "china-zhang-guoqing-shanghai-party-chief",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "China",
+      "entities": [
+        "Zhang Guoqing",
+        "Chen Jining",
+        "CCP Shanghai Municipal Committee"
+      ],
+      "event_type": "personnel_appointment",
+      "canonical_summary": "China named Vice Premier Zhang Guoqing as Shanghai's Communist Party secretary, replacing Chen Jining who was placed under corruption investigation; analysts see it as a possible step toward a future Politburo Standing Committee seat.",
+      "source_url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
+      "material_update_of": "china-shanghai-chen-jining-investigation"
+    },
+    {
+      "event_id": "germany-china-ninth-strategic-dialogue-dec2026",
+      "reported_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "category": "China",
+      "entities": [
+        "Johann Wadephul",
+        "Wang Yi",
+        "Germany",
+        "China"
+      ],
+      "event_type": "diplomatic_meeting",
+      "canonical_summary": "German FM Johann Wadephul met China's Wang Yi in Beijing for their 9th Strategic Dialogue, focused on reducing the bilateral/EU-China trade imbalance and cooperation on rare earths and critical raw materials.",
+      "source_url": "http://en.people.cn/n3/2026/1208/c90000-20527045.html",
+      "material_update_of": null
     }
   ]
 }
