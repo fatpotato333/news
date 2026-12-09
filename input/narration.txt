@@ -1,39 +1,29 @@
-Daily News for Tuesday, December 8, 2026.
+Daily News for Wednesday, December 9, 2026.
 
 Artificial intelligence.
 
-The National Security Agency is reportedly weighing formal restrictions, including security clearances, on artificial intelligence research into cryptography, following disclosures by OpenAI and Anthropic of weaknesses in encryption math. Bitcoin briefly fell as much as twenty percent on fears that AI could threaten wallet security, while Google said it has not paused its own research and has moved up its shift to post-quantum encryption, now targeting 2029.
+OpenAI said it used its Codex and Daybreak AI models to help find and responsibly disclose a critical vulnerability chain affecting Microsoft Exchange Server and SharePoint Server, working with Microsoft and the Cybersecurity and Infrastructure Security Agency to build temporary protections before a full patch was ready.
 
-Quantum computing.
+Nvidia said Perplexity's new AI agent platform, called Perplexity Computer, runs on Nvidia's accelerated computing hardware and its open Nemotron models, with Perplexity joining roughly twenty other models under Nvidia's Nemotron model coalition as a founding member.
 
-IonQ signed a multi-year agreement with Utah's Notch Compute to deploy a hundred qubit Tempo quantum computer, a two node quantum key distribution system, and an optical atomic clock, combining quantum computing, networking, and precision timing at a single site.
+Microsoft president Brad Smith published a new call for the United States Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027. His proposals include legal limits on the most dangerous AI capabilities and mandatory government review of the most advanced models before they are released.
 
-Quantum chip foundry Anderon and Rigetti Computing signed a manufacturing agreement giving Rigetti access to Anderon's three hundred millimeter wafer production line in Albany, New York, with Rigetti completing its first processor tapeout there.
-
-Canadian quantum computing startup Nord Quantique more than doubled its Series A funding to sixty four million dollars at a valuation of one point four billion dollars, backing its error corrected bosonic qubit hardware.
+Google Research and the World Meteorological Organization reported results from a three year flood forecasting pilot run with national agencies in Czechia, Nigeria, Uruguay and Vietnam. Adding local river gauge data to Google's AI flood model measurably improved its forecast accuracy, and the WMO is now expanding the program to more modeling centers and national agencies.
 
 United States stock market.
 
-Nvidia shares fell nearly six percent Monday, dragging chipmakers lower, as fallout continued from its disclosure of material weaknesses in financial controls tied to the investigation of CEO Jensen Huang. Nvidia is now searching for its first chief compliance officer, and Huang faces a closed door House Intelligence Committee hearing on December 10.
-
-Traders now overwhelmingly expect the Federal Reserve to raise interest rates a quarter point at Wednesday's meeting, reversing earlier bets on a cut, even as President Trump publicly called for a large rate cut over the weekend.
+US stocks closed lower on Tuesday, with the Dow down about three quarters of one percent, the S and P 500 down roughly one point two percent, and the Nasdaq down nearly one point seven percent, while the VIX volatility index jumped over nine percent, as investors grew cautious heading into Wednesday's Federal Reserve interest rate decision.
 
 Czech Republic and Slovakia.
 
-Slovakia's labor ministry says at least two hundred thousand pensions will be recalculated in 2027, and eventually around one million, mostly for mothers, after maternity and parental leave periods were found to improperly lower pension amounts. Back payments will be retroactive to January 2026.
+Czech National Bank board member Jakub Seidler said he no longer sees a need for further interest rate hikes and now leans toward holding the rate steady at the bank's December 17 meeting, though he expects a temporary rise in inflation toward four percent in January as a renewable energy subsidy fee lapses.
 
-Prague's water and sewage rate will rise four point two percent next year, to about one hundred forty six crowns per cubic meter, under a schedule set in 2022 to fund infrastructure renewal.
+Czech average mortgage rates fell for the first time in eight months, dropping from five point nine six percent to five point eight one percent in December, trimming the monthly payment on a typical mortgage by more than three hundred korunas, though payments remain well above year ago levels.
 
-The Czech government canceled this year's auction supporting new wind power capacity, with the industry minister calling last year's clearing price of over three thousand crowns per megawatt hour too expensive compared with new nuclear power.
+Slovakia's parliament gave final approval to a new, permanent income tax exemption for a parent who personally raised four or more children to adulthood, and separately raised the one time birth allowance from about eight hundred thirty euros to one thousand euros for a first through fourth child, both effective January first.
 
-Slovakia's parliament passed a measure letting the state appoint a special recipient for child allowance payments or restrict them over a parent's conduct. Disability rights advocates have asked President Pellegrini not to sign it, warning that children could bear the consequences.
-
-PPF Group.
-
-PPF's new asset manager, Arvum, launched its first two retail mutual funds, a bond fund and an equity fund, to be distributed through PPF banka and Air Bank, with four more funds in the regulatory pipeline.
+Slovakia's parliament also gave final approval confirming that the country's financial transaction tax will only end starting January 2028, a year later than Prime Minister Fico originally promised, meaning businesses and self employed people keep paying it through all of 2027.
 
 China.
 
-China named Vice Premier Zhang Guoqing as Shanghai's Communist Party secretary, replacing Chen Jining, who was placed under a corruption investigation. Analysts see the appointment as a possible step toward a future seat on the Politburo Standing Committee.
-
-German Foreign Minister Johann Wadephul met China's Wang Yi in Beijing for their ninth strategic dialogue, focused on reducing the bilateral trade imbalance and securing cooperation on rare earth and critical raw material supplies.
+The European Commission unveiled a sweeping package of new trade and economic security tools meant to reduce the EU's dependence on China. The package includes faster emergency tariff powers, a so called kill switch able to quickly exclude foreign firms from the EU market, and new limits on remote access to and data collection by foreign made connected vehicles. An internal Commission document found China is the leading supplier in two hundred nine of four hundred forty one product categories the EU considers strategically dependent, together worth about two hundred eighty billion euros in imports.
