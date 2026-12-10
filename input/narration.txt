@@ -1,29 +1,15 @@
-Daily News for Wednesday, December 9, 2026.
+Daily News for Thursday, December 10, 2026.
 
-Artificial intelligence.
+Quantum computing.
 
-OpenAI said it used its Codex and Daybreak AI models to help find and responsibly disclose a critical vulnerability chain affecting Microsoft Exchange Server and SharePoint Server, working with Microsoft and the Cybersecurity and Infrastructure Security Agency to build temporary protections before a full patch was ready.
-
-Nvidia said Perplexity's new AI agent platform, called Perplexity Computer, runs on Nvidia's accelerated computing hardware and its open Nemotron models, with Perplexity joining roughly twenty other models under Nvidia's Nemotron model coalition as a founding member.
-
-Microsoft president Brad Smith published a new call for the United States Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027. His proposals include legal limits on the most dangerous AI capabilities and mandatory government review of the most advanced models before they are released.
-
-Google Research and the World Meteorological Organization reported results from a three year flood forecasting pilot run with national agencies in Czechia, Nigeria, Uruguay and Vietnam. Adding local river gauge data to Google's AI flood model measurably improved its forecast accuracy, and the WMO is now expanding the program to more modeling centers and national agencies.
+Google Quantum AI, working with researchers from Sweden's KTH Royal Institute of Technology, published a new theoretical estimate showing that splitting Shor's algorithm across a network of roughly thirteen to thirty seven linked quantum computers could cut the time to recover a Bitcoin private key to about twenty one seconds, down from an earlier nine minute estimate. No such networked fault tolerant machine exists yet; this is a modeled projection, not a demonstration.
 
 United States stock market.
 
-US stocks closed lower on Tuesday, with the Dow down about three quarters of one percent, the S and P 500 down roughly one point two percent, and the Nasdaq down nearly one point seven percent, while the VIX volatility index jumped over nine percent, as investors grew cautious heading into Wednesday's Federal Reserve interest rate decision.
+The Federal Reserve raised its benchmark interest rate a quarter point on Wednesday, to a range of four to four and a quarter percent, saying inflation remains elevated. Major indexes swung sharply during the announcement before closing little changed, while regional bank stocks extended a losing streak.
+
+Nvidia filed a long delayed quarterly report on Wednesday, its first late filing since 2006, disclosing material weaknesses in its internal financial controls. The weaknesses stem from a board investigation into chief executive Jensen Huang's undisclosed relationship with a former executive at supplier Megaspeed.
 
 Czech Republic and Slovakia.
 
-Czech National Bank board member Jakub Seidler said he no longer sees a need for further interest rate hikes and now leans toward holding the rate steady at the bank's December 17 meeting, though he expects a temporary rise in inflation toward four percent in January as a renewable energy subsidy fee lapses.
-
-Czech average mortgage rates fell for the first time in eight months, dropping from five point nine six percent to five point eight one percent in December, trimming the monthly payment on a typical mortgage by more than three hundred korunas, though payments remain well above year ago levels.
-
-Slovakia's parliament gave final approval to a new, permanent income tax exemption for a parent who personally raised four or more children to adulthood, and separately raised the one time birth allowance from about eight hundred thirty euros to one thousand euros for a first through fourth child, both effective January first.
-
-Slovakia's parliament also gave final approval confirming that the country's financial transaction tax will only end starting January 2028, a year later than Prime Minister Fico originally promised, meaning businesses and self employed people keep paying it through all of 2027.
-
-China.
-
-The European Commission unveiled a sweeping package of new trade and economic security tools meant to reduce the EU's dependence on China. The package includes faster emergency tariff powers, a so called kill switch able to quickly exclude foreign firms from the EU market, and new limits on remote access to and data collection by foreign made connected vehicles. An internal Commission document found China is the leading supplier in two hundred nine of four hundred forty one product categories the EU considers strategically dependent, together worth about two hundred eighty billion euros in imports.
+The Czech Chamber of Deputies approved a new platform work law on Wednesday by a vote of one hundred thirty one to zero. The law creates a legal presumption that couriers and app based drivers are employees entitled to standard labor protections, and now moves to the Senate.
