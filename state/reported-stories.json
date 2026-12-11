@@ -2,223 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "microsoft-38gw-datacenter-capacity-plan-2032",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "AI",
-      "entities": [
-        "Microsoft"
-      ],
-      "event_type": "infrastructure_plan",
-      "canonical_summary": "Bloomberg reported Microsoft plans to grow global data center capacity from about 12 gigawatts today to more than 38 gigawatts by 2032, with AI-dedicated capacity growing roughly nineteen-fold, following recent capacity shortages that forced Microsoft to turn away cloud and AI business; unconfirmed by Microsoft directly, sourced to people familiar with the matter.",
-      "source_url": "https://www.bloomberg.com/news/features/2026-09-10/microsoft-ai-focused-data-center-plan-to-add-26-gigawatts-of-compute",
-      "material_update_of": null
-    },
-    {
-      "event_id": "openai-agents-api-public-beta",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "AI",
-      "entities": [
-        "OpenAI"
-      ],
-      "event_type": "api_launch",
-      "canonical_summary": "OpenAI opened public beta access to its new Agents API, exposing the Codex harness (session management, tool orchestration, context compaction, sandboxed execution, subagents) via a single API call at no fee beyond standard token/tool usage, running in an OpenAI-managed sandbox, customer infrastructure, or a partner sandbox.",
-      "source_url": "https://openai.com/index/introducing-the-agents-api/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "anthropic-sept-2026-threat-intel-report-alibaba-distillation",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "AI",
-      "entities": [
-        "Anthropic",
-        "Alibaba"
-      ],
-      "event_type": "safety_disclosure",
-      "canonical_summary": "Anthropic published its September 2026 threat intelligence report disclosing it disrupted what it called its largest measured case of chain-of-thought distillation, in which Alibaba extracted up to roughly 3 million exchanges a day (151 million-plus from May to July) from Claude Opus 4.6/4.7 to train its Qwen 3.5-3.7 models, and separately blocked attempts to misuse Claude for bioweapons research and drone-swarm attack planning.",
-      "source_url": "https://www.anthropic.com/news",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ibm-lockheed-swiss-quantum-hub-eth-zurich",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "Quantum Computing",
-      "entities": [
-        "IBM",
-        "Lockheed Martin",
-        "ETH Zurich",
-        "CSCS"
-      ],
-      "event_type": "deployment_partnership",
-      "canonical_summary": "IBM and Lockheed Martin announced a defense-offset-funded Swiss Quantum Innovation Hub at ETH Zurich, anchored by Switzerland's first IBM quantum computer, an IBM Quantum System Two running a Nighthawk processor, to be installed at the Swiss National Supercomputing Centre in Lugano by end of 2026, with research focused on quantum sensing for navigation and additive manufacturing of metal alloys.",
-      "source_url": "https://newsroom.ibm.com/2026-09-10-ibm,-lockheed-martin-announce-swiss-quantum-innovation-hub-at-eth-zurich,-anchored-by-switzerlands-first-ibm-quantum-computer",
-      "material_update_of": null
-    },
-    {
-      "event_id": "iqm-lumi-ai-factory-logical-qubit-roadmap",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "Quantum Computing",
-      "entities": [
-        "IQM",
-        "LUMI AI Factory",
-        "CSC Finland"
-      ],
-      "event_type": "logical_qubit_roadmap",
-      "canonical_summary": "IQM announced a three-stage plan to deploy 'LUMI-IQ' at CSC's Kajaani, Finland data center: a 150-physical-qubit Halocene H4 system with early error correction in 2027, real-time error correction in 2028, and a Halocene H5 system in 2029 supporting up to 9 logical qubits, billed as Europe's first superconducting quantum computer with logical qubits.",
-      "source_url": "https://iqm.tech/press-releases/lumi-ai-factory-selects-iqm-to-deploy-advanced-quantum-computer-accelerating-hybrid-hpc-and-ai-development/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-stocks-ppi-oil-107-fourth-day-decline",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "US Stock Market",
-      "entities": [
-        "S&P 500",
-        "Dow Jones",
-        "Nasdaq",
-        "Federal Reserve",
-        "Brent crude"
-      ],
-      "event_type": "macro_market_move",
-      "canonical_summary": "US stocks fell for a fourth straight session as August PPI rose 0.4% m/m and 5.4% y/y, above forecast, reinforcing bets the Fed could hike rather than cut at its September 15-16 meeting; Treasury yields climbed toward 5% and Brent crude surged over 6% intraday above $107/barrel, its highest since July, amid intensifying US-Iran conflict.",
-      "source_url": "https://www.cnbc.com/2026/09/10/ppi-inflation-report-august-2026.html",
-      "material_update_of": "us-stocks-oil-100-iran-fed-hike-odds-sept9"
-    },
-    {
-      "event_id": "oracle-q1-fy2027-record-backlog-earnings-surge",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "US Stock Market",
-      "entities": [
-        "Oracle"
-      ],
-      "event_type": "earnings_beat",
-      "canonical_summary": "Oracle shares rose as much as 4-7% after hours after Q1 FY2027 revenue rose 30% y/y to $19.35B, cloud infrastructure revenue rose 121% to $7.4B, and remaining performance obligations hit a record $664B (+$209B y/y) on more than $30B of new AI cloud contracts signed in the quarter; FY27 revenue guidance was raised to at least $90B.",
-      "source_url": "https://www.cnbc.com/2026/09/10/oracle-orcl-q1-earnings-report-2027.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "adobe-q3-fy2026-ai-arr-surge-cautious-outlook",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "US Stock Market",
-      "entities": [
-        "Adobe"
-      ],
-      "event_type": "earnings_mixed",
-      "canonical_summary": "Adobe reported record Q3 FY2026 revenue of $6.76B (+13% y/y) and non-GAAP EPS of $6.13, both slightly ahead of estimates, with AI-first ARR topping $650M (+150%+ y/y) and raised full-year guidance; shares nonetheless fell about 2.3% in regular trading and further after hours on a cautious near-term outlook.",
-      "source_url": "https://www.stocktitan.net/news/ADBE/adobe-reports-record-q3-eqfptdv2yclp.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "eu-cyber-resilience-act-reporting-duties-effective",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-11",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "European Commission",
-        "ENISA",
-        "NUKIB",
-        "SK-CERT"
-      ],
-      "event_type": "regulation_effective",
-      "canonical_summary": "EU Cyber Resilience Act Article 14 incident-reporting duties took effect September 11, 2026, requiring manufacturers of connected digital products sold in the EU (including Czechia and Slovakia) to report actively exploited vulnerabilities within 24 hours and severe incidents via national CSIRTs (NUKIB, SK-CERT) to a single EU reporting platform shared with ENISA, the CRA's first enforceable compliance deadline.",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-eet-2-0-card-payments-chamber-override",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-09",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Chamber of Deputies",
-        "Czech Senate",
-        "Ministry of Finance"
-      ],
-      "event_type": "legislation_passed",
-      "canonical_summary": "The Czech Chamber of Deputies voted down Senate amendments and reaffirmed renewed electronic sales-records legislation (EET 2.0) requiring businesses to register card payments in addition to cash starting January 1, 2027; the Senate had sought to exclude card payments, now rejected. The law goes to President Pavel for signature and affects nearly all Czech merchants and the self-employed.",
-      "source_url": "https://portal.pohoda.cz/rychle-zpravy/snemovna-stvrdila-zavedeni-eet-2-0/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-building-act-chamber-overrides-senate-finalized",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-09",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Chamber of Deputies",
-        "Czech Senate",
-        "Ministry for Regional Development"
-      ],
-      "event_type": "legislation_passed",
-      "canonical_summary": "The Czech Chamber of Deputies (104-53) overrode the Senate's August 20 rejection and reaffirmed the Building Act amendment centralizing building-permit decisions into a unified state building-office system with 'one stamp' approval, intended to speed permitting from around November 2026, with the office reform itself effective January 1, 2027; the bill now goes to President Pavel for signature.",
-      "source_url": "https://www.respekt.cz/informacni-servis/snemovna-prehlasovala-senat-a-stvrdila-koalicni-novelu-stavebniho-zakona-2026-09-09-19-11",
-      "material_update_of": "czech-senate-rejects-building-act-amendment"
-    },
-    {
-      "event_id": "czech-mortgage-rates-sixth-rise-5-51pct",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-09",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Banking Association",
-        "Hypoindex"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "The September Hypoindex showed the average Czech mortgage rate rose to 5.51% (+0.09pp month-on-month), a sixth consecutive monthly rise and the highest since summer 2024, up from a March 2026 low of 4.89%; for a model CZK 3.5m/25-year mortgage this adds about CZK 1,280 a month versus March, with no near-term decline expected.",
-      "source_url": "https://www.ceskenoviny.cz/zpravy/hypoindex-prumerna-sazba-hypotek-je-nejvys-za-dva-roky/2872042",
-      "material_update_of": "czech-mortgage-rates-fifth-rise"
-    },
-    {
-      "event_id": "china-iran-barter-sanctions-evasion-zhuhai-zhenrong",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "China",
-      "entities": [
-        "Zhuhai Zhenrong",
-        "ChuXin",
-        "Iran"
-      ],
-      "event_type": "sanctions_evasion_disclosure",
-      "canonical_summary": "A Reuters investigation revealed Iran has used a China-based barter mechanism, trading oil for credits toward Chinese imports, to bypass US sanctions, routing an estimated $2-2.5 billion over the past year through China-based entity ChuXin tied to state oil trader Zhuhai Zhenrong, funding purchases including, in at least one case, military/air-defense equipment.",
-      "source_url": "https://www.usnews.com/news/world/articles/2026-09-10/exclusive-how-a-billion-dollar-sanctions-dodge-kept-chinese-goods-flowing-to-iran",
-      "material_update_of": null
-    },
-    {
-      "event_id": "deepseek-citic-securities-star-market-ipo-prep",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-09",
-      "category": "China",
-      "entities": [
-        "DeepSeek",
-        "CITIC Securities"
-      ],
-      "event_type": "ipo_preparation",
-      "canonical_summary": "Bloomberg reported DeepSeek has retained CITIC Securities among four underwriters for pre-IPO tutoring ahead of a planned Shanghai STAR Market listing, aiming to file this year; a concurrent pre-IPO funding round could value DeepSeek around 500 billion yuan (roughly $75 billion), a first concrete step toward a landmark domestic listing for a Chinese AI company.",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/deepseek-taps-citic-securities-shanghai-120650036.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-jiangxi-suichuan-landslide-toll-16-confirmed",
-      "reported_date": "2026-09-11",
-      "event_date": "2026-09-10",
-      "category": "China",
-      "entities": [
-        "Suichuan County",
-        "Jiangxi provincial government"
-      ],
-      "event_type": "disaster_toll_update",
-      "canonical_summary": "Chinese state media confirmed the death toll from landslides triggered by Typhoon Saudel's remnant rainfall in Suichuan County, Jiangxi has risen to 16 confirmed dead, finalizing a toll that stood at 4 dead and 10 missing as of September 6-7, with over 18,000 people evacuated.",
-      "source_url": "https://news.cgtn.com/news/2026-09-10/news-1QjKEF9sXUQ/p.html",
-      "material_update_of": "china-jiangxi-suichuan-landslide-typhoon-saudel"
-    },
-    {
       "event_id": "openai-binding-ai-safety-regulation-call",
       "reported_date": "2026-09-12",
       "event_date": "2026-09-11",
@@ -12837,6 +12620,192 @@
       "canonical_summary": "The Czech Chamber of Deputies approved the platform work law on Dec 9, 2026 by a vote of 131-0, creating a rebuttable presumption that platform/gig workers (couriers, app-based drivers) are employees entitled to standard labor protections; the bill now moves to the Senate.",
       "source_url": "https://www.ceskenoviny.cz/zpravy/zakon-o-platformove-praci-se-ve-snemovne-priblizil-ke-schvaleni/2905716",
       "material_update_of": "czech-dependent-work-redefinition-debate"
+    },
+    {
+      "event_id": "anthropic-frontier-risk-report-update-dec2026",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "category": "AI",
+      "entities": [
+        "Anthropic"
+      ],
+      "event_type": "safety_disclosure",
+      "canonical_summary": "Anthropic published updates to its August 2026 Risk Report, keeping its 'misalignment' catastrophic risk rating at low but noting the underlying risk rose because its newest internal model is far more capable than what was assessed in August; it downgraded its 'automated AI R&D' risk rating from low to uncertain after a model produced a start-to-finish improvement good enough for direct production use, and will delay pretraining its next frontier model until at least January 2027.",
+      "source_url": "https://www.anthropic.com/news/risk-report-updates",
+      "material_update_of": null
+    },
+    {
+      "event_id": "google-gemini-enterprise-openai-models-global-rollout",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "AI",
+      "entities": [
+        "Google",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "event_type": "product_update",
+      "canonical_summary": "Google is rolling its Gemini Enterprise Agent out globally and will let business customers' agents draw on OpenAI models in addition to Anthropic's Claude (already supported) and Gemini, with the agent auto-selecting which model handles a task; an OpenAI model preview is slated for the week of Dec 14, 2026. This extends Google's Oct 2026 agentic Gemini Enterprise launch, which had already added Claude routing.",
+      "source_url": "https://axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "material_update_of": "google-gemini-enterprise-agentic-launch"
+    },
+    {
+      "event_id": "openai-mazda-ai-automotive-design-simulation",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "AI",
+      "entities": [
+        "OpenAI",
+        "Mazda"
+      ],
+      "event_type": "measurable_implementation_result",
+      "canonical_summary": "OpenAI and Mazda published results of using OpenAI's Astra model via Codex, with Mazda-specific design/simulation tool access, to redesign vehicle parts: a crash-energy-absorbing part reached nearly 2x the simulated energy absorption at lower weight, and a nose panel redesign cut local pressure loss by 12.8%, with parallel agent teams reaching an estimated 9.3% whole-vehicle drag reduction in OpenFOAM simulation on a 2017 Mazda CX-5; a trained surrogate model enabled 1,200+ design trials in 4 hours. All results are simulation-only, not physically validated, and company-reported.",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "exa-500m-series-d-7b-valuation",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "AI",
+      "entities": [
+        "Exa"
+      ],
+      "event_type": "funding",
+      "canonical_summary": "AI-agent search infrastructure startup Exa raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation, roughly 3x its $2.2 billion valuation from a $250 million round seven months earlier; Exa reports about 1 million developers and 8,000 companies using its platform, including Cursor, Cognition, and Lovable.",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "jpmorgan-infleqtion-logical-qubit-mortgage-test",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "category": "Quantum Computing",
+      "entities": [
+        "JPMorganChase",
+        "Infleqtion"
+      ],
+      "event_type": "logical_qubit_demonstration",
+      "canonical_summary": "JPMorganChase and Infleqtion used all 30 logical qubits on Infleqtion's Sqale neutral-atom quantum computer to test grouping simulated home loans into mortgage pools, reaching 89.7% of the classical optimum on a small 9-loan test case; an error-detection/measurement-reconstruction method raised the count of fully rule-compliant results from 13 to 22 out of 9,105 runs. The companies state no quantum advantage is claimed at this scale.",
+      "source_url": "https://infleqtion.com/newsroom/announcements/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "mit-quantum-purity-amplification-protocol",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "Quantum Computing",
+      "entities": [
+        "MIT",
+        "IBM"
+      ],
+      "event_type": "error_correction_advance",
+      "canonical_summary": "MIT researchers (Zhaoyi Li, Takuya Isogawa, Caio Silva, Isaac Chuang, with Honghao Fu of Concordia University) demonstrated a small-scale version of 'quantum purity amplification,' a decades-old theoretical noise-reduction concept, on IBM's 156-qubit Marrakesh and Boston processors using up to five copies of a two-qubit state, improving fidelity by up to about 10 percentage points without needing a detailed noise model; peer-reviewed in PRX Quantum, results called preliminary with neutral-atom and trapped-ion tests planned next.",
+      "source_url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+      "material_update_of": null
+    },
+    {
+      "event_id": "ionq-honeywell-quantum-navigation-cruise-unit",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "Quantum Computing",
+      "entities": [
+        "IonQ",
+        "Honeywell Aerospace"
+      ],
+      "event_type": "quantum_sensing_application",
+      "canonical_summary": "IonQ and Honeywell Aerospace signed a new MOU expanding their quantum-navigation partnership, unveiling a new compact hardware unit ('CRUISE,' Compact Rubidium Unit for Inertial Sensing and Estimation) for GPS-denied aircraft navigation, already flight-tested on Honeywell's Embraer E170 test aircraft; a second E170 test and the first military-aircraft flight test are planned for the coming year.",
+      "source_url": "https://ionq.com/news/ionq-and-honeywell-aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-worst-day-since-nov5-cpi-sticky-inflation",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "category": "US Stock Market",
+      "entities": [
+        "Dow Jones",
+        "S&P 500",
+        "Nasdaq",
+        "Federal Reserve"
+      ],
+      "event_type": "macro_market_move",
+      "canonical_summary": "US stocks had their worst session since Nov 5: Dow -1,586.58 pts (-3.13%) to 49,148.59, S&P 500 -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, VIX +~26.5% to 26.23. Drivers: November CPI core inflation at 2.9% y/y (up from 2.6% in September) despite a soft -0.1% m/m headline print, reinforcing expectations the Fed (which hiked to 4.00-4.25% on Dec 9) signals more 2027 hikes; all 'Magnificent Seven' stocks closed red.",
+      "source_url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nscale-ai-financing-halt-chip-stock-selloff",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "category": "US Stock Market",
+      "entities": [
+        "Nscale",
+        "Anthropic",
+        "Nvidia",
+        "AMD",
+        "Intel",
+        "CoreWeave",
+        "Nebius"
+      ],
+      "event_type": "ai_infrastructure_financing_concern",
+      "canonical_summary": "AI-infrastructure company Nscale reportedly halted/paused construction at its Monarch Compute Campus in West Virginia, the site backing a roughly $45B/six-year compute deal with Anthropic, citing unsecured project financing (after dropping its Anyscale acquisition on Dec 9 to conserve cash). On the news, CoreWeave fell ~6%, Nebius ~10%, AMD and Intel each ~7%, and Nvidia closed over 5% lower near a 2026 low; Oracle default-insurance costs reportedly exceeded average junk-bond yield spreads, a credit-stress signal tied to AI-capex anxiety.",
+      "source_url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "broadcom-q4-fy2026-earnings-beat-dividend-buyback",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "US Stock Market",
+      "entities": [
+        "Broadcom"
+      ],
+      "event_type": "earnings_beat",
+      "canonical_summary": "Broadcom reported Q4 FY2026 non-GAAP EPS of $3.91 (vs ~$3.81-3.83 consensus) on revenue of $35.44B (vs ~$34.88B expected, +97% y/y); AI semiconductor revenue was $22.3B, +245% y/y. Guidance for Q1 FY2027: ~$38.7B revenue, ~$26.0B AI semi revenue. Dividend raised 11% to $0.72; new $20B buyback authorized. Shares rose ~1.4% despite the broader market selloff.",
+      "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-november-cpi-final-2-4pct",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Statistical Office"
+      ],
+      "event_type": "economic_data",
+      "canonical_summary": "Czech Statistical Office final November 2026 CPI release confirmed annual inflation steady at 2.4% (below the ČNB's 2.7% forecast), prices down 0.3% m/m, as fuel price growth slowed sharply (22.1% y/y vs 35.6% in October); housing (rents, heating, hot water) was the main monthly upward driver, services inflation at 4.7% remains elevated. Analysts expect inflation to push above 3% in January 2027 due to fading POZE-cost effects, the end of food-price declines, and higher regulated energy prices from Jan 1.",
+      "source_url": "https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-unemployment-benefit-cut-chamber-passes",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Poslanecká sněmovna",
+        "MPSV"
+      ],
+      "event_type": "legislation_passed_lower_house",
+      "canonical_summary": "The Chamber of Deputies passed a milder version of planned unemployment-benefit cuts: standard rate 65% of earnings (down from 80%) for the first 2 months, 50% for the next 2, 40% thereafter (govt had proposed 45%); over-52s keep 80% for 3 months then 50%; the overall benefit cap falls from 80% to 60% of the average wage. Retraining benefit stays at 80%, not cut as originally proposed. Estimated state savings ~4 billion CZK/year. Bill now goes to the Senate; no confirmed effective date, expected Jan 2027 if finalized in time.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/podpory-v-nezamestnanosti-se-snizi-v-mirnejsi-podobe/2909935",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-pension-savings-reform-lepsi-penzijko-passed",
+      "reported_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Poslanecká sněmovna",
+        "Ministry of Finance"
+      ],
+      "event_type": "legislation_passed_lower_house",
+      "canonical_summary": "The Chamber of Deputies passed the 'Lepší penzijko' supplementary pension savings reform: state contribution doubles to 40% for savers under 29 (on deposits of 500-1,700 CZK, capped at 340 CZK), child savings get state support from a 100 CZK/month deposit, a lifecycle investment strategy is introduced, and most funds lose performance fees with management fees capped at 0.5%. A coalition amendment also raises the mortgage-interest tax deduction cap for under-36s by up to 50,000 CZK (general cap is 150,000 CZK). The pension industry warns the fee cap could push up to 1 million savers to leave. Bill now goes to the Senate.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/2913173",
+      "material_update_of": null
     }
   ]
 }

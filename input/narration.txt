@@ -1,15 +1,35 @@
-Daily News for Thursday, December 10, 2026.
+Daily News for Friday, December 11, 2026.
+
+Artificial intelligence.
+
+Anthropic raised its own risk ratings for frontier AI, saying its newest internal model is far more capable than what it assessed in August, and downgraded its automated AI research and development risk from low to uncertain after a model produced a start to finish improvement good enough for production use. The company said no frontier lab's security is yet strong enough to stop sophisticated actors from stealing model weights, and it will delay pretraining its next frontier model until at least January.
+
+Google is rolling out its Gemini Enterprise Agent worldwide and will let business customers route tasks not just to Gemini, but also to OpenAI and Anthropic models, auto selecting whichever model handles a task best. Claude is already supported, with an OpenAI model preview arriving the week of December fourteenth.
+
+OpenAI and Mazda used an AI model running inside Codex to redesign vehicle parts in simulation, cutting pressure loss on a nose panel by nearly thirteen percent and nearly doubling the energy absorption of a crash component. A trained surrogate model let engineers run over twelve hundred design trials in four hours, though the results are simulation only and have not yet been validated in physical testing.
+
+AI search startup Exa raised five hundred million dollars at a seven billion dollar valuation, roughly triple what it was worth seven months ago, as demand grows for search infrastructure built for AI agents. The company says about one million developers and eight thousand companies now use its platform.
 
 Quantum computing.
 
-Google Quantum AI, working with researchers from Sweden's KTH Royal Institute of Technology, published a new theoretical estimate showing that splitting Shor's algorithm across a network of roughly thirteen to thirty seven linked quantum computers could cut the time to recover a Bitcoin private key to about twenty one seconds, down from an earlier nine minute estimate. No such networked fault tolerant machine exists yet; this is a modeled projection, not a demonstration.
+JPMorganChase and Infleqtion used all thirty logical qubits on Infleqtion's Sqale quantum computer to test grouping mortgage loans into investment pools, reaching nearly ninety percent of the best possible classical result on a small test case. An error detection method nearly doubled the number of fully valid results, though the companies say no quantum advantage is claimed at this scale.
+
+MIT physicists demonstrated a decades old theoretical technique called quantum purity amplification on two of IBM's one hundred fifty six qubit processors, improving qubit fidelity by up to ten percentage points by combining multiple copies of a fragile quantum state. Researchers call the results preliminary and plan to test the method on other hardware platforms next.
+
+IonQ and Honeywell Aerospace expanded their partnership on quantum navigation for aircraft that lose GPS signal, flight testing a new compact sensor unit called CRUISE on a Honeywell test aircraft. A second flight test and a first military aircraft trial are planned for next year.
 
 United States stock market.
 
-The Federal Reserve raised its benchmark interest rate a quarter point on Wednesday, to a range of four to four and a quarter percent, saying inflation remains elevated. Major indexes swung sharply during the announcement before closing little changed, while regional bank stocks extended a losing streak.
+Wall Street had its worst day since November fifth, with the Dow down more than three percent and the Nasdaq down about three percent, after November inflation data confirmed core prices are still running at two point nine percent year over year, up from two point six percent in September. That reinforced a hawkish Federal Reserve stance on further rate hikes, and the market's fear gauge, the VIX, jumped more than twenty five percent.
 
-Nvidia filed a long delayed quarterly report on Wednesday, its first late filing since 2006, disclosing material weaknesses in its internal financial controls. The weaknesses stem from a board investigation into chief executive Jensen Huang's undisclosed relationship with a former executive at supplier Megaspeed.
+Chip and cloud stocks tumbled further after reports that AI infrastructure company Nscale halted construction on a West Virginia data center backing its roughly forty five billion dollar compute deal with Anthropic, citing unsecured financing. Nvidia, AMD, Intel, CoreWeave and Nebius all fell sharply, with Nvidia closing near a yearly low.
+
+Broadcom beat earnings expectations for its fiscal fourth quarter, with AI chip revenue up two hundred forty five percent year over year to twenty two point three billion dollars on total revenue of thirty five point four billion dollars. The company raised its dividend eleven percent and authorized a twenty billion dollar buyback, and guided to even stronger AI chip sales next quarter.
 
 Czech Republic and Slovakia.
 
-The Czech Chamber of Deputies approved a new platform work law on Wednesday by a vote of one hundred thirty one to zero. The law creates a legal presumption that couriers and app based drivers are employees entitled to standard labor protections, and now moves to the Senate.
+The Czech Statistical Office confirmed November inflation held at two point four percent year over year, below the central bank's own forecast, with prices falling slightly month over month as fuel price growth slowed sharply. Housing costs were the main upward driver, and analysts expect inflation to climb back above three percent in January as energy price relief fades and regulated energy prices rise.
+
+The Chamber of Deputies approved a softened cut to unemployment benefits, lowering the standard rate to sixty five percent of previous earnings for the first two months and reducing it further over time, while cutting the overall benefit cap from eighty percent to sixty percent of the average wage. Estimated annual savings are about four billion crowns, and the bill now goes to the Senate.
+
+The Chamber also passed a pension savings reform doubling the state contribution for savers under twenty nine and raising the mortgage interest tax deduction for people under thirty six, while capping pension fund management fees at zero point five percent. The pension industry warned the lower fees could push up to a million savers out of some funds, and the bill heads to the Senate next.
