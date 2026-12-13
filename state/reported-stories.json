@@ -2,48 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "openai-anthropic-ai-pacing-ipo-delay",
-      "reported_date": "2026-09-13",
-      "event_date": "2026-09-12",
-      "category": "AI",
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "event_type": "policy_statement",
-      "canonical_summary": "OpenAI's Sam Altman ruled out a 2026 IPO citing AI safety concerns, alongside an essay from Anthropic CEO Dario Amodei urging AI labs to deliberately slow the pace of capability development, which Altman said he agreed with.",
-      "source_url": "https://www.cnn.com/2026/09/12/tech/anthropic-ceo-essay-ai",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-eu-farm-subsidy-clawback-6bn",
-      "reported_date": "2026-09-13",
-      "event_date": "2026-09-12",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Republic",
-        "European Commission"
-      ],
-      "event_type": "regulatory_finding",
-      "canonical_summary": "A European Commission audit found the Czech Republic may have to repay roughly CZK 6 billion in EU agricultural subsidies after the same land plots were found to have been claimed by multiple recipients; the Agriculture Ministry disputes the finding and plans to contest it by year end.",
-      "source_url": "https://www.ceskenoviny.cz/zpravy/po-auditu-ek-hrozi-ze-bude-cr-muset-vratit-6-mld-dotaci-na-zemedelstvi/2873553",
-      "material_update_of": null
-    },
-    {
-      "event_id": "brics-new-delhi-declaration-de-dollarization",
-      "reported_date": "2026-09-13",
-      "event_date": "2026-09-12",
-      "category": "China",
-      "entities": [
-        "China",
-        "BRICS"
-      ],
-      "event_type": "diplomatic_declaration",
-      "canonical_summary": "BRICS leaders, including Xi Jinping, adopted the New Delhi Declaration committing to expand trade and payments in local currencies and launch a payment-messaging system linking India, China, and Russia to reduce reliance on the US dollar.",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3367315/under-trumps-shadow-brics-takes-step-towards-de-dollarisation",
-      "material_update_of": null
-    },
-    {
       "event_id": "microsoft-ai-code-of-conduct-mai-models",
       "reported_date": "2026-09-14",
       "event_date": "2026-09-13",
@@ -12797,6 +12755,176 @@
       "canonical_summary": "Over 100,000 people in northern China were left without adequate heating this winter after a rushed coal-to-gas/electric energy-switch policy outpaced gas infrastructure and subsidy rollout, a recurring seasonal failure mode in the region.",
       "source_url": "https://www.scmp.com/news/china/politics/article/3377628/over-100000-northern-china-left-cold-hasty-energy-switch",
       "material_update_of": null
+    },
+    {
+      "event_id": "california-ai-recursive-self-improvement-executive-order",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-11",
+      "category": "AI",
+      "entities": [
+        "California",
+        "Gavin Newsom"
+      ],
+      "event_type": "policy_announcement",
+      "canonical_summary": "California Governor Gavin Newsom signed executive order N-16-26 directing state agencies to draft emergency shutdown protocols and disclosure/pacing metrics for AI systems capable of recursive self-improvement, building on his September kill-switch order; it binds state agencies, not private labs directly.",
+      "source_url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "material_update_of": null
+    },
+    {
+      "event_id": "uk-aisi-frontier-ai-technical-guidelines",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-12",
+      "category": "AI",
+      "entities": [
+        "UK AI Security Institute",
+        "Anthropic",
+        "Google DeepMind",
+        "OpenAI"
+      ],
+      "event_type": "policy_announcement",
+      "canonical_summary": "The UK AI Security Institute published its first draft technical best-practice guidelines for frontier AI developers, covering monitoring of high-risk internal AI use, transparency in automated AI research, and risk documentation before major training runs; voluntary drafts shaped with feedback from Anthropic, Google DeepMind and OpenAI.",
+      "source_url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "material_update_of": null
+    },
+    {
+      "event_id": "google-pauses-mercor-data-labeling",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-11",
+      "category": "AI",
+      "entities": [
+        "Google",
+        "Mercor"
+      ],
+      "event_type": "partnership_change",
+      "canonical_summary": "Google reportedly paused its relationship with data-labeling vendor Mercor amid accusations from a rival firm and an ex-employee that Mercor enabled Chinese AI labs to distill US frontier models via post-training data sales; Google says the pause is unrelated, Mercor says it is winding down its China business.",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "material_update_of": null
+    },
+    {
+      "event_id": "openai-abc-schanuel-proof-claims-lean-check",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-11",
+      "category": "AI",
+      "entities": [
+        "OpenAI"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "OpenAI posted new manuscripts to its public math repository claiming proofs of the abc conjecture and Schanuel's conjecture; an independent mathematician ran a Lean formal-verification check confirming the formalized statement matches OpenAI's own challenge wording, but cautioned this does not validate the underlying mathematical claim, which is not peer-reviewed.",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "material_update_of": null
+    },
+    {
+      "event_id": "deepseek-star-market-ipo-250bn-valuation-target",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-10",
+      "category": "AI",
+      "entities": [
+        "DeepSeek"
+      ],
+      "event_type": "funding_strategy",
+      "canonical_summary": "Reuters reported DeepSeek aims to file for a Shanghai STAR Market listing by February 6, 2027, targeting a valuation near $250 billion, nearly triple its ~$90 billion valuation from an October funding round; unconfirmed by DeepSeek itself.",
+      "source_url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "material_update_of": null
+    },
+    {
+      "event_id": "classical-algorithm-challenges-google-quantum-echoes",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-12",
+      "category": "Quantum Computing",
+      "entities": [
+        "Donostia International Physics Center",
+        "Los Alamos National Laboratory",
+        "Google Quantum AI"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "Researchers from the Donostia International Physics Center/UPV-EHU and Los Alamos National Laboratory posted preprints introducing 'Coherent-Core Simulation,' a classical algorithm that reproduces the signal-to-noise ratio of Google's 2025 Willow 'Quantum Echoes' 65-qubit benchmark in about 151 seconds on 4 CPU threads, challenging that quantum-advantage claim; not yet peer-reviewed.",
+      "source_url": "https://arxiv.org/pdf/2612.17283",
+      "material_update_of": null
+    },
+    {
+      "event_id": "mpq-munich-cavity-rydberg-atom-array-prx",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-12",
+      "category": "Quantum Computing",
+      "entities": [
+        "Max Planck Institute of Quantum Optics",
+        "LMU Munich",
+        "TU Munich"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "Munich researchers (MPQ/LMU/TUM) published in Physical Review X a design combining a 49-atom optical tweezer array with a high-finesse optical cavity and Rydberg-state interactions, achieving 99.88% atom survival and 98.0% Rydberg pi-pulse fidelity while suppressing stray-field sensitivity, a step toward modular/networked neutral-atom quantum processors.",
+      "source_url": "https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "gamestop-600m-share-atm-filing-dilution",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-10",
+      "category": "US Stock Market",
+      "entities": [
+        "GameStop",
+        "Jefferies"
+      ],
+      "event_type": "capital_raise",
+      "canonical_summary": "GameStop filed a prospectus supplement to sell up to 600 million additional Class A shares via Jefferies under its ATM program, more than its 504.9 million shares outstanding as of Dec 3; shares fell about 13% on the dilution math.",
+      "source_url": "https://www.tikr.com/blog/gamestop-sinks-13-on-massive-sale-of-up-to-600-million-shares-that-could-fund-ebay-pursuit",
+      "material_update_of": null
+    },
+    {
+      "event_id": "ciena-q4-fy2026-inventory-charge-earnings-miss",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-10",
+      "category": "US Stock Market",
+      "entities": [
+        "Ciena"
+      ],
+      "event_type": "earnings",
+      "canonical_summary": "Ciena reported fiscal Q4 revenue of $1.80 billion (+33% YoY, beating estimates) but adjusted EPS of $1.89 missed the $2.08 consensus due to a $128 million non-cash inventory charge; shares fell despite the company raising FY2027 revenue guidance to $8.6 billion and authorizing a new $5 billion buyback.",
+      "source_url": "https://stockanalysis.com/news/ciena-q4-fy2026-earnings-raises-outlook/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "birkenstock-fy2027-guidance-cut",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-10",
+      "category": "US Stock Market",
+      "entities": [
+        "Birkenstock"
+      ],
+      "event_type": "guidance_cut",
+      "canonical_summary": "Birkenstock guided FY2027 constant-currency revenue growth to just 5-6% (down from 15% in FY2026) and EPS of $2.34-$2.51, below the $2.73 consensus, citing softer US holiday demand and tariff/FX pressure; shares fell to their lowest level since its 2023 IPO and UBS downgraded the stock to Neutral.",
+      "source_url": "https://www.tikr.com/blog/birkenstock-sinks-17-on-slower-outlook-ceo-says-u-s-is-too-heavily-reliant-on-the-boston-taupe",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-interior-ministry-cyberattack-investigation-opened",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-11",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Ministry of Interior",
+        "NCTEKK",
+        "NUKIB"
+      ],
+      "event_type": "regulatory_response",
+      "canonical_summary": "Following the Dec 10 cyberattack that took down Portal obcana, Portal verejne spravy, eDoklady and registries used for ID cards, passports and driving licences, Czech authorities opened a formal criminal investigation; the interior minister said systems are now under control with no confirmed data leak, noting it was the second such attack in two weeks.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/2914314",
+      "material_update_of": "cz-interior-ministry-cyberattack-portal-obcana"
+    },
+    {
+      "event_id": "china-xi-g20-miami-trip-confirmed-trade-truce-unclear",
+      "reported_date": "2026-12-13",
+      "event_date": "2026-12-11",
+      "category": "China",
+      "entities": [
+        "China",
+        "Xi Jinping",
+        "Donald Trump"
+      ],
+      "event_type": "diplomatic_development",
+      "canonical_summary": "China's Foreign Ministry confirmed Xi Jinping will travel to Miami Dec 13-16 for the G20 summit, his fourth in-person meeting with Trump this year, but declined to confirm Trump's Dec 10 claim that the US-China tariff truce will be extended; the White House said the two leaders will have a private dinner Dec 15 but is not expecting any announcements, and the Nvidia chip-export issue is not expected to come up.",
+      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+      "material_update_of": "us-china-trade-truce-extension-pre-g20"
     }
   ]
 }

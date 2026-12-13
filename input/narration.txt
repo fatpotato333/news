@@ -1,39 +1,35 @@
-Daily News for Saturday, December 12, 2026.
+Daily News for Sunday, December 13, 2026.
 
 Artificial intelligence.
 
-OpenAI released its new flagship model, GPT-6.3 Astra, starting Thursday. It adds native audio and video understanding, stronger coding ability, and a persistent mode that lets it work on a single task for more than 24 hours.
+California Governor Gavin Newsom signed an executive order directing state agencies to prepare emergency shutdown protocols and disclosure rules for AI systems capable of recursive self improvement, building on his earlier AI kill switch order from September.
 
-Google DeepMind released AlphaFold Kinome, built with EMBL-EBI, a model that predicts which enzymes regulate specific protein sites. It published more than 150 million predictions in a free public database, including an early demonstration tracing a cancer-linked mutation through a known signaling pathway.
+The UK's AI Security Institute published its first technical best practice guidelines for frontier AI developers, covering monitoring of high risk internal AI use, transparency in automated research, and risk documentation before major training runs; the drafts are voluntary and were shaped with input from Anthropic, Google DeepMind, and OpenAI.
 
-Google launched two new speech-to-text models, Gemini Transcribe and Gemini Transcribe Live. Independent benchmarks rank the streaming version first for accuracy among comparable models.
+Google reportedly paused its relationship with data labeling vendor Mercor after accusations that the startup helped Chinese AI labs obtain training data derived from leading US models; Google says the pause is unrelated, and Mercor says it is winding down its China business.
+
+OpenAI posted new unproven proof attempts for the abc conjecture and Schanuel's conjecture to its public math research repository. An independent mathematician ran a formal computer check confirming OpenAI's translation of the problem was handled correctly, but cautioned this does not validate the underlying mathematical claim, which has not been peer reviewed.
+
+DeepSeek is reportedly targeting a valuation of about two hundred fifty billion dollars for a planned listing on Shanghai's STAR Market as soon as next February, nearly triple its valuation from a funding round two months earlier; the company has not confirmed the plan.
 
 Quantum computing.
 
-Princeton researchers built superconducting qubits using silicon dioxide instead of aluminum oxide in their core junctions, reaching millisecond-scale coherence times and cutting a major source of quantum noise by roughly two thirds.
+Researchers from the Basque Country's Donostia Physics Center and Los Alamos National Laboratory posted a preprint claiming a classical algorithm running on an ordinary four core computer can reproduce the key signal from Google's widely publicized sixty five qubit Quantum Echoes benchmark in about two and a half minutes, challenging Google's quantum advantage claim; the work has not yet been peer reviewed.
 
-IonQ and Aalto University published a study estimating when networks of smaller quantum processors can match one larger machine on certain tasks, finding a nineteen-module network could match performance if it sustains high rates of entanglement between modules.
-
-France advanced three quantum hardware companies, Alice and Bob, Quandela, and Quobly, into the next funded phase of its national Proqcima program, which aims to build two thousand-logical-qubit computers by 2032.
+Physicists at the Max Planck Institute of Quantum Optics and Munich universities published a peer reviewed design combining a forty nine atom optical tweezer array with a high finesse cavity, reaching over ninety nine percent atom survival and solving a key stray field problem, a step toward linking separate quantum processors together into larger networks.
 
 United States stock market.
 
-Oil prices tumbled Friday, with Brent crude falling six percent to a multi-month low near 85 dollars a barrel. The drop lifted airline stocks sharply and helped US indexes partially recover from Thursday's steep selloff, though the Dow still closed out a losing week.
+GameStop shares fell about thirteen percent after the company filed to sell up to six hundred million new shares, which would roughly double its share count and significantly dilute existing shareholders.
+
+Ciena shares dropped after the networking equipment maker missed profit estimates due to a one hundred twenty eight million dollar inventory charge, even as it raised its full year twenty twenty seven revenue guidance above expectations and authorized a five billion dollar stock buyback.
+
+Birkenstock shares sank to their lowest level since its public listing after the company guided to just five to six percent sales growth for fiscal twenty twenty seven, down sharply from this year's fifteen percent, citing weak US holiday demand and tariff pressure.
 
 Czech Republic and Slovakia.
 
-A cyberattack on the Czech Interior Ministry's systems Thursday evening knocked out the Citizen Portal, the Public Administration Portal, and the eDoklady mobile ID app. It was the second such outage in ten days. Slovakia's Interior Ministry responded by running preventive security checks on two of its own registries.
-
-Slovakia's National Security Authority warned Friday of active, exploited attacks on a critical vulnerability in classic ASP.NET and older .NET Framework versions, first disclosed last week by OpenAI and Microsoft, affecting Exchange, SharePoint, and other servers. Organizations are urged to patch immediately.
-
-Slovakia's Social Insurance Agency confirmed that starting January 2027, the minimum monthly social insurance payment for self-employed workers rises to about 322 euros, with the maximum assessment base also increasing.
-
-Slovakia approved about 19.4 million euros in EU-backed funding for 14 municipalities to build or renovate social rental housing, benefiting roughly 1,177 residents, mostly from marginalized Roma communities.
+Czech authorities opened a formal criminal investigation into this week's cyberattack on the Interior Ministry, which knocked out the Citizen Portal, the eDoklady mobile ID app, and registries used for passports and driving licenses. The minister said systems are now under control with no confirmed data leak, but officials noted it was the second such attack in two weeks.
 
 China.
 
-China urged Europe to negotiate over trade imbalances after France again called the EU's trade deficit with China unsustainable, as tensions escalate ahead of a planned Trump-Xi meeting.
-
-President Trump said the US will extend its trade truce with China past its January 10 deadline. The US trade representative separately accused China and other economies of fueling global industrial overcapacity ahead of the G20 summit in Miami.
-
-More than 100,000 people in northern China were left without adequate heating this winter after a rushed switch from coal to gas and electric heating outpaced local infrastructure.
+China's foreign ministry confirmed Xi Jinping will travel to Miami for the G20 summit this week, his fourth meeting with Donald Trump this year, but declined to confirm Trump's earlier claim that the US China tariff truce will be extended past its January deadline. The White House said the two leaders will have dinner Tuesday but is not expecting any major announcements from it.
