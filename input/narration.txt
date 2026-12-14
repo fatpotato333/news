@@ -1,35 +1,9 @@
-Daily News for Sunday, December 13, 2026.
+Daily News for Monday, December 14, 2026.
 
 Artificial intelligence.
 
-California Governor Gavin Newsom signed an executive order directing state agencies to prepare emergency shutdown protocols and disclosure rules for AI systems capable of recursive self improvement, building on his earlier AI kill switch order from September.
-
-The UK's AI Security Institute published its first technical best practice guidelines for frontier AI developers, covering monitoring of high risk internal AI use, transparency in automated research, and risk documentation before major training runs; the drafts are voluntary and were shaped with input from Anthropic, Google DeepMind, and OpenAI.
-
-Google reportedly paused its relationship with data labeling vendor Mercor after accusations that the startup helped Chinese AI labs obtain training data derived from leading US models; Google says the pause is unrelated, and Mercor says it is winding down its China business.
-
-OpenAI posted new unproven proof attempts for the abc conjecture and Schanuel's conjecture to its public math research repository. An independent mathematician ran a formal computer check confirming OpenAI's translation of the problem was handled correctly, but cautioned this does not validate the underlying mathematical claim, which has not been peer reviewed.
-
-DeepSeek is reportedly targeting a valuation of about two hundred fifty billion dollars for a planned listing on Shanghai's STAR Market as soon as next February, nearly triple its valuation from a funding round two months earlier; the company has not confirmed the plan.
-
-Quantum computing.
-
-Researchers from the Basque Country's Donostia Physics Center and Los Alamos National Laboratory posted a preprint claiming a classical algorithm running on an ordinary four core computer can reproduce the key signal from Google's widely publicized sixty five qubit Quantum Echoes benchmark in about two and a half minutes, challenging Google's quantum advantage claim; the work has not yet been peer reviewed.
-
-Physicists at the Max Planck Institute of Quantum Optics and Munich universities published a peer reviewed design combining a forty nine atom optical tweezer array with a high finesse cavity, reaching over ninety nine percent atom survival and solving a key stray field problem, a step toward linking separate quantum processors together into larger networks.
-
-United States stock market.
-
-GameStop shares fell about thirteen percent after the company filed to sell up to six hundred million new shares, which would roughly double its share count and significantly dilute existing shareholders.
-
-Ciena shares dropped after the networking equipment maker missed profit estimates due to a one hundred twenty eight million dollar inventory charge, even as it raised its full year twenty twenty seven revenue guidance above expectations and authorized a five billion dollar stock buyback.
-
-Birkenstock shares sank to their lowest level since its public listing after the company guided to just five to six percent sales growth for fiscal twenty twenty seven, down sharply from this year's fifteen percent, citing weak US holiday demand and tariff pressure.
+Security firm Tracebit found that planting old arcade games like Tetris, Space Invaders, and Frogger in a simulated cyberattack environment distracted AI offensive agents, cutting completed objectives by 21 percent, nearly tripling assessment time, and roughly doubling model costs.
 
 Czech Republic and Slovakia.
 
-Czech authorities opened a formal criminal investigation into this week's cyberattack on the Interior Ministry, which knocked out the Citizen Portal, the eDoklady mobile ID app, and registries used for passports and driving licenses. The minister said systems are now under control with no confirmed data leak, but officials noted it was the second such attack in two weeks.
-
-China.
-
-China's foreign ministry confirmed Xi Jinping will travel to Miami for the G20 summit this week, his fourth meeting with Donald Trump this year, but declined to confirm Trump's earlier claim that the US China tariff truce will be extended past its January deadline. The White House said the two leaders will have dinner Tuesday but is not expecting any major announcements from it.
+Czechia's Interior Ministry opened an emergency client center in Prague today to handle urgent travel and document requests for foreign nationals, after a cyberattack on ministry systems last Thursday took down immigration services. Regional offices are expected to offer alternative services next week.
