@@ -2,177 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "apple-siri-ai-beta-launch",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "Apple"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "Apple began publicly rolling out Siri AI in English-language beta, its rebuilt conversational assistant with personal-context understanding, onscreen awareness, and cross-app actions; French, Japanese, Korean, Portuguese and Spanish follow in October.",
-      "source_url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
-      "material_update_of": "apple-siri-gemini-foldable-iphone"
-    },
-    {
-      "event_id": "anthropic-claude-financial-advisors-launch",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "Anthropic",
-        "BlackRock",
-        "Charles Schwab",
-        "Addepar"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "Anthropic launched Claude for Financial Advisors, an enterprise plugin bundling connectors to major wealth-management platforms with workflow skills for research, portfolio oversight and admin tasks.",
-      "source_url": "https://www.unite.ai/anthropic-launches-claude-for-financial-advisors-with-partner-connectors/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "zhipu-5b-funding-round",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "Zhipu AI"
-      ],
-      "event_type": "funding",
-      "canonical_summary": "Chinese AI lab Zhipu closed roughly $5 billion in fresh funding, two months after a $4 billion round, earmarked for its next-gen GLM model, a proprietary training framework, and compute expansion.",
-      "source_url": "https://en.sedaily.com/international/2026/09/15/chinas-zhipu-raises-5-billion-in-two-months-for-ai-push",
-      "material_update_of": null
-    },
-    {
-      "event_id": "bytedance-296b-ai-infrastructure-loan",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "ByteDance"
-      ],
-      "event_type": "funding",
-      "canonical_summary": "ByteDance secured a roughly $29.6 billion syndicated loan to fund an AI infrastructure buildout that could see it spend as much as $70 billion in 2026 on data centers and compute.",
-      "source_url": "https://www.coindesk.com/business/2026/09/14/tiktok-developer-bytedance-arranges-usd29-6-billion-loan-as-it-builds-ai-ambitions",
-      "material_update_of": null
-    },
-    {
-      "event_id": "nvidia-cuda-q-logical-launch",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "Quantum Computing",
-      "entities": [
-        "NVIDIA",
-        "Iceberg Quantum",
-        "Diraq",
-        "Fermilab"
-      ],
-      "event_type": "fault_tolerance",
-      "canonical_summary": "NVIDIA launched CUDA-Q Logical, a software layer for simulating fault-tolerant, error-corrected quantum systems before hardware is built; early users report a 10x improvement in a silicon-qubit design estimate and cut algorithm development time from five months to three weeks.",
-      "source_url": "https://siliconangle.com/2026/09/14/nvidia-expands-cuda-q-platform-to-support-fault-tolerant-quantum-processors/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "penn-diamond-qubit-entanglement",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "Quantum Computing",
-      "entities": [
-        "University of Pennsylvania"
-      ],
-      "event_type": "qubit_advance",
-      "canonical_summary": "University of Pennsylvania physicists entangled four qubits in a room-temperature nitrogen-vacancy diamond in 14.8 microseconds, about ten times faster than the standard sequential method, boosting fidelity from 0.69 to 0.92.",
-      "source_url": "https://thequantuminsider.com/2026/09/14/penn-researchers-demonstrate-room-temperature-diamond-system-that-entangles-four-qubits-10-times-faster/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "phasecraft-nvidia-molecular-simulation-speedup",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "Quantum Computing",
-      "entities": [
-        "Phasecraft",
-        "NVIDIA"
-      ],
-      "event_type": "commercial_application",
-      "canonical_summary": "Phasecraft and NVIDIA reported a 15x speedup in hybrid quantum-classical molecular simulations for drug discovery under the Wellcome Leap Q4Bio program, generating over 3,000 VQE runs across 13 molecules on NVIDIA Hopper GPUs.",
-      "source_url": "https://thequantuminsider.com/2026/09/14/phasecraft-nvidia-quantum-simulation-drug-discovery/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-stocks-treasury-yield-5pct-chip-selloff-close",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "US Stock Market",
-      "entities": [
-        "S&P 500",
-        "Nasdaq",
-        "Nvidia",
-        "Intel",
-        "AMD",
-        "US Treasury"
-      ],
-      "event_type": "index_move",
-      "canonical_summary": "Confirmed Monday close: S&P 500 fell 0.48%, Nasdaq 0.56%, as chip stocks Nvidia, Intel, AMD and Marvell dropped 3-7% on AI-slowdown fears while hyperscalers Microsoft, Alphabet and Meta rose; the 10-year Treasury yield briefly topped 5% for the first time since 2007.",
-      "source_url": "https://fortune.com/2026/09/14/ai-slowdown-stocks-nvidia-meta/",
-      "material_update_of": "softbank-chip-stocks-selloff-ai-pacing-reaction"
-    },
-    {
-      "event_id": "czech-slovak-energy-price-spike-sept15",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-15",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Republic",
-        "Slovakia"
-      ],
-      "event_type": "energy_prices",
-      "canonical_summary": "Wholesale gas and electricity prices in Czechia and Slovakia jumped again week-on-week, with gas up over 10% to about EUR 80/MWh, the highest since 2022, and electricity up over 8% to near EUR 150/MWh, as Middle East supply disruptions squeeze European energy markets.",
-      "source_url": "https://www.topky.sk/cl/10/9493091/Dalsia-rana-pre-penazenky--Plyn-a-elektrina-prudko-ZDRAZELI--Dodavky-blokuje-napatie-na-Blizkom-vychode",
-      "material_update_of": "czech-govt-electricity-price-cap-readiness"
-    },
-    {
-      "event_id": "eppf-telecom-h1-2026-results",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-14",
-      "category": "PPF Group",
-      "entities": [
-        "e& PPF Telecom Group"
-      ],
-      "event_type": "financial_results",
-      "canonical_summary": "e& PPF Telecom Group, the joint venture running PPF's telecom operations across Slovakia, Hungary, Bulgaria and Serbia, posted H1 2026 revenue of EUR 1.292 billion, up 14.2% y/y, with EBITDAaL up 14.1% to EUR 582 million and net leverage improving to 1.90x.",
-      "source_url": "https://www.telecompaper.com/news/e-ppf-telecom-group-reports-14-revenue-growth-in-h1--1582528",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-exit-entry-regulations-effective",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-15",
-      "category": "China",
-      "entities": [
-        "China",
-        "National Immigration Administration"
-      ],
-      "event_type": "regulation",
-      "canonical_summary": "China's new Exit and Entry Administration Regulations took effect, expanding authorities' power to scrutinize visa and entry applications, impose 1-5 year entry bans for false information, and newly regulate immigration consulting firms, while leaving visa-free access for 50 countries untouched.",
-      "source_url": "https://eiglaw.com/china-issues-new-exit-and-entry-administration-regulations-effective-september-15-2026/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-august-retail-sales-weak-industrial-beat",
-      "reported_date": "2026-09-15",
-      "event_date": "2026-09-15",
-      "category": "China",
-      "entities": [
-        "China",
-        "National Bureau of Statistics"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "China's NBS reported August retail sales grew just 0.4% y/y, the weakest since May and below forecasts, while industrial output beat expectations at 5.2% and fixed-asset investment fell 7.2%, keeping pressure on Beijing for further stimulus.",
-      "source_url": "https://www.cnbc.com/2026/09/15/china-august-retail-sales-industrial-output-investment-exports-.html",
-      "material_update_of": null
-    },
-    {
       "event_id": "nvidia-rubin-nvl72-semianalysis-benchmark",
       "reported_date": "2026-09-16",
       "event_date": "2026-09-14",
@@ -12786,6 +12615,136 @@
       "canonical_summary": "Czechia's Interior Ministry opened an emergency client center in Prague on December 14 to handle urgent travel and document matters for foreign nationals, after a December 10 cyberattack on ministry IT systems took down immigration services; regional alternative services expected the following week.",
       "source_url": "https://www.expats.cz/czech-news/article/czechia-plans-emergency-immigration-desk-in-prague-after-cyberattack",
       "material_update_of": "czech-interior-ministry-cyberattack-investigation-opened"
+    },
+    {
+      "event_id": "openai-skydive-computer-use-launch",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "AI",
+      "entities": [
+        "OpenAI"
+      ],
+      "event_type": "product_launch",
+      "canonical_summary": "OpenAI launched Skydive, a ChatGPT desktop interface for macOS that lets users control their computer by voice or text, claiming it completes computer-use tasks roughly 17 to 26 times faster than its prior computer-use capability on the OSWorld 2.1 benchmark.",
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "australia-ai-ceos-g20-cybersecurity-meeting",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "AI",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Google DeepMind",
+        "Australia"
+      ],
+      "event_type": "policy_meeting",
+      "canonical_summary": "Australian PM Anthony Albanese met the CEOs of OpenAI, Anthropic and Google at the G20 summit in Miami to push for Australian access to frontier AI models and new AI safety standards, while OpenAI's Sam Altman said OpenAI found no evidence its models were linked to recent cyberattacks on Australian firms and agencies.",
+      "source_url": "https://abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+      "material_update_of": null
+    },
+    {
+      "event_id": "microsoft-new-mexico-quantum-applications-center",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "Quantum Computing",
+      "entities": [
+        "Microsoft",
+        "New Mexico",
+        "Lobo Catalyst"
+      ],
+      "event_type": "commercial_application",
+      "canonical_summary": "Microsoft was named exclusive quantum software and error-correction provider for a new $42.5 million New Mexico Quantum Applications Center, targeting cloud access to 50 logical qubits in its first phase and an on-prem 100-logical-qubit system by 2028.",
+      "source_url": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "quamcore-series-a1-128qubit-roadmap",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "Quantum Computing",
+      "entities": [
+        "QuamCore"
+      ],
+      "event_type": "funding",
+      "canonical_summary": "Superconducting qubit startup QuamCore raised a $34 million Series A-1, pulling forward its roadmap to a 128-qubit cryogenic processor by the end of 2027 using control chips packaged millimeters from the qubits to cut cryostat overhead.",
+      "source_url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-decline-dec14-fed-hike-outlook",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "US Stock Market",
+      "entities": [
+        "S&P 500",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "Federal Reserve"
+      ],
+      "event_type": "index_move",
+      "canonical_summary": "US stocks fell broadly Monday: the S&P 500 dropped 1.15% to 6,984.58, the Dow fell 1.0%, and the Nasdaq lost 1.18%, as hawkish 2027 rate-hike expectations and renewed worry about bank exposure to AI data-center financing weighed on sentiment.",
+      "source_url": "https://www.goodreturns.in/news/us-stock-market-crash-ppi-data-dow-jones-nasdaq-sp-500-futures-drops-wall-street-tuesday-december-15-1553901.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "oracle-q2-fy2027-earnings-beat-cash-burn-concern",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "US Stock Market",
+      "entities": [
+        "Oracle"
+      ],
+      "event_type": "earnings_surprise",
+      "canonical_summary": "Oracle beat Q2 FY2027 estimates with revenue up 38% to $22.1 billion and cloud infrastructure revenue up 146%, but shares gained only about 1.3% after hours as investors focused on negative $24.4 billion free cash flow and a drop in backlog tied partly to OpenAI's slowing revenue growth.",
+      "source_url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-interior-ministry-cyberattack-vector-confirmed",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Interior Ministry",
+        "NÚKIB"
+      ],
+      "event_type": "cybersecurity_incident",
+      "canonical_summary": "Czech officials confirmed the December 10 cyberattack that took down eDoklady and the Citizen Portal entered through a trade union's internet-connected app and traces back to an unnoticed intrusion from October 2023; the State Security Council met December 15 as officials warned full network restoration could take weeks.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/metnar-kyberutok-byl-velmi-razantni-weby-odstaveny-preventivne/2913857",
+      "material_update_of": "czech-interior-ministry-emergency-immigration-desk"
+    },
+    {
+      "event_id": "g20-miami-trump-xi-trade-truce-talks",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "category": "China",
+      "entities": [
+        "China",
+        "United States",
+        "Xi Jinping",
+        "Donald Trump"
+      ],
+      "event_type": "trade_policy",
+      "canonical_summary": "At the G20 summit in Miami, Trump proposed shipping US crude oil to China for refining while Xi warned that protectionism cannot create new jobs or competitiveness, ahead of a Tuesday dinner expected to address extending the US-China trade truce past its January 10 expiry.",
+      "source_url": "https://www.rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/",
+      "material_update_of": "china-xi-g20-miami-trip-confirmed-trade-truce-unclear"
+    },
+    {
+      "event_id": "china-november-2026-economic-data-slowdown",
+      "reported_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "category": "China",
+      "entities": [
+        "China",
+        "National Bureau of Statistics"
+      ],
+      "event_type": "economic_data",
+      "canonical_summary": "China's November data showed industrial output growth slowing to 4.6% year-on-year and retail sales up just 0.5%, both missing forecasts, while January-to-November fixed-asset investment fell 8.9%, underscoring persistently weak domestic demand.",
+      "source_url": "https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html",
+      "material_update_of": null
     }
   ]
 }

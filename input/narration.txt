@@ -1,9 +1,29 @@
-Daily News for Monday, December 14, 2026.
+Daily News for Tuesday, December 15, 2026.
 
 Artificial intelligence.
 
-Security firm Tracebit found that planting old arcade games like Tetris, Space Invaders, and Frogger in a simulated cyberattack environment distracted AI offensive agents, cutting completed objectives by 21 percent, nearly tripling assessment time, and roughly doubling model costs.
+OpenAI launched Skydive, a new ChatGPT desktop tool that lets users control their computer by voice or text, saying it completes computer tasks up to twenty six times faster than its earlier computer use feature.
+
+Australian Prime Minister Anthony Albanese met the CEOs of OpenAI, Anthropic, and Google at the G20 summit in Miami, pushing for Australian access to frontier AI models and new safety standards, while OpenAI's Sam Altman said the company found no evidence its models were linked to recent cyberattacks on Australian firms and government agencies.
+
+Quantum computing.
+
+Microsoft was named the exclusive software and error correction provider for a new forty two and a half million dollar New Mexico Quantum Applications Center, aiming for cloud access to fifty logical qubits in its first phase and a hundred logical qubits on site by 2028.
+
+Quantum startup QuamCore raised a thirty four million dollar funding round, moving up its roadmap for a bigger, more error resistant cryogenic processor to the end of 2027.
+
+United States stock market.
+
+US stocks fell broadly on Monday, with the S and P 500 down about one point two percent, the Dow down one percent, and the Nasdaq down close to one point two percent, as investors priced in further Federal Reserve rate hikes next year and worried about banks' exposure to AI data center financing.
+
+Oracle beat earnings estimates, with revenue up thirty eight percent and cloud infrastructure revenue up over one hundred forty percent, but shares barely moved after hours as investors focused on a twenty four billion dollar cash outflow and a drop in its order backlog tied partly to slowing growth at OpenAI.
 
 Czech Republic and Slovakia.
 
-Czechia's Interior Ministry opened an emergency client center in Prague today to handle urgent travel and document requests for foreign nationals, after a cyberattack on ministry systems last Thursday took down immigration services. Regional offices are expected to offer alternative services next week.
+Czech officials confirmed that the cyberattack which knocked out the government's digital ID and citizen portal services this month got in through a trade union's internet connected app and traces back to an unnoticed intrusion from October 2023. The state security council met today, and officials warned full repairs could take weeks.
+
+China.
+
+At the G20 summit in Miami, President Trump proposed shipping US crude oil to China for refining, while President Xi warned that protectionism creates no new jobs or competitiveness, ahead of a bilateral dinner expected to address extending the US China trade truce past its January deadline.
+
+China's November economic data showed industrial output growth slowing to four point six percent and retail sales up just half a percent, both missing forecasts, while investment over the first eleven months of the year fell nearly nine percent.
