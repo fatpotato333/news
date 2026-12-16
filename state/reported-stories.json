@@ -2,179 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "nvidia-rubin-nvl72-semianalysis-benchmark",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "NVIDIA",
-        "SemiAnalysis"
-      ],
-      "event_type": "chip_benchmark_disclosure",
-      "canonical_summary": "SemiAnalysis published pre-release benchmark testing showing NVIDIA's unreleased Rubin NVL72 platform reaching about 59.4 million tokens/sec/MW versus 28.5 million for GB300 Blackwell at matched interactivity, with the gap widening at higher throughput.",
-      "source_url": "https://newsletter.semianalysis.com/p/vera-rubin-nvl72-agentic-inference",
-      "material_update_of": null
-    },
-    {
-      "event_id": "cornelis-networks-205m-active-compute-fabric",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "Cornelis Networks",
-        "IAG Capital Partners",
-        "Qualcomm"
-      ],
-      "event_type": "funding_product_launch",
-      "canonical_summary": "Cornelis Networks, an Intel networking spinoff, raised $205 million led by IAG Capital Partners and unveiled Active Compute Fabric, a GPU-agnostic in-network compute architecture on open Ethernet/Ultra Ethernet standards to challenge NVIDIA's interconnect dominance, plus a rack-scale networking collaboration with Qualcomm.",
-      "source_url": "https://siliconangle.com/2026/09/14/cornelis-networks-raises-205m-and-scales-up-and-scales-out-with-its-new-active-compute-fabric/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "perplexity-nvidia-portable-computer-on-device",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "Perplexity",
-        "NVIDIA"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "Perplexity and NVIDIA released Portable Computer for Windows, a fully on-device agentic AI assistant for RTX GPUs (24GB+ VRAM) that runs its model, orchestrator and scheduler locally with no cloud dependency.",
-      "source_url": "https://blogs.nvidia.com/blog/local-ai-perplexity-windows-pcs/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "openai-project-lily-contractor-chat-review",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-14",
-      "category": "AI",
-      "entities": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "event_type": "data_practice_disclosure",
-      "canonical_summary": "An investigation revealed OpenAI runs an internal program, Project Lily, in which hundreds of contractors read real ChatGPT conversations (with usernames/PII supposedly stripped) to rate and improve model responses; OpenAI confirmed the practice and said Anthropic does something similar.",
-      "source_url": "https://www.404media.co/inside-project-lily-the-humans-reading-your-chatgpt-chats/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "usc-quantum-elements-ibm-heron-logical-qubits",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "Quantum Computing",
-      "entities": [
-        "University of Southern California",
-        "Quantum Elements",
-        "IBM"
-      ],
-      "event_type": "quantum_error_correction",
-      "canonical_summary": "USC and Quantum Elements published peer-reviewed research (Nature Communications) showing a surface-code error-correction scheme with dynamical decoupling achieved below-threshold logical qubit performance on IBM's real Heron processors, despite a layout mismatch with the chip's heavy-hex connectivity.",
-      "source_url": "https://thequantuminsider.com/2026/09/15/usc-and-quantum-elements-error-correction-technique-demonstrates-surface-code-scaling-with-logical-qubits/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "qc-design-plaquette-cuda-q-leakage-threshold",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "Quantum Computing",
-      "entities": [
-        "QC Design",
-        "NVIDIA"
-      ],
-      "event_type": "fault_tolerance_simulation",
-      "canonical_summary": "QC Design integrated its Plaquette fault-tolerance platform with NVIDIA's CUDA-Q Logical layer and found a 0.2% leakage rate on two-qubit gates cuts a fault-tolerant circuit's noise threshold by roughly 60%, a concrete data point on how leakage erodes QEC margins.",
-      "source_url": "https://thequantuminsider.com/2026/09/15/qc-design-plaquette-nvidia-cuda-q-logical-qec-simulation/",
-      "material_update_of": "nvidia-cuda-q-logical-launch"
-    },
-    {
-      "event_id": "us-stocks-decline-tuesday-sept15-fed-anticipation",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "US Stock Market",
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones Industrial Average",
-        "Federal Reserve"
-      ],
-      "event_type": "index_move",
-      "canonical_summary": "US stocks fell for a second straight session Tuesday: S&P 500 down 0.45% to 7,585.73, Nasdaq down 0.78% to 25,981.57, Dow down 328 points to 52,093.11, as investors braced for the Fed's rate decision with Treasury yields near multi-decade highs.",
-      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-september-15-dow-sp-500-nasdaq-081307838.html",
-      "material_update_of": "us-stocks-treasury-yield-5pct-chip-selloff-close"
-    },
-    {
-      "event_id": "bank-of-america-q3-trading-revenue-warning",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-14",
-      "category": "US Stock Market",
-      "entities": [
-        "Bank of America",
-        "Brian Moynihan"
-      ],
-      "event_type": "guidance_warning",
-      "canonical_summary": "Bank of America shares fell as much as 5.7% after CEO Brian Moynihan warned Q3 trading revenue would be roughly flat year-over-year (versus H1's surge) and investment-banking fees could decline more than 10%, also weighing on Asian bank stocks.",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-09-14/bofa-ceo-sees-trading-revenue-relatively-flat-in-third-quarter",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-coalition-karencni-doba-proposal-fails",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech governing coalition",
-        "Boris Šťastný"
-      ],
-      "event_type": "legislative_failure",
-      "canonical_summary": "The Czech governing coalition failed to agree on reinstating a three-day unpaid waiting period at the start of sick leave after part of ANO and SPD joined unions/opposition against it; the change would have saved the state budget an estimated CZK 5 billion a year at workers' expense.",
-      "source_url": "https://ct24.ceskatelevize.cz/clanek/domaci/na-navratu-karencni-doby-se-koalice-neshodla-rekl-ministr-stastny-377635",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-building-act-amendment-final-approval",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "National Council of the Slovak Republic"
-      ],
-      "event_type": "legislation",
-      "canonical_summary": "Slovak lawmakers gave final approval to a building act amendment easing documentation for minor construction, adjusting building-authority procedures, and allowing retroactive legalization of some unauthorized construction; most provisions take effect January 1, 2027.",
-      "source_url": "https://www.teraz.sk/ekonomika/poslanci-schvalili-novelu-ktora-ma-v/992441-clanok.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-vehicle-inspection-reform-final-approval",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "National Council of the Slovak Republic",
-        "Slovak Ministry of Transport"
-      ],
-      "event_type": "legislation",
-      "canonical_summary": "Slovak parliament passed a reform allowing a new state-run entity to perform vehicle technical/emissions inspections alongside private operators, extending inspection validity from 2 to 3 years and easing staffing requirements; effective January 1, 2027.",
-      "source_url": "https://www.teraz.sk/ekonomika/cinnost-technickych-sluzieb-bude-mo/992444-clanok.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-us-tariff-cut-talks-xi-trump-summit-prep",
-      "reported_date": "2026-09-16",
-      "event_date": "2026-09-15",
-      "category": "China",
-      "entities": [
-        "China",
-        "United States",
-        "Scott Bessent",
-        "He Lifeng"
-      ],
-      "event_type": "trade_negotiation",
-      "canonical_summary": "China and the US are discussing cutting tariffs on roughly $30 billion of agricultural and energy trade and lowering duties on Chinese manufacturing inputs ahead of Xi Jinping's September 24 White House visit; Bessent is set to meet He Lifeng that weekend, with a trade-truce extension expected.",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-09-15/china-and-us-discuss-cutting-tariffs-on-agriculture-and-energy",
-      "material_update_of": null
-    },
-    {
       "event_id": "openai-misalignment-disclosure-framework",
       "reported_date": "2026-09-17",
       "event_date": "2026-09-16",
@@ -12744,6 +12571,195 @@
       "event_type": "economic_data",
       "canonical_summary": "China's November data showed industrial output growth slowing to 4.6% year-on-year and retail sales up just 0.5%, both missing forecasts, while January-to-November fixed-asset investment fell 8.9%, underscoring persistently weak domestic demand.",
       "source_url": "https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-disrupts-russia-military-recruitment",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "AI",
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "Meta"
+      ],
+      "event_type": "safety_disclosure",
+      "canonical_summary": "Anthropic disrupted a Russia-based network (tracked as GTG-23003) that used Claude as a back office to recruit job seekers from African countries and Ecuador into front-line Russian military contracts via fake job offers; OpenAI and Meta independently found and disrupted related activity on their platforms.",
+      "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "material_update_of": null
+    },
+    {
+      "event_id": "openai-dynamic-weird-machine-exploit-adaptation",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "AI",
+      "entities": [
+        "OpenAI"
+      ],
+      "event_type": "research_disclosure",
+      "canonical_summary": "OpenAI published research showing an AI model (GPT-6 Cyber) adapting cyber exploit payloads in real time based on a target's live memory state, achieving code execution in every test on a real NGINX CVE while a hardcoded exploit failed every time; OpenAI recommends adding AI-assisted exploit testing to vulnerability triage.",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nvidia-extended-payment-terms-amazon-meta-chips",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "AI",
+      "entities": [
+        "Nvidia",
+        "Amazon",
+        "Meta"
+      ],
+      "event_type": "financing_disclosure",
+      "canonical_summary": "Per FT reporting, Nvidia gave Amazon 364 days and Meta 90 days to pay for tens of billions of dollars of advanced AI chips while still booking the sales as 2026 revenue, as Nvidia's accounts receivable more than doubled Jan-Oct 2026 and AI chip-backed debt industry-wide surpassed $200 billion.",
+      "source_url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "material_update_of": null
+    },
+    {
+      "event_id": "openai-pitches-federal-international-ai-agency",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "AI",
+      "entities": [
+        "OpenAI",
+        "Sam Altman",
+        "Greg Brockman",
+        "US Congress"
+      ],
+      "event_type": "policy_initiative",
+      "canonical_summary": "OpenAI's Sam Altman and Greg Brockman pitched US Congress and the Trump administration on creating a new federal AI regulator paired with a companion international AI agency, with a dual mandate of guarding against serious AI harms while spreading benefits; OpenAI says it will also pursue state-level engagement.",
+      "source_url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "material_update_of": null
+    },
+    {
+      "event_id": "quantinuum-monarch-quantum-40m-photonics-investment",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "Quantum Computing",
+      "entities": [
+        "Quantinuum",
+        "Monarch Quantum"
+      ],
+      "event_type": "investment",
+      "canonical_summary": "Quantinuum made a $40 million senior secured convertible-note investment (with an option for $20 million more) in photonics startup Monarch Quantum to scale US manufacturing of laser/photonics subsystems for Quantinuum's planned fault-tolerant trapped-ion processors (Apollo, Lumos), bringing Monarch's total financing to up to $115 million.",
+      "source_url": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nvision-ulm-room-temperature-molecule-spin-readout",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "Quantum Computing",
+      "entities": [
+        "NVision Quantum Technologies",
+        "Ulm University"
+      ],
+      "event_type": "research_breakthrough",
+      "canonical_summary": "NVision Quantum Technologies and Ulm University demonstrated the first room-temperature (298K) optically-detected magnetic resonance and coherent spin control on a single custom-engineered organic molecule, eliminating the need for cryogenic cooling in single-molecule quantum sensing for navigation and semiconductor fault detection.",
+      "source_url": "https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "telia-nokia-qmill-quantum-safe-5g-base-station",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "Quantum Computing",
+      "entities": [
+        "Telia Finland",
+        "Nokia",
+        "QMill"
+      ],
+      "event_type": "commercial_demonstration",
+      "canonical_summary": "Telia Finland, Nokia and QMill demonstrated hybrid quantum-powered IPsec encryption (NIST ML-KEM combined with QMill's QA-KEM and certified QRNG) securing backhaul traffic on a live commercial 5G base station using standard telecom hardware, without dedicated quantum fiber.",
+      "source_url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-core-ppi-selloff-dow-erases-2026-gains",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "US Stock Market",
+      "entities": [
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Nvidia"
+      ],
+      "event_type": "index_move",
+      "canonical_summary": "US stocks sold off Tuesday after November core PPI rose 0.4% m/m (double consensus), reviving January Fed hike fears; Dow fell 786.04 points (-1.62%) to 47,713.51, erasing all 2026 gains, S&P 500 fell 1.3%, Nasdaq fell ~0.9%, and Nvidia dropped 3.56% to a fresh 52-week low, roughly 50% off its October peak.",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-spatial-planning-act-signed",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Peter Pellegrini",
+        "National Council of the Slovak Republic"
+      ],
+      "event_type": "legislation",
+      "canonical_summary": "Slovak President Pellegrini signed a Spatial Planning Act amendment creating brownfield/spatial-planning-contract definitions and raising the maximum state housing fund (SFRB) loan for technical infrastructure from EUR 12,000 to EUR 30,000 per housing unit to offset higher construction costs; effective January 1, 2027.",
+      "source_url": "https://www.teraz.sk/ekonomika/prezident-podpisal-novelu-zakona-o-uz/1015748-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "slovakia-energy-efficiency-act-signed",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Peter Pellegrini",
+        "URSO"
+      ],
+      "event_type": "legislation",
+      "canonical_summary": "Slovak President Pellegrini signed a new Energy Efficiency Act introducing a legal definition of 'energy poverty' (criteria to be set by regulator URSO), mandating energy-performance consideration in public building renovations over 750 sq m, and centralizing state energy procurement from 2028; effective January 1, 2027.",
+      "source_url": "https://www.teraz.sk/ekonomika/prezident-odobril-novy-zakon-o-energet/1015742-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "eu-ai-layoff-decision-ban-right-to-disconnect-proposal",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "European Commission"
+      ],
+      "event_type": "regulatory_proposal",
+      "canonical_summary": "The European Commission proposed EU-wide rules banning AI/algorithms from being the sole basis for layoff or serious disciplinary decisions, banning neurotechnology-based worker monitoring, and creating a right to disconnect outside work hours, affecting an estimated 48 million EU workers under intensive algorithmic management once adopted.",
+      "source_url": "https://www.teraz.sk/ekonomika/eu-chce-zakazat-pouzivanie-ai-pri-p/1015803-clanok.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "trump-xi-g20-dinner-chip-cooperation-pledge",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-15",
+      "category": "China",
+      "entities": [
+        "Xi Jinping",
+        "Donald Trump"
+      ],
+      "event_type": "diplomatic_meeting",
+      "canonical_summary": "At a G20 dinner in Miami, Xi Jinping and Donald Trump reached what Chinese state media called an important consensus to cooperate on semiconductors; Trump said he was willing to export more chips to China, and Taiwan was discussed with Trump reportedly saying US Taiwan policy had not changed.",
+      "source_url": "https://investinglive.com/stock-market-update/china-says-trump-and-xi-agreed-to-cooperate-on-chips-but-the-details-are-missing/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "g20-doral-declaration-brazil-rejects-china-backs",
+      "reported_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "category": "China",
+      "entities": [
+        "Brazil",
+        "China",
+        "G20",
+        "United States"
+      ],
+      "event_type": "geopolitical_event",
+      "canonical_summary": "The G20's US-chaired 'Doral Declaration' was adopted without Brazil's recognition, after Brazil said the text omitted climate, energy transition and development priorities and excluded South Africa from 2026 work; China is reported to have backed the declaration despite ongoing US-China trade tensions.",
+      "source_url": "https://tass.com/world/2235865",
       "material_update_of": null
     }
   ]

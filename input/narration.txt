@@ -1,29 +1,37 @@
-Daily News for Tuesday, December 15, 2026.
+Daily News for Wednesday, December 16, 2026.
 
 Artificial intelligence.
 
-OpenAI launched Skydive, a new ChatGPT desktop tool that lets users control their computer by voice or text, saying it completes computer tasks up to twenty six times faster than its earlier computer use feature.
+Anthropic disrupted a Russia-based network that used its Claude model as a back office to recruit job seekers from Zimbabwe, Eswatini, Congo, Botswana and Ecuador into front-line Russian military contracts with fake non-combat job offers worth up to fifteen thousand dollars. OpenAI and Meta independently found and shut down related activity on their own platforms, and helped corroborate the findings.
 
-Australian Prime Minister Anthony Albanese met the CEOs of OpenAI, Anthropic, and Google at the G20 summit in Miami, pushing for Australian access to frontier AI models and new safety standards, while OpenAI's Sam Altman said the company found no evidence its models were linked to recent cyberattacks on Australian firms and government agencies.
+OpenAI researchers showed an AI model adapting cyber exploits in real time against a live target's memory state, achieving code execution on a real NGINX server vulnerability in every test, while a fixed, hardcoded exploit script failed every single time under load. OpenAI is now urging that AI-assisted exploit testing be added to vulnerability risk scoring industry-wide.
+
+Nvidia is giving Amazon about a year and Meta ninety days to pay for tens of billions of dollars in advanced AI chips while still booking the sales as this year's revenue. Its accounts receivable have more than doubled since January, and AI chip-backed debt across the industry has now topped two hundred billion dollars.
+
+OpenAI's Sam Altman and Greg Brockman pitched Congress and the Trump administration this week on creating a new federal AI regulator paired with a companion international AI agency, with functions that could include pre-release safety requirements and independent inspections. OpenAI says it will also work with individual states rather than wait for federal action.
 
 Quantum computing.
 
-Microsoft was named the exclusive software and error correction provider for a new forty two and a half million dollar New Mexico Quantum Applications Center, aiming for cloud access to fifty logical qubits in its first phase and a hundred logical qubits on site by 2028.
+Quantinuum invested forty million dollars, with an option for twenty million more, in photonics startup Monarch Quantum to scale up United States manufacturing of laser and photonics components for Quantinuum's planned fault-tolerant trapped-ion processors due later this decade.
 
-Quantum startup QuamCore raised a thirty four million dollar funding round, moving up its roadmap for a bigger, more error resistant cryogenic processor to the end of 2027.
+Researchers at NVision Quantum Technologies and Ulm University demonstrated the first room-temperature optical readout and coherent control of a single custom-engineered molecule's spin, a step toward quantum sensors for navigation and semiconductor inspection that no longer need cryogenic cooling.
+
+Telia Finland, Nokia and QMill demonstrated hybrid quantum-powered encryption securing backhaul traffic on a live, commercial five G base station, combining a quantum random number generator with post-quantum key exchange on standard telecom hardware, without needing dedicated quantum fiber links.
 
 United States stock market.
 
-US stocks fell broadly on Monday, with the S and P 500 down about one point two percent, the Dow down one percent, and the Nasdaq down close to one point two percent, as investors priced in further Federal Reserve rate hikes next year and worried about banks' exposure to AI data center financing.
-
-Oracle beat earnings estimates, with revenue up thirty eight percent and cloud infrastructure revenue up over one hundred forty percent, but shares barely moved after hours as investors focused on a twenty four billion dollar cash outflow and a drop in its order backlog tied partly to slowing growth at OpenAI.
+US stocks sold off sharply on Tuesday after a November producer price report showed core prices rising twice as fast as expected, reviving fears the Federal Reserve will hike rates again in January. The Dow fell seven hundred eighty six points, erasing all of its gains for 2026, while Nvidia shares dropped to their lowest level since May of twenty twenty five, down roughly fifty percent from October's peak.
 
 Czech Republic and Slovakia.
 
-Czech officials confirmed that the cyberattack which knocked out the government's digital ID and citizen portal services this month got in through a trade union's internet connected app and traces back to an unnoticed intrusion from October 2023. The state security council met today, and officials warned full repairs could take weeks.
+Slovakia's president signed a spatial planning law that raises the maximum state housing-fund loan for technical infrastructure from twelve thousand to thirty thousand euros per home, taking effect January first to help offset higher construction costs for new housing.
+
+Slovakia's president also signed a new energy efficiency law that creates a legal definition of energy poverty, to be detailed by the energy regulator, and requires public bodies to weigh energy-performance contracting for larger building renovations starting January first.
+
+The European Commission proposed an EU-wide ban on using AI or algorithms alone to decide layoffs or serious discipline, plus bans on neurotechnology-based worker monitoring and a new right to disconnect outside work hours, changes that would affect millions of workers in both countries once adopted.
 
 China.
 
-At the G20 summit in Miami, President Trump proposed shipping US crude oil to China for refining, while President Xi warned that protectionism creates no new jobs or competitiveness, ahead of a bilateral dinner expected to address extending the US China trade truce past its January deadline.
+Xi Jinping and Donald Trump reached what Chinese state media called an important consensus on cooperating on semiconductors at their dinner on the sidelines of the G20 summit in Miami, with Trump saying he is willing to export more chips to China. Taiwan was also discussed, with Trump reportedly saying US policy on the island has not changed.
 
-China's November economic data showed industrial output growth slowing to four point six percent and retail sales up just half a percent, both missing forecasts, while investment over the first eleven months of the year fell nearly nine percent.
+The G20's Doral Declaration was adopted without Brazil's recognition, after Brazil said the US-chaired text dropped climate, energy and development priorities and excluded South Africa from next year's agenda. China is reported to have backed the declaration despite ongoing trade tensions with Washington.
