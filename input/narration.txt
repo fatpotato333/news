@@ -1,37 +1,27 @@
-Daily News for Wednesday, December 16, 2026.
+Daily News for Wednesday, December 17, 2026.
 
 Artificial intelligence.
 
-Anthropic disrupted a Russia-based network that used its Claude model as a back office to recruit job seekers from Zimbabwe, Eswatini, Congo, Botswana and Ecuador into front-line Russian military contracts with fake non-combat job offers worth up to fifteen thousand dollars. OpenAI and Meta independently found and shut down related activity on their own platforms, and helped corroborate the findings.
+Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire sued Anthropic, OpenAI, Meta, SpaceX, Google, and four Chinese AI developers, seeking court-ordered safety oversight and an injunction blocking release of unproven high-risk frontier models.
 
-OpenAI researchers showed an AI model adapting cyber exploits in real time against a live target's memory state, achieving code execution on a real NGINX server vulnerability in every test, while a fixed, hardcoded exploit script failed every single time under load. OpenAI is now urging that AI-assisted exploit testing be added to vulnerability risk scoring industry-wide.
+Google agreed to pay one billion dollars to settle Federal Trade Commission allegations that it let children under thirteen use its Gemini chatbot without parental consent, the largest child-privacy penalty on record. Schools and parents can now switch to an AI-free version of Google Search.
 
-Nvidia is giving Amazon about a year and Meta ninety days to pay for tens of billions of dollars in advanced AI chips while still booking the sales as this year's revenue. Its accounts receivable have more than doubled since January, and AI chip-backed debt across the industry has now topped two hundred billion dollars.
+Google DeepMind launched Gemini Titanium, a restricted-access cybersecurity model for vetted cyber defenders and critical infrastructure operators, built to find and patch software vulnerabilities before attackers do.
 
-OpenAI's Sam Altman and Greg Brockman pitched Congress and the Trump administration this week on creating a new federal AI regulator paired with a companion international AI agency, with functions that could include pre-release safety requirements and independent inspections. OpenAI says it will also work with individual states rather than wait for federal action.
+Anthropic said it's working with Arm and the HHMI Janelia research campus to widen the range of physical devices its AI agents can control through its Model Hardware Standard, pushing further into robotics and lab automation.
 
 Quantum computing.
 
-Quantinuum invested forty million dollars, with an option for twenty million more, in photonics startup Monarch Quantum to scale up United States manufacturing of laser and photonics components for Quantinuum's planned fault-tolerant trapped-ion processors due later this decade.
+D-Wave completed its first gate-model quantum computer, a seventeen-qubit system, and sold it for fifteen million dollars to QuantumCT, a Connecticut partnership backed by Yale and the University of Connecticut, marking D-Wave's first gate-model sale.
 
-Researchers at NVision Quantum Technologies and Ulm University demonstrated the first room-temperature optical readout and coherent control of a single custom-engineered molecule's spin, a step toward quantum sensors for navigation and semiconductor inspection that no longer need cryogenic cooling.
-
-Telia Finland, Nokia and QMill demonstrated hybrid quantum-powered encryption securing backhaul traffic on a live, commercial five G base station, combining a quantum random number generator with post-quantum key exchange on standard telecom hardware, without needing dedicated quantum fiber links.
+Xanadu released an open beta of PennyLane two point zero, a major upgrade to its quantum software platform that cuts fault-tolerant compilation times from hours down to about three minutes.
 
 United States stock market.
 
-US stocks sold off sharply on Tuesday after a November producer price report showed core prices rising twice as fast as expected, reviving fears the Federal Reserve will hike rates again in January. The Dow fell seven hundred eighty six points, erasing all of its gains for 2026, while Nvidia shares dropped to their lowest level since May of twenty twenty five, down roughly fifty percent from October's peak.
+Wall Street rebounded Tuesday: the Dow rose about four tenths of a percent, the S&P 500 gained over one percent, and the Nasdaq jumped nearly one and a half percent, led by chip stocks, a day after a steep inflation-driven selloff.
+
+Contract manufacturer Jabil reported preliminary quarterly revenue of twelve and a half billion dollars, up fifty percent from a year earlier, and raised its full-year guidance, crediting surging AI-related demand.
 
 Czech Republic and Slovakia.
 
-Slovakia's president signed a spatial planning law that raises the maximum state housing-fund loan for technical infrastructure from twelve thousand to thirty thousand euros per home, taking effect January first to help offset higher construction costs for new housing.
-
-Slovakia's president also signed a new energy efficiency law that creates a legal definition of energy poverty, to be detailed by the energy regulator, and requires public bodies to weigh energy-performance contracting for larger building renovations starting January first.
-
-The European Commission proposed an EU-wide ban on using AI or algorithms alone to decide layoffs or serious discipline, plus bans on neurotechnology-based worker monitoring and a new right to disconnect outside work hours, changes that would affect millions of workers in both countries once adopted.
-
-China.
-
-Xi Jinping and Donald Trump reached what Chinese state media called an important consensus on cooperating on semiconductors at their dinner on the sidelines of the G20 summit in Miami, with Trump saying he is willing to export more chips to China. Taiwan was also discussed, with Trump reportedly saying US policy on the island has not changed.
-
-The G20's Doral Declaration was adopted without Brazil's recognition, after Brazil said the US-chaired text dropped climate, energy and development priorities and excluded South Africa from next year's agenda. China is reported to have backed the declaration despite ongoing trade tensions with Washington.
+The Czech Senate rejected a flat two-thousand-koruna one-time payment to pensioners and sent the pension bill back to the lower house, proposing the money instead fund targeted social services. The governing coalition is expected to override the Senate in January, likely delaying the payment into spring.
