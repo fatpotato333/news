@@ -1,27 +1,37 @@
-Daily News for Wednesday, December 17, 2026.
+Daily News for Friday, December 18, 2026.
 
 Artificial intelligence.
 
-Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire sued Anthropic, OpenAI, Meta, SpaceX, Google, and four Chinese AI developers, seeking court-ordered safety oversight and an injunction blocking release of unproven high-risk frontier models.
+Anthropic published an open catalog of hundreds of AI-generated biology hypotheses drawn from Claude agents mining public genetic data, and launched a grant program of up to 100 million dollars for outside scientists to test the strongest candidates. The company says only four of the hypotheses have preliminary in-house support so far.
 
-Google agreed to pay one billion dollars to settle Federal Trade Commission allegations that it let children under thirteen use its Gemini chatbot without parental consent, the largest child-privacy penalty on record. Schools and parents can now switch to an AI-free version of Google Search.
-
-Google DeepMind launched Gemini Titanium, a restricted-access cybersecurity model for vetted cyber defenders and critical infrastructure operators, built to find and patch software vulnerabilities before attackers do.
-
-Anthropic said it's working with Arm and the HHMI Janelia research campus to widen the range of physical devices its AI agents can control through its Model Hardware Standard, pushing further into robotics and lab automation.
+Mistral AI released two new open-weight models, Mistral 5 Nano and Mistral 5 Flash, developed jointly with Nvidia. Mistral says the larger model beats its predecessor on coding tasks, though those claims have not been independently verified.
 
 Quantum computing.
 
-D-Wave completed its first gate-model quantum computer, a seventeen-qubit system, and sold it for fifteen million dollars to QuantumCT, a Connecticut partnership backed by Yale and the University of Connecticut, marking D-Wave's first gate-model sale.
+UK photonic quantum computing company ORCA Computing closed a 32 million pound Series B funding round to expand commercial deployment of its quantum systems for data centers, and named a new chief technology officer.
 
-Xanadu released an open beta of PennyLane two point zero, a major upgrade to its quantum software platform that cuts fault-tolerant compilation times from hours down to about three minutes.
+UK company Moth ran a cross-vendor benchmark called MothGo, using both Quantinuum's and IBM's quantum processors to help an AI estimate positions in the board game Go, checking the results against exact classical calculations. Researchers were clear the exercise shows no quantum advantage and remains classically simulable.
 
 United States stock market.
 
-Wall Street rebounded Tuesday: the Dow rose about four tenths of a percent, the S&P 500 gained over one percent, and the Nasdaq jumped nearly one and a half percent, led by chip stocks, a day after a steep inflation-driven selloff.
+US stocks rallied sharply Thursday, with the S&P 500 up just over three percent, the Nasdaq up about four percent, and the Dow returning to a gain for the year, led by a surge in chip stocks after a stronger than expected drop in jobless claims.
 
-Contract manufacturer Jabil reported preliminary quarterly revenue of twelve and a half billion dollars, up fifty percent from a year earlier, and raised its full-year guidance, crediting surging AI-related demand.
+Micron Technology reported quarterly revenue of about 63.6 billion dollars, far above estimates, and guided next quarter even higher on AI memory demand. Its stock still fell in after-hours trading as investors focused on roughly 25 billion dollars in planned capital spending.
 
 Czech Republic and Slovakia.
 
-The Czech Senate rejected a flat two-thousand-koruna one-time payment to pensioners and sent the pension bill back to the lower house, proposing the money instead fund targeted social services. The governing coalition is expected to override the Senate in January, likely delaying the payment into spring.
+A cyberattack on Polish energy group Orlen's systems shut down all of its fuel stations in Slovakia, forcing cash-only payments where stations stayed open, while Orlen's Czech unit, Unipetrol, temporarily restricted service to wholesale customers. Retail fuel stations in the Czech Republic were unaffected.
+
+Czech President Petr Pavel signed the 2027 state budget despite his own reservations. The deficit rises to 386 billion koruna, the second largest in the country's history, and the budget assumes inflation will climb to 3.1 percent next year.
+
+The Czech National Bank held its key interest rate at 4 percent. Governor Ales Michl rejected criticism from Prime Minister Andrej Babis, who argues high rates are harming the economy.
+
+China.
+
+US Commerce Secretary Howard Lutnick testified before the Senate Banking Committee, defending his department's enforcement of chip export controls to China and saying he expects an indictment in a case involving Nvidia chips allegedly diverted through a Singapore-based company.
+
+China's government confirmed it will further extend its trade truce with the United States, while saying disputes over semiconductor and rare earth export controls remain unresolved.
+
+China protested after Japan signed an economic pact with Taiwan, warning Tokyo not to cross the line on the issue, as a separate political dispute continues to weigh on flights between the two countries.
+
+China's youth unemployment rate fell again in the latest data, as Beijing continues to step up measures aimed at boosting jobs.
