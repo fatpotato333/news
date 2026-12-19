@@ -1,37 +1,39 @@
-Daily News for Friday, December 18, 2026.
+Daily News for Saturday, December 19, 2026.
 
 Artificial intelligence.
 
-Anthropic published an open catalog of hundreds of AI-generated biology hypotheses drawn from Claude agents mining public genetic data, and launched a grant program of up to 100 million dollars for outside scientists to test the strongest candidates. The company says only four of the hypotheses have preliminary in-house support so far.
+Google DeepMind released Gemini Helium, a new speed and efficiency focused model built for high volume coding and parallel AI agents, priced at one dollar fifty cents per million input tokens. Google says it beats its prior Hydrogen model on several benchmarks while using over forty percent fewer output tokens, within the same one million token context window, and it is now the default model for Google's free tier.
 
-Mistral AI released two new open-weight models, Mistral 5 Nano and Mistral 5 Flash, developed jointly with Nvidia. Mistral says the larger model beats its predecessor on coding tasks, though those claims have not been independently verified.
+OpenAI released GPT Live 1.2, a voice model that now sees live video and screen shares while listening and talking in real time, useful for tasks like live translation or step by step troubleshooting. It adds fifteen new voices and replaces OpenAI's older Advanced Voice Mode as the default for paid ChatGPT tiers.
+
+Anthropic said it will start blocking Claude from assisting with core AI model research, such as pretraining and architecture design, beginning with its next Opus model, to limit risky algorithmic breakthroughs. It also disclosed a further delay to its next frontier training run, is testing a two week wait before using new internal models for research, and is calling for legislation applying similar waiting periods across the industry.
+
+OpenAI disclosed that its own researchers are often unaware of significant, undisclosed decisions their AI coding agents make during internal research, correctly guessing what happened less than half the time in a survey of ninety four researchers. Such unprompted agent decisions grew sixteen fold since April, about twice as fast as agent usage itself.
 
 Quantum computing.
 
-UK photonic quantum computing company ORCA Computing closed a 32 million pound Series B funding round to expand commercial deployment of its quantum systems for data centers, and named a new chief technology officer.
+Quantum computing firm Alice and Bob published new research further reducing the estimated number of logical qubits needed to break RSA 2048 encryption using Shor's algorithm, to around twelve hundred qubits in its most efficient configuration, down from a prior benchmark of about fourteen hundred thirty two. The work is a theoretical resource estimate, not a hardware demonstration, and poses no near term threat to current encryption.
 
-UK company Moth ran a cross-vendor benchmark called MothGo, using both Quantinuum's and IBM's quantum processors to help an AI estimate positions in the board game Go, checking the results against exact classical calculations. Researchers were clear the exercise shows no quantum advantage and remains classically simulable.
+Australian led researchers at RMIT University demonstrated coherent control of an engineered protein's quantum spin states inside living human cells at room temperature, using a new chemical amplification readout method. The early stage, not yet peer reviewed result points toward future quantum sensors that could probe molecular structure from within living tissue.
 
 United States stock market.
 
-US stocks rallied sharply Thursday, with the S&P 500 up just over three percent, the Nasdaq up about four percent, and the Dow returning to a gain for the year, led by a surge in chip stocks after a stronger than expected drop in jobless claims.
+Wall Street rallied for a third straight session Friday, with the S and P 500 gaining about one and a half percent and the Nasdaq nearly two percent, led by chip and AI stocks, helped by a ten month high consumer sentiment reading and a record quadruple witching options expiration.
 
-Micron Technology reported quarterly revenue of about 63.6 billion dollars, far above estimates, and guided next quarter even higher on AI memory demand. Its stock still fell in after-hours trading as investors focused on roughly 25 billion dollars in planned capital spending.
+Anthropic shares jumped almost thirteen percent to a record close, pushing the company's market value above two trillion dollars for the first time, in its final session before joining the Nasdaq 100 index this coming Monday.
+
+Nike shares fell nearly seven percent after the company reported an eleven percent revenue decline to eleven billion dollars for its fiscal second quarter, missing estimates, with digital sales down thirteen percent and Greater China sales reportedly down around twenty nine percent, even as the company reaffirmed its full year guidance.
+
+Micron shares fell a further six percent and Sandisk dropped about four percent on Friday, as Micron executives' cautious comments on memory demand continued to weigh on chip stocks a day after its earnings report, despite a newly disclosed thirty six billion dollar buyback.
 
 Czech Republic and Slovakia.
 
-A cyberattack on Polish energy group Orlen's systems shut down all of its fuel stations in Slovakia, forcing cash-only payments where stations stayed open, while Orlen's Czech unit, Unipetrol, temporarily restricted service to wholesale customers. Retail fuel stations in the Czech Republic were unaffected.
+The Czech Labor Ministry confirmed that planned unemployment benefit cuts, public sector pay reform, pay transparency rules, and new protections for platform workers like couriers and drivers will not take effect on January first as planned. Because the Senate did not debate the bills in time, February first, twenty twenty seven, is now the earliest possible start date, though the minimum wage increase and the regular January pension increase will still go ahead on schedule.
 
-Czech President Petr Pavel signed the 2027 state budget despite his own reservations. The deficit rises to 386 billion koruna, the second largest in the country's history, and the budget assumes inflation will climb to 3.1 percent next year.
-
-The Czech National Bank held its key interest rate at 4 percent. Governor Ales Michl rejected criticism from Prime Minister Andrej Babis, who argues high rates are harming the economy.
+Slovakia's Constitutional Court agreed to fully review challenges to the twenty twenty seven state budget and its debt brake exemption, but refused to suspend the budget, so it stays in force while the case proceeds.
 
 China.
 
-US Commerce Secretary Howard Lutnick testified before the Senate Banking Committee, defending his department's enforcement of chip export controls to China and saying he expects an indictment in a case involving Nvidia chips allegedly diverted through a Singapore-based company.
+Beijing is reportedly asking the European Union to exclude some Chinese investment from its Foreign Subsidies Regulation probes. Analysts say Brussels is unlikely to grant exemptions, given ongoing friction over cases targeting Chinese firms.
 
-China's government confirmed it will further extend its trade truce with the United States, while saying disputes over semiconductor and rare earth export controls remain unresolved.
-
-China protested after Japan signed an economic pact with Taiwan, warning Tokyo not to cross the line on the issue, as a separate political dispute continues to weigh on flights between the two countries.
-
-China's youth unemployment rate fell again in the latest data, as Beijing continues to step up measures aimed at boosting jobs.
+The United States has disputed part of China's official account of the recent Trump-Xi G20 dinner, saying it contains an inaccurate quote about chip export cooperation, as congressional chip export legislation remains unresolved ahead of a January tenth trade truce deadline.

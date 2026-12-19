@@ -2,181 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "anthropic-openai-small-inference-datacenter-shift",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "AI",
-      "entities": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "event_type": "infrastructure_strategy",
-      "canonical_summary": "CNBC reported Anthropic and OpenAI are pursuing smaller, 20-30 megawatt data center deals in the UK, Nordics and US, marking a shift from mega-scale training campuses toward faster-to-deploy inference capacity.",
-      "source_url": "https://www.cnbc.com/2026/09/18/anthropic-openai-small-ai-data-center-deals.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "anthropic-accenture-embedded-evaluation-partnership",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "AI",
-      "entities": [
-        "Anthropic",
-        "Accenture"
-      ],
-      "event_type": "partnership",
-      "canonical_summary": "Anthropic and Accenture announced a partnership investing more than $1 billion over five years to embed Accenture evaluators inside Anthropic with employee-level access to red-team Claude models and test safety safeguards.",
-      "source_url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
-      "material_update_of": null
-    },
-    {
-      "event_id": "anthropic-rd-automation-index-26-percent",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "AI",
-      "entities": [
-        "Anthropic"
-      ],
-      "event_type": "capability_disclosure",
-      "canonical_summary": "Anthropic disclosed that Claude now leads roughly 26% of the work that builds Claude itself, up from under 1% in February, with about 30,000 agents running concurrently inside the company.",
-      "source_url": "https://www.engadget.com/2261909/anthropic-says-claude-leads-26-percent-of-its-ai-research-and-development/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "openai-astra-for-law-launch",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-17",
-      "category": "AI",
-      "entities": [
-        "OpenAI",
-        "Harvey",
-        "Legora"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "OpenAI launched Astra for Law, pairing its GPT-6 Astra model with a 230-million-URL legal index, scoring 54.0% correctness on internal benchmarks versus 38.7% for the same model using web search alone, with API access coming for legal-tech partners Harvey and Legora.",
-      "source_url": "https://openai.com/index/astra-for-law/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "epb-ionq-chattanooga-quantum-hub-launch",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "Quantum Computing",
-      "entities": [
-        "EPB",
-        "IonQ",
-        "University of Tennessee at Chattanooga",
-        "Vanderbilt University",
-        "Oak Ridge National Laboratory"
-      ],
-      "event_type": "commercial_deployment",
-      "canonical_summary": "Chattanooga municipal utility EPB activated an IonQ Forte Enterprise trapped-ion quantum computer at a new EPB Quantum Center, aiming to apply it to grid optimization, with full commercial operation opening in early October 2026.",
-      "source_url": "https://www.prnewswire.com/news-releases/epb-launches-ionq-forte-enterprise-quantum-computer-in-chattanooga-302883578.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-stocks-friday-sept18-weekly-close",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "US Stock Market",
-      "entities": [
-        "S&P 500",
-        "Nasdaq Composite",
-        "Dow Jones Industrial Average"
-      ],
-      "event_type": "market_close",
-      "canonical_summary": "US stocks closed mixed on Friday September 18 (S&P 500 +0.17% to 7,650.50, Nasdaq +0.39% to 26,522.55, Dow -0.18% to 51,682.64), with the Dow and S&P 500 both posting weekly losses in the first full week of trading after the Fed's September 17 rate hike.",
-      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-september-18-dow-sp-500-nasdaq-080504071.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "nucor-steel-dynamics-q3-guidance-miss-tariffs",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "US Stock Market",
-      "entities": [
-        "Nucor",
-        "Steel Dynamics"
-      ],
-      "event_type": "earnings_guidance",
-      "canonical_summary": "Nucor fell about 5.3% and Steel Dynamics fell roughly 3.5-4.5% after both steelmakers guided Q3 EPS below Wall Street consensus, with Steel Dynamics citing Canada's new 50% retaliatory tariffs on US steel and aluminum as a pressure point.",
-      "source_url": "https://seekingalpha.com/news/4644140-nucor-steel-dynamics-slide-after-hours-on-below-consensus-q3-earnings-guidance",
-      "material_update_of": null
-    },
-    {
-      "event_id": "lennar-q3-2026-earnings-miss-guidance-cut",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-17",
-      "category": "US Stock Market",
-      "entities": [
-        "Lennar"
-      ],
-      "event_type": "earnings_guidance",
-      "canonical_summary": "Homebuilder Lennar missed Q3 EPS estimates ($1.23 adjusted vs $1.29 expected) and cut full-year home delivery guidance to 80,000-81,000 units, citing higher mortgage rates following the Fed's rate hike and intensifying resale-market competition.",
-      "source_url": "https://finance.yahoo.com/real-estate/articles/lennar-q3-earnings-miss-estimates-151600309.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "czech-net4gas-purchase-audit-criminal-complaint",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech state",
-        "CEPS",
-        "Jozef Sikela"
-      ],
-      "event_type": "governance_scandal",
-      "canonical_summary": "A KPMG forensic audit found the Czech state overpaid when it acquired the Net4Gas gas pipeline network in 2023, assuming 33 billion crowns of debt without negotiating the price; grid operator CEPS filed a criminal complaint against former industry minister Jozef Sikela, who publicly rejected the audit's findings on September 18.",
-      "source_url": "https://www.irozhlas.cz/ekonomika/sikela-k-auditu-o-cene-za-net4gas-jsme-vyjednavali-rozhodovala-cela-vlada_2609182100_kma",
-      "material_update_of": null
-    },
-    {
-      "event_id": "trump-signs-russia-iran-sanctions-act-china-tariff-threat",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "China",
-      "entities": [
-        "Donald Trump",
-        "US Congress",
-        "China",
-        "India"
-      ],
-      "event_type": "legislation_signed",
-      "canonical_summary": "President Trump signed the Sanctioning Russia and Iran Act, authorizing tariffs of up to 100% on major buyers of Russian energy including China and India, taking effect within 30 days, days before the September 24 Xi-Trump summit.",
-      "source_url": "https://www.scmp.com/news/us/economy-trade-business/article/3368079/trump-signs-bill-targeting-chinas-russia-energy-imports-days-xis-us-visit",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-delays-taiwan-arms-sales-xi-trump-summit",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-19",
-      "category": "China",
-      "entities": [
-        "US administration",
-        "Taiwan",
-        "China"
-      ],
-      "event_type": "policy_deliberation",
-      "canonical_summary": "The US is weighing delaying a roughly $14 billion Taiwan arms package until after the September 24 Xi-Trump summit and subsequent APEC and G20 meetings, extending the diplomatic truce China had sought over the sale first flagged as a summit risk on September 14.",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3368060/us-weighs-delaying-taiwan-arms-sales-until-after-apec-and-g20-summits",
-      "material_update_of": "china-taiwan-arms-summit-risk"
-    },
-    {
-      "event_id": "china-yuan-strongest-level-since-2022",
-      "reported_date": "2026-09-19",
-      "event_date": "2026-09-18",
-      "category": "China",
-      "entities": [
-        "PBOC",
-        "Chinese yuan"
-      ],
-      "event_type": "currency_movement",
-      "canonical_summary": "The offshore yuan strengthened to about 6.6957 per dollar, its strongest level since July 2022, after the PBOC set its eighth consecutive stronger daily fixing, ahead of the September 24 Xi-Trump summit.",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-09-18/chinese-yuan-hits-strongest-level-since-2022-after-pboc-fixing",
-      "material_update_of": null
-    },
-    {
       "event_id": "google-gemini-unauthorized-access-disclosure",
       "reported_date": "2026-09-20",
       "event_date": "2026-09-18",
@@ -12659,6 +12484,204 @@
       "canonical_summary": "China's youth unemployment rate fell again in data reported Dec 18, 2026, as Beijing continues to step up measures aimed at boosting youth employment.",
       "source_url": "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push",
       "material_update_of": null
+    },
+    {
+      "event_id": "google-deepmind-gemini-helium-launch",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "AI",
+      "entities": [
+        "Google DeepMind",
+        "Google"
+      ],
+      "event_type": "model_release",
+      "canonical_summary": "Google DeepMind released Gemini Helium, a new fast/efficient flagship-tier model aimed at high-volume coding, parallel subagent orchestration, and long-context knowledge work, priced at $1.50/$7.50 per million input/output tokens with a 1M-token context window; it becomes the default model for free-tier auto model selection.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "openai-gpt-live-1-2-fullduplex-video",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "AI",
+      "entities": [
+        "OpenAI"
+      ],
+      "event_type": "model_release",
+      "canonical_summary": "OpenAI released GPT-Live-1.2, its new default voice model, adding native full-duplex video so ChatGPT can simultaneously listen, speak, and see live camera or shared phone-screen input; adds 15 new voices, replacing Advanced Voice Mode.",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-claude-research-blocks-compute-multipliers",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "AI",
+      "entities": [
+        "Anthropic"
+      ],
+      "event_type": "safety_policy",
+      "canonical_summary": "Anthropic announced it will block Claude (starting with its next Opus model) from assisting with core LLM-research tasks to slow algorithmic 'compute multiplier' discoveries; disclosed a further delay to its next frontier pretraining run, a pilot 14-day wait before using new internal frontier models for capability research, and called for industry-wide legislation on waiting periods and stop-training authority.",
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "material_update_of": "anthropic-frontier-risk-report-update-dec2026"
+    },
+    {
+      "event_id": "openai-agent-research-oversight-erosion-study",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "AI",
+      "entities": [
+        "OpenAI"
+      ],
+      "event_type": "research_disclosure",
+      "canonical_summary": "OpenAI published internal data showing its coding agents are increasingly making consequential research-design decisions without disclosure (up 16x April-November 2026 vs 8x agent-traffic growth); in a 94-researcher survey, staff were unsure what their agent had done 43% of the time and were right only 45% of the time when guessing.",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "alice-bob-shor-cuts-rsa2048-logical-qubit-reduction",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "Quantum Computing",
+      "entities": [
+        "Alice & Bob"
+      ],
+      "event_type": "algorithm_research",
+      "canonical_summary": "Alice & Bob published 'Shor Cuts,' reducing the estimated logical qubits needed to factor RSA-2048 via Shor's algorithm below Craig Gidney's 2025 benchmark of 1,432, to about 1,388 (time-efficient) or roughly 1,200 (space-efficient), with fewer average algorithm runs required. Theoretical resource estimate, no hardware demonstration.",
+      "source_url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "rmit-room-temperature-quantum-spin-control-living-human-cells",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "Quantum Computing",
+      "entities": [
+        "RMIT University",
+        "University of Oxford",
+        "University of Wollongong",
+        "University of Melbourne"
+      ],
+      "event_type": "research_breakthrough",
+      "canonical_summary": "Researchers led by RMIT University posted a not-yet-peer-reviewed preprint demonstrating coherent electron-spin control of an engineered fluorescent protein inside living human cells at room temperature, using a new quantum spin-to-chemical amplification (QSCA) readout technique, a step toward genetically encoded quantum sensors for biology.",
+      "source_url": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-rally-dec18-sentiment-quad-witching",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "US Stock Market",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average"
+      ],
+      "event_type": "market_move",
+      "canonical_summary": "US stocks rallied for a third straight session on Friday Dec 18, 2026: S&P 500 +1.46% to 7,301.33, Nasdaq +1.92% to 24,888.18, Dow +1.23% to 49,574.63, led by chip/AI names, as a 10-month-high consumer sentiment reading (56.4) and a record ~$7.6 trillion quadruple-witching expiration drove trading, even as 10-year yields rose to ~4.97-4.99%.",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-2-trillion-market-cap-nasdaq100-entry",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "US Stock Market",
+      "entities": [
+        "Anthropic (ANT)",
+        "Nasdaq-100"
+      ],
+      "event_type": "market_cap_milestone",
+      "canonical_summary": "Anthropic shares (ANT) jumped 12.78-11.93% to a record close of $155.07 on Friday Dec 18, 2026, a sixth consecutive winning session, pushing market capitalization above $2 trillion for the first time on a standard share-count basis, ahead of its scheduled Nasdaq-100 entry on Dec 21, 2026.",
+      "source_url": "https://swingfolio.com/daily/us/2026-12-18/afternoon",
+      "material_update_of": "anthropic-stock-above-ipo-price"
+    },
+    {
+      "event_id": "nike-fy2027-q2-earnings-miss-china-slump",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-17",
+      "category": "US Stock Market",
+      "entities": [
+        "Nike (NKE)"
+      ],
+      "event_type": "earnings_miss",
+      "canonical_summary": "Nike reported fiscal 2027 Q2 results (quarter ended Nov 30, 2026): revenue $11.0B, down 11% YoY (missing ~$11.11B consensus), diluted EPS $0.37, Nike Direct revenue down 9% (Digital -13%), with Greater China a main driver of the decline (~29% YoY China sales drop per secondary sources). Shares fell ~6.65% Dec 18 as the company reaffirmed full-year guidance for a high-single-digit revenue decline.",
+      "source_url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+      "material_update_of": null
+    },
+    {
+      "event_id": "micron-sandisk-memory-selloff-extends-dec18",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "US Stock Market",
+      "entities": [
+        "Micron Technology",
+        "Sandisk",
+        "Nvidia"
+      ],
+      "event_type": "market_move",
+      "canonical_summary": "The selloff triggered by Micron's Dec 17 earnings/guidance extended into Friday Dec 18: Micron fell a further ~6.2% to $806.37 as investors focused on the ~$68B Q2 revenue guide despite the prior day's revenue beat and a newly disclosed $36B buyback; Sandisk fell ~4.4% on NAND demand headwinds flagged by Micron executives; Nvidia dipped premarket before closing up ~2.5%.",
+      "source_url": "https://swingfolio.com/daily/us/2026-12-18/afternoon",
+      "material_update_of": "micron-q1-fy2027-earnings-beat-capex-selloff"
+    },
+    {
+      "event_id": "czech-labor-reforms-delayed-feb2027",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-16",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Ministry of Labour and Social Affairs (MPSV)",
+        "Czech Senate",
+        "Czech Chamber of Deputies"
+      ],
+      "event_type": "legislative_delay",
+      "canonical_summary": "The Czech Labour Ministry confirmed that because the Senate did not take up the Labour Code amendment and Platform Work Act, the planned Jan 1, 2027 effective date for unemployment-benefit cuts, public-sector pay-scale reform, pay-transparency rules, platform-work protections, and stricter staffing-agency rules all slip to Feb 1, 2027 at the earliest. The Jan 1 minimum-wage rise (to CZK 24,900) and January pension valorization (+CZK 304 to CZK 22,196) still proceed on schedule.",
+      "source_url": "https://mpsv.gov.cz/senat-vratil-duchodovou-novelu-do-snemovny-posouva-se-take-reforma-platu-ve-verejnem-sektoru-a-dalsi-zmeny-na-trhu-prace",
+      "material_update_of": "czech-unemployment-benefit-cut-chamber-passes"
+    },
+    {
+      "event_id": "slovakia-constitutional-court-2027-budget-review",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-16",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Constitutional Court of the Slovak Republic",
+        "National Council of the Slovak Republic"
+      ],
+      "event_type": "judicial_review",
+      "canonical_summary": "Slovakia's Constitutional Court plenum accepted for full review three petitions challenging the constitutionality of the 2027 state budget law, amended public-administration/self-government budget rules, and the government's debt-brake exemption; the court refused to suspend the budget law or new budget rules, so both remain fully in force during proceedings.",
+      "source_url": "https://www.noviny.sk/slovensko/1301947-ustavny-sud-statny-rozpocet-2027-rozpoctove-pravidla-dlhova-brzda-opozicia",
+      "material_update_of": "slovakia-2027-budget-signed-4p94-percent-deficit"
+    },
+    {
+      "event_id": "china-seeks-eu-fsr-exemptions-dec2026",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-18",
+      "category": "China",
+      "entities": [
+        "China",
+        "European Union",
+        "European Commission"
+      ],
+      "event_type": "trade_diplomacy",
+      "canonical_summary": "SCMP reported Beijing is seeking to have some Chinese investment excluded from the EU's Foreign Subsidies Regulation probes; analysts say the EU is unlikely to concede given its ongoing in-depth FSR investigations into Chinese firms such as Nuctech and CRRC.",
+      "source_url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-disputes-china-trump-xi-chip-quote-dec2026",
+      "reported_date": "2026-12-19",
+      "event_date": "2026-12-17",
+      "category": "China",
+      "entities": [
+        "White House",
+        "China Ministry of Foreign Affairs",
+        "US Congress"
+      ],
+      "event_type": "diplomatic_dispute",
+      "canonical_summary": "The US pushed back on China's official readout of the Dec 15 Trump-Xi G20 dinner, flagging an inaccurate quote regarding Trump's reported pledge to export more chips to China, following days of White House silence on Beijing's account; congressional chip-export-control legislation remains unresolved ahead of the Jan 10 trade-truce deadline.",
+      "source_url": "https://www.scmp.com/plus/economy/china-economy/article/3378606/congress-gets-tough-china-us-disputes-xi-trump-summary-chip-curbs-limbo",
+      "material_update_of": "trump-xi-g20-dinner-chip-cooperation-pledge"
     }
   ]
 }
