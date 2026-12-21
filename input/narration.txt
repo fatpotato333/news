@@ -1,11 +1,9 @@
-Daily News for Sunday, December 20, 2026.
+Daily News for Monday, December 21, 2026.
 
-Quantum computing.
+United States stock market.
 
-Quantinuum published three new research papers run on its 98 qubit trapped ion Helios processor, using its all to all qubit connectivity to simulate genuinely three dimensional physics for the first time, including a pyrochlore spin ice system and a lattice gauge theory, plus a compilation technique that cut per step error rates by more than half.
+Cheniere Energy and Roivant Sciences joined the S&P 500 today, replacing Alexandria Real Estate Equities and Mosaic, in a scheduled quarterly rebalancing that triggers billions of dollars in passive index fund buying.
 
-Germany's research ministry commissioned the QUBE II quantum key distribution CubeSat, built by OHB System with the German Aerospace Center, starting in orbit tests of satellite to ground encrypted communication over laser links to two ground stations. The ministry also announced funding for a 2029 follow on mission, QUBE III, to validate the technology for a future European quantum communication network.
+Czech Republic and Slovakia.
 
-China.
-
-Chinese Foreign Minister Wang Yi opened the first council session of the World AI Cooperation Organization in Shanghai, declaring the China led intergovernmental body now operational. He proposed principles of solidarity, mutual benefit, security, and capacity building, explicitly warning against using artificial intelligence to build what he called a silicon curtain between nations, and pledged Chinese support to member states on sovereign AI models, financing, and security cooperation.
+Czech Finance Ministry data released Monday showed the number of people saving for retirement with a state-subsidized third pillar pension fell by 32,000 this year to 3.881 million, as savers continued leaving older closed transformed funds even as newer supplementary pension funds gained participants.
