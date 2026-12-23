@@ -12557,6 +12557,114 @@
       "canonical_summary": "US Secretary of State Marco Rubio revoked the visas of nine community leaders and officials in Panama and Jamaica over alleged ties to Chinese Communist Party interests, including a former regulator who oversaw Hong Kong-based CK Hutchison's Panama Canal ports.",
       "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests",
       "material_update_of": null
+    },
+    {
+      "event_id": "iqm-million-atom-hybrid-quantum-drug-simulation",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "Quantum Computing",
+      "entities": [
+        "IQM Quantum Computers",
+        "UCL",
+        "TU Munich",
+        "NVIDIA",
+        "Evotec",
+        "University of Toronto"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "IQM and research partners (UCL, TU Munich, LRZ, NVIDIA, Evotec, University of Toronto) disclosed a hybrid quantum-classical simulation combining IQM's 52-qubit Euro-Q-Exa processor with 1,200 NVIDIA H100 GPUs to model a 1.17-million-atom drug target, cutting energy-calculation error roughly tenfold via error mitigation; the authors do not claim quantum advantage.",
+      "source_url": "https://iqm.tech/blog/52-qubits-one-million-atoms/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "zurich-instruments-proqure-uk-qec-testbed",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "Quantum Computing",
+      "entities": [
+        "Zurich Instruments",
+        "IQM Quantum Computers",
+        "Riverlane",
+        "HPE",
+        "UK ProQure"
+      ],
+      "event_type": "infrastructure",
+      "canonical_summary": "Zurich Instruments was selected to supply the ZQCS control system for the UK's 150-qubit superconducting error-correction testbed being built by the IQM-led FabriQ consortium under the government's ProQure quantum program, with Riverlane providing real-time decoding and HPE handling HPC integration.",
+      "source_url": "https://www.zhinst.com/others/en/news/zurich-instruments-supply-zqcs-quantum-control-system-uk-proqure-programme-part-iqms-fabriq/",
+      "material_update_of": "uk-proqure-quantum-140m-11-firms"
+    },
+    {
+      "event_id": "qtrex-northeastern-magnon-microwave-coupling",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "Quantum Computing",
+      "entities": [
+        "QTREX Quantum",
+        "Northeastern University"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "QTREX Quantum and Northeastern University reported microwave-to-magnon coupling of 1.1 GHz, about 70% stronger than prior work, using a new ultrahigh-permittivity ceramic substrate with a much smaller footprint, a step toward compact transducers for linking superconducting quantum processors over fiber.",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425958/0/en/following-achievement-of-ultrastrong-coupling-with-97-less-magnetic-material-qtrex-advances-microwave-optical-transducers-to-link-quantum-computers.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nvidia-sp-credit-downgrade-chip-selloff",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "US Stock Market",
+      "entities": [
+        "Nvidia",
+        "S&P Global",
+        "Nasdaq Composite"
+      ],
+      "event_type": "credit_rating_action",
+      "canonical_summary": "S&P Global Ratings downgraded Nvidia's long-term credit rating to AA- from AA, citing potential export-control violations tied to its ongoing Megaspeed investigation; Nvidia shares fell about 4.6%, chip peers slid, and the Nasdaq Composite dropped 1.08% to 24,745.98, ending a four-day winning streak.",
+      "source_url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "material_update_of": "nvidia-huang-apology-memo-singapore-probe"
+    },
+    {
+      "event_id": "us-consumer-confidence-december-2026-tumble",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "US Stock Market",
+      "entities": [
+        "Conference Board"
+      ],
+      "event_type": "economic_data",
+      "canonical_summary": "The Conference Board's Consumer Confidence Index fell to 92.2 in December from 102.4 (revised November reading), well below the 103.3 economists expected and one of the sharpest monthly drops in years.",
+      "source_url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-ct-cro-corporate-tax-funding-shift",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Republic",
+        "Czech Television",
+        "Czech Radio",
+        "Andrej Babiš"
+      ],
+      "event_type": "policy_change",
+      "canonical_summary": "The Czech governing coalition agreed that Czech Television and Czech Radio will be funded via a fixed annual share of gross corporate income tax rather than directly from the state budget; analysts estimate municipalities and regions would lose a combined roughly 4 billion crowns in redirected tax revenue, with the exact amount and legislation still pending.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/analytici-obce-a-kraje-by-se-na-financovani-ct-a-cro-podilely-zhruba-ze-tretiny/2918929",
+      "material_update_of": null
+    },
+    {
+      "event_id": "babis-eu-ets2-auction-postponement-request",
+      "reported_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Republic",
+        "Andrej Babiš",
+        "European Commission"
+      ],
+      "event_type": "policy_pending",
+      "canonical_summary": "Czech PM Andrej Babiš asked European Commission President von der Leyen to postpone the first ETS2 carbon-allowance auctions for heating fuel and road transport, planned for January 2027, calling the step irreversible without a fresh economic and social impact study; several other EU member states oppose further delay.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/babis-zada-ek-o-odklad-prvnich-drazeb-emisnich-povolenek-ets2/2918901",
+      "material_update_of": null
     }
   ]
 }
