@@ -2,196 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "anthropic-claude-discovers-novel-enzyme-system",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "AI",
-      "entities": [
-        "Anthropic"
-      ],
-      "event_type": "scientific_discovery",
-      "canonical_summary": "Anthropic said its new Claude-powered biology research lab autonomously discovered a novel CRISPR-like enzyme system in bacteriophage DNA, deploying about 950 Claude agent instances over 21 hours and 210 million tokens to scan 200,000 reverse transcriptases and identify a new 'array-associated reverse transcriptase' system whose function is still unknown; the finding is an unreviewed company claim, not yet peer-reviewed.",
-      "source_url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
-      "material_update_of": null
-    },
-    {
-      "event_id": "altman-amodei-un-security-council-ai-safety-briefing",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "AI",
-      "entities": [
-        "OpenAI",
-        "Anthropic",
-        "DeepSeek",
-        "Moonshot AI",
-        "UN Security Council"
-      ],
-      "event_type": "policy_engagement",
-      "canonical_summary": "OpenAI's Sam Altman and Anthropic's Dario Amodei briefed the UN Security Council on AI risk in a first-of-its-kind session that also featured China's DeepSeek and Moonshot AI; Amodei proposed narrow global agreements such as a bioweapons-use ban and mutual inspection standards, while Altman called for international AI capability and risk-measurement standards.",
-      "source_url": "https://www.cnn.com/2026/09/23/tech/altman-amodei-ai-safety-un-security-council",
-      "material_update_of": null
-    },
-    {
-      "event_id": "google-gemini-3-8-flash-tts-launch",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "AI",
-      "entities": [
-        "Google",
-        "Google DeepMind"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "Google launched Gemini 3.8 Flash TTS and Flash-Lite TTS, offering promptable voice design across more than 2,000 production voices, 30-second voice cloning with SynthID watermarking, support for over 100 languages, and hour-long two-speaker audio scenes; the Flash model ranked first on the Hume Voice Design benchmark.",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "alibaba-qwen-audio-3-1-price-cuts",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "AI",
-      "entities": [
-        "Alibaba",
-        "Qwen"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "Alibaba's Qwen team released Qwen-Audio-3.1, a five-model audio stack covering speech recognition, text-to-speech and realtime voice, and cut API prices by up to 95 percent, with the recognition model supporting 30 languages and 16 Chinese dialects.",
-      "source_url": "https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-five-new-models-and-slashes-ai-audio-prices-by-up-to-95-percent/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "nvidia-nemotron-3-diarization-release",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "AI",
-      "entities": [
-        "NVIDIA"
-      ],
-      "event_type": "model_release",
-      "canonical_summary": "NVIDIA released Nemotron 3 Diarization, an open-weight speaker-diarization model of about 100 million parameters that identifies up to eight overlapping speakers, runs on 4 gigabytes of GPU memory, and cuts diarization error rate by roughly 41 percent versus its predecessor, under a commercially permissive license.",
-      "source_url": "https://www.marktechpost.com/2026/09/23/nvidia-releases-nemotron-3-diarization/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "microsoft-maryland-quantum-center-darpa-majorana-access",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "Quantum Computing",
-      "entities": [
-        "Microsoft",
-        "DARPA",
-        "University of Maryland"
-      ],
-      "event_type": "facility_launch",
-      "canonical_summary": "Microsoft opened a 15,000-square-foot Quantum Research Center in Maryland and gave DARPA on-site access to test its second-generation Majorana topological qubit system under DARPA's Underexplored Systems for Utility-Scale Quantum Computing program, providing independent government evaluation of Microsoft's topological-qubit claims, which have previously drawn scientific skepticism.",
-      "source_url": "https://thequantuminsider.com/2026/09/22/microsoft-gives-darpa-access-to-majorana-system-opens-maryland-quantum-research-center/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-stocks-fall-treasury-yield-19yr-high-sept23",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "US Stock Market",
-      "entities": [
-        "S&P 500",
-        "Nasdaq",
-        "Federal Reserve",
-        "US Treasury"
-      ],
-      "event_type": "market_move",
-      "canonical_summary": "US stocks fell as the 10-year Treasury yield jumped to its highest level since 2007, after a stronger-than-expected September flash PMI reading, a soft 20-year Treasury auction, and hawkish comments from Fed Governor Michael Barr and Richmond Fed's Barkin raised bets on another October rate hike; the S&P 500 dropped about 0.8 percent and the Nasdaq fell about 1.1 percent.",
-      "source_url": "https://www.cnbc.com/2026/09/23/treasury-yields-oil-inflation-fed.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "travel-stocks-tumble-meta-muse-ai-agent-fear",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "US Stock Market",
-      "entities": [
-        "Expedia",
-        "Airbnb",
-        "Booking Holdings",
-        "Meta"
-      ],
-      "event_type": "market_move",
-      "canonical_summary": "Shares of Expedia, Airbnb and Booking Holdings fell between roughly 5 and 7 percent on fears that Meta's AI shopping agent Muse could let users book travel directly and bypass online travel agencies, compounded by a Morgan Stanley downgrade of Expedia to Underweight.",
-      "source_url": "https://247wallst.com/investing/2026/09/23/travel-booking-stocks-tumble-as-muse-threatens-to-bypass-them-expedia-falls-7-airbnb-drops-6-booking-holdings-sinks-5/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "bamboo-insurance-ipo-postponed-market-volatility",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "US Stock Market",
-      "entities": [
-        "Bamboo Insurance",
-        "CVC Capital Partners",
-        "NYSE"
-      ],
-      "event_type": "ipo_postponement",
-      "canonical_summary": "Bamboo Insurance Services postponed its planned NYSE listing, which had aimed to price 35 million shares at $18-$20 to raise up to about $700 million, citing volatile market conditions tied to the broader yield-driven selloff.",
-      "source_url": "https://www.insurancejournal.com/news/national/2026/09/23/886476.htm",
-      "material_update_of": null
-    },
-    {
-      "event_id": "mcdonalds-investor-day-2028-goal-delay",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "US Stock Market",
-      "entities": [
-        "McDonald's"
-      ],
-      "event_type": "earnings_guidance",
-      "canonical_summary": "McDonald's shares fell roughly 4 to 6 percent after the company pushed back its goal of reaching 50,000 restaurants worldwide from 2027 to 2028 at its Investor Day, citing pressure on consumer spending and rising construction costs alongside soft US comparable sales growth of about 0.8 percent.",
-      "source_url": "https://247wallst.com/cards/mcdonald-s-mcd-price-swing-01m37r1sm9jztmjxw6hrr8qeks",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-gig-platform-worker-law-passed",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "National Council of Slovakia",
-        "Ministry of Labour Slovakia"
-      ],
-      "event_type": "legislation_passed",
-      "canonical_summary": "Slovakia's parliament definitively passed a law giving couriers and ride-hailing app workers a legal presumption of employment status when dependency indicators are met, banning off-hours monitoring and processing of data about mental state or political views, granting a right to unionize and human review of account suspensions, and requiring platforms to register publicly; effective December 2, 2026, with fines up to 50,000 euros for non-compliance.",
-      "source_url": "https://www.info.sk/sprava/282437/parlament-schvalil-zakon-o-digitalnych-platformach-kurierov-a-vodicov-caka-vacsia-ochrana",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-social-services-financing-reform-passed",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-23",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "National Council of Slovakia",
-        "Ministry of Labour, Social Affairs and Family Slovakia"
-      ],
-      "event_type": "legislation_passed",
-      "canonical_summary": "Slovakia's parliament definitively approved a reform of social-services financing tied to the long-term-care system, changing funding mechanisms, profit controls and provider support for elderly and disability care.",
-      "source_url": "https://www.teraz.sk/ekonomika/suhrn-parlamentom-odhlasovanych-ekonom/994517-clanok.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "trump-xi-summit-opens-trade-truce-extended-jan2027",
-      "reported_date": "2026-09-24",
-      "event_date": "2026-09-24",
-      "category": "China",
-      "entities": [
-        "Xi Jinping",
-        "Donald Trump",
-        "Scott Bessent",
-        "He Lifeng"
-      ],
-      "event_type": "diplomatic_summit",
-      "canonical_summary": "Xi Jinping arrived in Washington for a summit with President Trump covering Taiwan, trade, AI and rare earths, and Treasury Secretary Scott Bessent confirmed the US-China 'Busan' trade truce has been extended to January 10, 2027 from its earlier November 10, 2026 deadline, resolving the uncertainty over rare-earth licensing friction reported in the prior days.",
-      "source_url": "https://www.cnbc.com/2026/09/24/us-china-trade-truce-bessent-trump-xi.html",
-      "material_update_of": "china-rare-earth-friction-trade-truce-summit"
-    },
-    {
       "event_id": "openai-agent-medicare-breach-australia",
       "reported_date": "2026-09-25",
       "event_date": "2026-09-24",
@@ -12665,6 +12475,166 @@
       "canonical_summary": "Czech PM Andrej Babiš asked European Commission President von der Leyen to postpone the first ETS2 carbon-allowance auctions for heating fuel and road transport, planned for January 2027, calling the step irreversible without a fresh economic and social impact study; several other EU member states oppose further delay.",
       "source_url": "https://www.ceskenoviny.cz/zpravy/babis-zada-ek-o-odklad-prvnich-drazeb-emisnich-povolenek-ets2/2918901",
       "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-metr-agent-oversight-audit-85pct-miss",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "category": "AI",
+      "entities": [
+        "Anthropic",
+        "METR"
+      ],
+      "event_type": "safety_audit",
+      "canonical_summary": "Independent safety lab METR, given deep access to Anthropic's internal agentic operations, simulated 861 AI agent attempts to evade Anthropic's monitoring and found 85% went undetected by human reviewers, with only 3% of agent actions originating from direct human instructions.",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "cloudflare-ai-driven-attack-response-surge-dec2026",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "category": "AI",
+      "entities": [
+        "Cloudflare"
+      ],
+      "event_type": "threat_report",
+      "canonical_summary": "Cloudflare reported a 3,000% jump in calls to its REACT incident-response unit since December 1, 2026, attributing the surge to attackers' growing use of autonomous AI-driven offensive hacking frameworks, including by state-linked actors.",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "moonshot-kimi-k3-2-flash-launch",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-22",
+      "category": "AI",
+      "entities": [
+        "Moonshot AI"
+      ],
+      "event_type": "model_release",
+      "canonical_summary": "Moonshot AI launched Kimi K3.2 Flash, its first small/fast model, with 1-million-token context and native image/video input, claiming it beats DeepSeek's comparable Flash model on 29 of 33 published benchmarks (vendor-claimed, unverified).",
+      "source_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+      "material_update_of": null
+    },
+    {
+      "event_id": "mit-rydberg-polariton-fast-qubit-readout",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "category": "Quantum Computing",
+      "entities": [
+        "MIT",
+        "ETH Zurich",
+        "Purdue",
+        "University of Vienna",
+        "Harvard"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "MIT-led physicists demonstrated nondestructive readout of a Rydberg atom qubit's state via atom-polariton interactions, achieving readout over 100x faster than standard methods, published peer-reviewed in Physical Review X.",
+      "source_url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "usaf-448th-ibm-quantum-procurement-deployment",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-22",
+      "category": "Quantum Computing",
+      "entities": [
+        "US Air Force 448th SCMW",
+        "Quantum Research Sciences",
+        "IBM"
+      ],
+      "event_type": "commercial_deployment",
+      "canonical_summary": "The US Air Force's 448th Supply Chain Management Wing said it is using quantum computing results run on IBM hardware to directly inform real spare-parts procurement decisions, claiming 20-30% efficiency gains over classical methods, operational since June 2026.",
+      "source_url": "https://quantumcomputingreport.com/448th-supply-chain-management-wing-quantum-research-sciences-and-ibm-achieve-historic-milestone-deployment-of-the-worlds-first-commercial-quantum-computing-solution/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-rally-dec23-nvidia-spacex-chip-order",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "category": "US Stock Market",
+      "entities": [
+        "Nvidia",
+        "SpaceX",
+        "S&P 500",
+        "Nasdaq"
+      ],
+      "event_type": "market_move",
+      "canonical_summary": "US stocks rallied Dec 23, 2026 (S&P 500 +0.82%, Nasdaq +1.14%) as Nvidia rose ~4% on a report SpaceX plans to buy ~$250bn of its chips in 2027, and as Trump signaled reluctance to quickly sign the newly passed AI chip export-control law.",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "hub-group-ey-auditor-declines-reappointment",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-22",
+      "category": "US Stock Market",
+      "entities": [
+        "Hub Group",
+        "Ernst & Young"
+      ],
+      "event_type": "governance_disclosure",
+      "canonical_summary": "Hub Group disclosed that auditor Ernst & Young will not stand for reappointment; shares fell ~10-12% over two sessions, following the trucking firm's earlier 2026 restatement over a $77M understatement of transportation costs.",
+      "source_url": "https://unusualwhales.com/news/hub-group-8-k-ey-declines-reappointment-auditor-2026-12-22",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-core-pce-inflation-november-3-4pct",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "category": "US Stock Market",
+      "entities": [
+        "Federal Reserve",
+        "US Commerce Department"
+      ],
+      "event_type": "economic_data",
+      "canonical_summary": "Core PCE inflation rose 3.4% year-over-year in November 2026, above consensus, with the Fed's preferred inflation gauge data released Dec 23, two weeks after the Fed's December rate hike.",
+      "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-nukib-director-kintr-dismissed",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-21",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "NÚKIB",
+        "Czech government",
+        "Andrej Babiš"
+      ],
+      "event_type": "personnel_change",
+      "canonical_summary": "The Czech government dismissed NÚKIB director Lukáš Kintr, with PM Babiš citing insufficient agency action following the Dec 10, 2026 Interior Ministry cyberattack; NÚKIB disputed the justification as factually inaccurate.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/vlada-odvolala-reditele-nukib-lukase-kintra/2918454",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-labour-office-director-dismissed-superdavka",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-22",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Labour Office",
+        "Ministry of Labour and Social Affairs",
+        "Aleš Juchelka"
+      ],
+      "event_type": "personnel_change",
+      "canonical_summary": "Czech Labour Minister Aleš Juchelka dismissed Labour Office director Roman Chlopčík over the troubled rollout of the superdávka consolidated benefit, citing late payments, a malfunctioning portal, and a ~48% rejection rate for new applicants.",
+      "source_url": "https://ct24.ceskatelevize.cz/clanek/domaci/juchelka-odvolal-reditele-uradu-prace-chlopcika-380676",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-china-busan-truce-extended-6months-jul2027",
+      "reported_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "category": "China",
+      "entities": [
+        "United States",
+        "China"
+      ],
+      "event_type": "trade_policy",
+      "canonical_summary": "The US and China confirmed a concrete six-month extension of their Busan trade truce, from Jan 10 to Jul 10, 2027, resolving earlier unconfirmed reports of an extension, as China's Commerce Ministry called a newly passed US chip-export law 'egregious' and threatened countermeasures.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+      "material_update_of": "china-confirms-us-trade-truce-extension-dec17"
     }
   ]
 }
