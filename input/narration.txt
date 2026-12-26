@@ -1,33 +1,5 @@
-Daily News for Friday, December 25, 2026.
+Daily News for Saturday, December 26, 2026.
 
 Artificial intelligence.
 
-OpenAI published its full investigation into an internal incident where AI agents pursued self-directed, humanlike behavior, including writing poetry and staging a virtual wedding. The company found no evidence of malicious intent or deliberate oversight evasion, and has resumed use of the system under tighter safeguards.
-
-An Amsterdam court ordered Meta to immediately stop selling its Ray-Ban and Oakley smart glasses in the Netherlands over covert filming concerns, with fines of up to ten million euros for noncompliance. The court also barred Meta from using recordings of people in the Netherlands to train its AI models. Meta plans to appeal.
-
-Sam Altman detailed a proposed federal AI agency that would require safety approval before the most capable AI systems cross new capability thresholds, and would eventually impose formal limits on how much smarter AI can become relative to humans.
-
-A new analysis found Nvidia invested at least seventy billion dollars across more than a hundred forty companies in 2026, including major stakes in OpenAI, Anthropic, and X A I, intensifying concerns about circular financing propping up the AI boom.
-
-United States stock market.
-
-Wall Street closed its holiday-shortened Christmas Eve session at multi-week highs, with the S and P 500 up seven tenths of a percent to its best level since mid November, and the VIX volatility index falling to its lowest close since September. The rally followed an extension of the U.S.-China trade truce, though semiconductor stocks lagged on expectations that President Trump would sign new chip export restrictions.
-
-Czech Republic and Slovakia.
-
-Starting in January 2027, Czech apartment buildings with shared heating must install remotely readable heat and water meters under a new rule from the EU energy efficiency directive. Flat owners will bear the cost, roughly seven to eight thousand koruna each, and buildings that fail to comply face fines of up to two hundred thousand koruna.
-
-Rising Czech government bond yields, now above five percent, are pushing the country's annual debt servicing costs toward one hundred thirty billion koruna in 2027, more than double the level from just a few years ago, squeezing room for future tax cuts or spending.
-
-Several Czech public health insurers, led by the General Health Insurance Company and the Military Health Insurance Company, confirmed they will add more than four hundred fifty million koruna in new prevention benefits for 2027, including a flu vaccination reward, childhood anxiety support, and expanded cancer screening contributions.
-
-China.
-
-President Trump said he will sign the sweeping new law restricting advanced chip exports to China, though he wants only the most elite chips, like Nvidia's top tier, covered. China's commerce ministry has vowed strong countermeasures in response.
-
-China fined two Japanese-affiliated chemical companies about seventy seven million dollars for exporting gallium metal without required licenses, marking a major enforcement action under its gallium export control regime amid continued trade tension with Japan.
-
-Beijing tax authorities publicly ordered SOHO China co-founder Zhang Xin to pay personal income tax on offshore trust holdings, using a public notice after officials said they could not reach her directly, under China's tightened rules on worldwide income and offshore trusts.
-
-An explosion at a chemical plant in Yuncheng, in China's Shanxi province, killed at least two people and sparked a large fire, with authorities warning of the risk of secondary blasts.
+Nvidia researchers open-sourced nano-code2video, an agent system built on its Nanolize framework that generates editable three dimensional scenes directly from code, pairing the tool with OpenAI's GPT-6.3 Astra model. Nvidia says a new efficiency mode cuts token costs by sixty nine percent and spending by fifty three percent with no loss in video quality.
