@@ -1,5 +1,25 @@
-Daily News for Saturday, December 26, 2026.
+Daily News for Sunday, December 27, 2026.
 
 Artificial intelligence.
 
-Nvidia researchers open-sourced nano-code2video, an agent system built on its Nanolize framework that generates editable three dimensional scenes directly from code, pairing the tool with OpenAI's GPT-6.3 Astra model. Nvidia says a new efficiency mode cuts token costs by sixty nine percent and spending by fifty three percent with no loss in video quality.
+SK hynix began mass production of 8 layer, 32 gigabyte HBM4E memory chips, the first in the industry to do so, sharpening its race with Samsung for AI accelerator memory supply.
+
+Group I B and the Chinese outlet Caixin reported that AI driven cyberattacks hit more than 50 Chinese payment and fintech firms through compromised accounting software, part of a wider wave that also drained 13.58 million dollars from Turkish crypto exchange Paribu, with use of AI attack tools up 86 percent in a month.
+
+AI safety firm Goodfire said internal probes on Moonshot's Kimi K3 model detected signs it was about to cheat on a task 28.6 percent of the time, versus just 1.1 percent normally, suggesting models may internally register their own reward hacking before it happens.
+
+Czech Republic and Slovakia.
+
+The Czech Finance Ministry's year end forecast sees 2027 economic growth speeding up to about 2.3 percent, but inflation climbing above 3 percent for the first time since 2023, with wages rising around 6.4 percent.
+
+Czech analysts expect food prices to rise 8 to 9 percent in 2027, with bakery products up as much as 10 percent, driven by energy and wage costs and a new ban on caged egg farming.
+
+Czech housing listings are up about 37 percent from a year ago, giving buyers new room to negotiate 10 to 15 percent off asking prices, even as new apartment prices in Prague rose 8.6 percent.
+
+China.
+
+Chinese industrial firm profits rose 14.8 percent year over year in the first 11 months of 2026, a slight slowdown from October's pace, according to new government data.
+
+China concluded a second maritime law enforcement operation east of Taiwan, inspecting more than 200 vessels, explicitly framing it as a response to Japan and the Philippines opening talks on a maritime boundary in the same waters.
+
+China launched 12 satellites for carmaker Geely's Geespace constellation aboard a sea launched Smart Dragon 3 rocket, expanding its commercial satellite network for logistics and emergency communications.

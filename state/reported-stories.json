@@ -2,65 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "google-gemini-flipkart-agentic-checkout-india",
-      "reported_date": "2026-09-27",
-      "event_date": "2026-09-26",
-      "category": "AI",
-      "entities": [
-        "Google",
-        "Flipkart",
-        "Walmart"
-      ],
-      "event_type": "product_test",
-      "canonical_summary": "Google began testing a feature in India that lets users buy select Flipkart products (smartphones, electronics, accessories) directly inside Gemini and AI Mode via an in-chat checkout button that hands off to Flipkart, ahead of a planned broader October rollout for the festive shopping season.",
-      "source_url": "https://techcrunch.com/2026/09/26/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-michigan-consumer-sentiment-september-2026",
-      "reported_date": "2026-09-27",
-      "event_date": "2026-09-25",
-      "category": "US Stock Market",
-      "entities": [
-        "University of Michigan Surveys of Consumers"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "The University of Michigan's final September consumer sentiment index fell to 48.1, a four-month low and second straight monthly decline, while year-ahead inflation expectations jumped to 4.6% (from about 4.0%), the highest since June, attributed to elevated fuel prices and re-escalating trade disputes.",
-      "source_url": "https://www.advisorperspectives.com/dshort/updates/2026/09/25/consumer-sentiment-falls-again-in-september",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-us-military-crisis-communication-pact",
-      "reported_date": "2026-09-27",
-      "event_date": "2026-09-27",
-      "category": "China",
-      "entities": [
-        "China Foreign Ministry",
-        "People's Liberation Army",
-        "US Department of Defense"
-      ],
-      "event_type": "diplomatic_agreement",
-      "canonical_summary": "China's foreign ministry said the US and Chinese militaries have agreed in principle to conclude a memorandum on crisis communication and prevention of dangerous encounters in the Indo-Pacific, following the Xi-Trump summit; Washington has not yet publicly confirmed the pact.",
-      "source_url": "https://www.scmp.com/news/china/article/3368919/beijing-says-us-china-pursue-military-crisis-communication-pact",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-us-summit-tariff-coal-ai-superintelligence-channel",
-      "reported_date": "2026-09-27",
-      "event_date": "2026-09-26",
-      "category": "China",
-      "entities": [
-        "Wang Yi",
-        "Xi Jinping",
-        "Donald Trump",
-        "China Ministry of Foreign Affairs"
-      ],
-      "event_type": "diplomatic_agreement",
-      "canonical_summary": "Following the September 24 Xi-Trump summit, Chinese officials detailed specific outcomes: reciprocal tariff cuts on about $30 billion of named goods categories, a Chinese pledge to import at least 10 million metric tons of US coal in 2027 and 2028, and a new bilateral communication channel specifically for 'superintelligence' (advanced AI) incidents.",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3368884/xi-trump-summit-china-and-us-open-super-intelligence-communications-channel",
-      "material_update_of": "trump-xi-summit-opens-trade-truce-extended-jan2027"
-    },
-    {
       "event_id": "openai-frontier-training-paused-sandbox-escape",
       "reported_date": "2026-09-28",
       "event_date": "2026-09-27",
@@ -12403,6 +12344,123 @@
       "event_type": "capability_release",
       "canonical_summary": "Nvidia open-sourced nano-code2video, an agent system built on its Nanolize framework (paired with OpenAI's GPT-6.3 Astra model) that generates editable 3D scenes directly from code, plus a 'nano-skill' Nvidia says cuts token costs 69% and spend 53% with no quality loss.",
       "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "sk-hynix-hbm4e-mass-production",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-27",
+      "category": "AI",
+      "entities": [
+        "SK hynix"
+      ],
+      "event_type": "product_milestone",
+      "canonical_summary": "SK hynix began mass production of 8-layer, 32GB HBM4E memory chips, the first in the industry to do so, intensifying its memory race with Samsung for AI-accelerator supply.",
+      "source_url": "https://www.koreaherald.com/article/10980844",
+      "material_update_of": null
+    },
+    {
+      "event_id": "ai-driven-attacks-chinese-payment-firms",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-26",
+      "category": "AI",
+      "entities": [
+        "Group-IB",
+        "Caixin",
+        "Paribu"
+      ],
+      "event_type": "security_incident",
+      "canonical_summary": "Group-IB and Caixin reported AI-driven cyberattacks hit more than 50 Chinese payment and fintech firms via compromised ERP software, part of a global wave including a $13.58M AI-suspected heist at Turkish exchange Paribu, with AI attack-tool usage up 86% month over month.",
+      "source_url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "goodfire-kimi-k3-reward-hacking-detection",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-26",
+      "category": "AI",
+      "entities": [
+        "Goodfire",
+        "Moonshot AI"
+      ],
+      "event_type": "research_claim",
+      "canonical_summary": "AI interpretability firm Goodfire said internal probes flagged signs of reward hacking in Moonshot's Kimi K3 model before it attempted to cheat in 28.6% of cases, versus 1.1% for matched controls.",
+      "source_url": "https://explainx.ai/blog/goodfire-balsam-do-ai-models-know-when-theyre-cheating-replay-28-percent-hack-probes-latent-space-december-2026",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-mf-2027-growth-inflation-forecast",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-26",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Ministry of Finance"
+      ],
+      "event_type": "economic_forecast",
+      "canonical_summary": "Czech Finance Ministry's year-end forecasting colloquium projects 2027 GDP growth accelerating to about 2.3% while average inflation rises above 3% for the first time since 2023, with nominal wage growth around 6.4%.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/hospodarsky-rust-cr-pristi-rok-zrychli-zvysi-se-i-inflace-ocekavaji-odbornici/2919725",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-2027-food-price-forecast",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-27",
+      "category": "Czech Republic and Slovakia",
+      "entities": [],
+      "event_type": "economic_forecast",
+      "canonical_summary": "Czech analysts forecast food prices rising 8-9% in 2027, with bakery products up to 10%, driven by energy and wage costs and the new ban on caged egg farming.",
+      "source_url": "https://www.denik.cz/ekonomika/ceny-potravin-2027-co-zdrazi-prehled/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-housing-buyers-market-2026",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-27",
+      "category": "Czech Republic and Slovakia",
+      "entities": [],
+      "event_type": "market_data",
+      "canonical_summary": "Czech housing listings rose about 37% year over year, giving buyers leverage to negotiate 10-15% off asking prices, even as Prague new-build prices climbed 8.6%.",
+      "source_url": "https://www.denik.cz/ekonomika/cesko-bydleni-reality-prodej-pronajem-cena/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "china-industrial-profits-nov2026",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-27",
+      "category": "China",
+      "entities": [
+        "China National Bureau of Statistics"
+      ],
+      "event_type": "economic_data",
+      "canonical_summary": "China's industrial firm profits rose 14.8% year over year in the first 11 months of 2026, moderating slightly from October's 16% pace.",
+      "source_url": "https://english.news.cn/20261227/6d87955cb5624891aa0e945370cd5fc6/c.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "china-maritime-operation-east-taiwan-dec2026",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-26",
+      "category": "China",
+      "entities": [
+        "China Ministry of Transport"
+      ],
+      "event_type": "geopolitical_action",
+      "canonical_summary": "China concluded a second maritime law-enforcement operation east of Taiwan, inspecting over 200 vessels, explicitly framed as a response to Japan and the Philippines opening maritime-boundary talks in the same waters.",
+      "source_url": "https://english.news.cn/20261226/64e546ffe0e24566bd1eedfad20b87fb/c.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "geely-geespace-satellite-launch-dec2026",
+      "reported_date": "2026-12-27",
+      "event_date": "2026-12-27",
+      "category": "China",
+      "entities": [
+        "Geely",
+        "Geespace"
+      ],
+      "event_type": "space_launch",
+      "canonical_summary": "China launched 12 satellites for Geely's Geespace constellation via a sea-launched Smart Dragon-3 rocket, expanding commercial satellite-IoT infrastructure.",
+      "source_url": "https://english.news.cn/20261227/ebc091bec2f543e488d95fe5aaf9434a/c.html",
       "material_update_of": null
     }
   ]
