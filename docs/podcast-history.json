@@ -2,6 +2,17 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-27",
+      "title": "Daily News — 2026-12-27",
+      "description": "Concise daily news briefing for 2026-12-27.",
+      "pub_date": "Sun, 27 Dec 2026 07:20:16 +0100",
+      "guid": "daily-news-2026-12-27",
+      "url": "https://github.com/fatpotato333/news/releases/download/daily-podcast/daily-news-2026-12-27.mp3",
+      "length": 1594700,
+      "duration": "00:02:13",
+      "filename": "daily-news-2026-12-27.mp3"
+    },
+    {
       "date": "2026-12-26",
       "title": "Daily News — 2026-12-26",
       "description": "Concise daily news briefing for 2026-12-26.",
@@ -66,17 +77,6 @@
       "length": 491948,
       "duration": "00:00:41",
       "filename": "daily-news-2026-12-21.mp3"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Daily News — 2026-12-20",
-      "description": "Concise daily news briefing for 2026-12-20.",
-      "pub_date": "Sun, 20 Dec 2026 07:20:18 +0100",
-      "guid": "daily-news-2026-12-20",
-      "url": "https://github.com/fatpotato333/news/releases/download/daily-podcast/daily-news-2026-12-20.mp3",
-      "length": 940076,
-      "duration": "00:01:18",
-      "filename": "daily-news-2026-12-20.mp3"
     }
   ]
 }
