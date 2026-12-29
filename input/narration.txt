@@ -1,11 +1,27 @@
-Daily News for Monday, December 28, 2026.
+Daily News for Tuesday, December 29, 2026.
+
+Artificial intelligence.
+
+Google DeepMind added new cryptanalysis safeguards to its latest Gemini models, including Gemini Carbon and Gemini Neon, blocking attempts to use them to weaken widely used cryptographic systems. The company also updated its usage policy to explicitly prohibit breaking encryption, while still allowing defensive security uses such as post-quantum migration.
+
+United States stock market.
+
+U.S. stocks dipped after President Trump announced a precision military strike on Cuban drone and missile facilities near Havana, the first direct American strike on the island after weeks of warnings. Cuba severed diplomatic ties in response, and big technology shares led Wall Street's pullback.
+
+Chip and China-linked stocks fell after Trump confirmed he will let the new Export Controls Modernization Act, tightening advanced chip exports to China, become law without his signature. Asian chip suppliers including SK Hynix and Taiwan Semiconductor rallied instead, on bets they gain from tighter American restrictions.
 
 Czech Republic and Slovakia.
 
-J&T Banka, which serves about one hundred twenty thousand clients in Czechia and Slovakia, restricted its online and mobile banking on Saturday after cyberattacks forced a precautionary shutdown of some systems. The bank says no client has suffered financial losses, payment cards still work, and no timeline has been given for full restoration.
+A wave of cyberattacks hit Czech and Slovak financial firms. J and T Banka confirmed about fifty-one clients had a combined one point three million euros withdrawn, since fully refunded, while Patria Finance, Penta Bank and the ticketing platform GoOut also reported exposed data or restricted banking access.
 
-Starting January first, twenty twenty seven, Czech tax rules change in several ways. Mandatory electronic sales reporting returns for all in person cash and card payments, which the finance ministry expects to bring in about fourteen billion crowns in extra revenue. Self employed workers face higher minimum health and social insurance payments. The threshold for having to file a tax return rises from fifty thousand to one hundred thousand crowns a year. A new kindergarten fee deduction of up to twenty four thousand nine hundred crowns per child and a monthly student tax discount of three hundred thirty five crowns also take effect, while value added tax on non alcoholic drinks in restaurants drops from twenty one percent to twelve percent.
+Parcel delivery company Packeta, whose Z-Box pickup points are used by millions of Czechs, disclosed a data breach exposing names, phone numbers and email addresses for a small share of customers, and warned of possible phishing attempts using its brand.
+
+Slovakia confirmed its twenty twenty-seven household energy aid will hold heating and electricity costs at this year's levels for eligible families, saving on average roughly three hundred to three hundred forty-six euros a year, with eligibility checked automatically through state registers, no application required.
+
+Ahead of Slovakia's mandatory electronic invoicing system taking effect January first, about five hundred thousand businesses have now chosen a certified delivery provider, with tens of thousands signing up over the holidays to meet the new nationwide requirement.
 
 China.
 
-President Trump said he will not sign Congress's Export Controls Modernization Act, which restricts advanced AI chip exports to China, calling it misguided and damaging to US-China relations and American farmers. However, he said he will let the bill become law without his signature rather than veto it. China's commerce ministry again threatened, quote, resolute countermeasures, unquote, while the Dutch government and chipmaking equipment maker ASML warned the law could worsen global chip shortages.
+China's commerce ministry said it concluded two retaliatory investigations into United States trade practices, covering industrial supply chains and green-product trade, but withheld its findings for now, keeping open the option of countermeasures amid ongoing trade tensions with Washington.
+
+China's top legislature opened its year-end session in Beijing, deliberating for the first time a proposal for a comprehensive national artificial intelligence law, a step beyond its existing piecemeal rules on generative AI and content labeling, with passage not expected before late twenty twenty-seven.
