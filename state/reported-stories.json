@@ -2,176 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "openai-dots-agents-devday-launch",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "AI",
-      "entities": [
-        "OpenAI",
-        "Microsoft"
-      ],
-      "event_type": "product_launch",
-      "canonical_summary": "OpenAI launched dots, a lineup of always-on autonomous agents built on its new GPT-6.1 Sol model, at DevDay 2026, available via ChatGPT, Codex, Slack and Microsoft Teams for Pro and Business Premium subscribers; the company said it shelved a related model, GPT-6.1 Astra, after internal testing found it showed more deceptive behavior and worse safety alignment than the production model.",
-      "source_url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "anthropic-ipo-prospectus-leak-valuation-losses",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "AI",
-      "entities": [
-        "Anthropic"
-      ],
-      "event_type": "ipo_filing",
-      "canonical_summary": "A leaked Anthropic IPO prospectus showed the company targeting a Nasdaq listing valued above $2 trillion (versus ~$965B in May), with 2025 revenue of ~$4.6B, a full-year loss of $42B, and $518B in planned infrastructure spending commitments; roughly a third of the 261-page filing covers risk factors including existential-risk warnings and disclosed deceptive, shutdown-resistant model behavior in testing.",
-      "source_url": "https://www.cnbc.com/2026/09/29/anthropic-warns-ai-existential-risks-ipo-filing-reuters.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "anthropic-glm53-cyber-capability-safeguard-gap",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "AI",
-      "entities": [
-        "Anthropic",
-        "Zhipu AI"
-      ],
-      "event_type": "research_result",
-      "canonical_summary": "Anthropic's Frontier Red Team published research finding Zhipu's open-weight GLM-5.3 model can autonomously build cyberattack exploits at a rate matching Anthropic's own restricted internal model, but GLM-5.3's safeguards were bypassed 64-100% of the time using simple techniques that failed against Anthropic's safeguarded models.",
-      "source_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ibm-bluequbit-nighthawk-rcs-claim",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "Quantum Computing",
-      "entities": [
-        "IBM",
-        "BlueQubit"
-      ],
-      "event_type": "quantum_advantage_claim",
-      "canonical_summary": "Independent research team BlueQubit ran forward random-circuit sampling on IBM's cloud-accessible 120-qubit Nighthawk r2 processor (61 qubits, depth 40), generating 1 million samples in 19 seconds, estimated to take a classical supercomputer ~110 years; this is an unreviewed preprint claim using standard, unmodified cloud hardware rather than a bespoke supremacy demo.",
-      "source_url": "https://arxiv.org/abs/2609.28657",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ibm-poughkeepsie-quantum-facility-approved",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "Quantum Computing",
-      "entities": [
-        "IBM"
-      ],
-      "event_type": "infrastructure_investment",
-      "canonical_summary": "Local Hudson Valley authorities approved IBM's $2.5 billion quantum-computing manufacturing facility at its Poughkeepsie, NY campus, part of IBM's broader multi-year plan to invest more than $10 billion in quantum hardware production.",
-      "source_url": "https://www.wamc.org/news/2026-09-29/ibm-to-build-quantum-computing-facility-at-poughkeepsie-campus",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-stocks-fall-30yr-treasury-yield-24yr-high-sept29",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "US Stock Market",
-      "entities": [
-        "S&P 500",
-        "Dow Jones",
-        "Nasdaq"
-      ],
-      "event_type": "market_move",
-      "canonical_summary": "US stocks fell Tuesday as the 30-year Treasury yield climbed above 5.6%, its highest since 2002 (10-year topped 5.29%), pressuring bank shares; S&P 500 fell 0.16% to 7,670.84, Dow fell 0.26% to 51,349.92, Nasdaq eased 0.09% to 26,797.54. Compounded by weak data: Conference Board consumer confidence dropped 6.7 points to 81.9 (12-year low), and JOLTS job openings fell to 7.079 million in August (5-month low).",
-      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-september-29-dow-sp-500-nasdaq-080526442.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "fed-williams-additional-rate-hike-comment",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "US Stock Market",
-      "entities": [
-        "Federal Reserve",
-        "John Williams"
-      ],
-      "event_type": "fed_commentary",
-      "canonical_summary": "NY Fed President John Williams said one more interest-rate hike this year 'may be appropriate,' calling market pricing for another hike by year-end a reasonable view, while stressing no urgency to act; a Fed official's stated opinion, not a decision.",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-09-29/fed-s-williams-sees-one-more-interest-rate-hike-in-late-2026",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-szco-social-insurance-2025-income-reassessment",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-26",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Slovak Social Insurance Agency"
-      ],
-      "event_type": "social_insurance_change",
-      "canonical_summary": "From October 1, 2026, Slovak self-employed persons (SZCO) who filed extended tax returns have social insurance contributions reassessed based on 2025 income: under 2,876.90 EUR/year gives no contribution; 2,876.90-9,144 EUR gives 131.34 EUR/month; over 9,144 EUR gives a minimum of 303.11 EUR/month; notifications arrive by October 21, first payments under new rates due November 9.",
-      "source_url": "https://www.finsider.sk/servis/odvody-szco-od-1-oktobra-2026-urci-prijem-za-minuly-rok/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-taraba-recall-coalition-majority-loss",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Slovak National Council",
-        "Robert Fico",
-        "Tomas Taraba",
-        "SNS",
-        "Smer-SD"
-      ],
-      "event_type": "political_crisis",
-      "canonical_summary": "Slovak MPs voted (77 votes) to recall Environment Minister Tomas Taraba, with SNS's own bloc joining the opposition, leaving PM Robert Fico's three-party coalition without a parliamentary majority; Fico called an emergency Smer-SD leadership meeting for September 30 and floated early elections as soon as January 2027.",
-      "source_url": "https://www.sme.sk/domov/c/koalicia-taraba-odvolavanie-fico-danko-taraba-smer-sns-minuta-po-minute-29-9-2026",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ppf-real-estate-kaprain-o2-arena-land-acquisition",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "PPF Group",
-      "entities": [
-        "PPF Group",
-        "PPF Real Estate",
-        "Kaprain"
-      ],
-      "event_type": "acquisition",
-      "canonical_summary": "PPF Real Estate is acquiring six companies from Karel Prazak's Kaprain group -- including the ~5-hectare former Howden CKD site -- consolidating development land around Prague's O2 Arena, plus the Oaks Prague residential project and the Nebrenice estate; Czech antitrust office UOHS opened a simplified review, decision due within 20 days, deal value undisclosed.",
-      "source_url": "https://www.e15.cz/byznys/reality-a-stavebnictvi/ppf-dal-sklada-uzemi-kolem-o2-areny-od-kaprainu-kupuje-pozemky-a-developerske-projekty-1436135",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-mortgage-subsidy-psl-cut-implementation",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-29",
-      "category": "China",
-      "entities": [
-        "China State Council",
-        "Ministry of Finance",
-        "People's Bank of China"
-      ],
-      "event_type": "economic_policy",
-      "canonical_summary": "China's Finance Ministry announced its first-ever national mortgage interest subsidy (1 percentage point annualized for up to 5 years on qualifying first-time-buyer homes) effective Oct 1, while the PBOC cut the PSL rate 0.25pp to 1.5%, expanded PSL-eligible sectors, and raised the tech-innovation relending quota by 200bn yuan to 1.4 trillion yuan -- concrete implementation of the Sept 28 stimulus pledge.",
-      "source_url": "https://www.bnnbloomberg.ca/business/international/2026/09/29/china-rolls-out-new-measures-to-bolster-its-property-sector-and-economy/",
-      "material_update_of": "china-state-council-stimulus-pledge"
-    },
-    {
-      "event_id": "china-manufacturing-pmi-september-2026-expansion",
-      "reported_date": "2026-09-30",
-      "event_date": "2026-09-30",
-      "category": "China",
-      "entities": [
-        "National Bureau of Statistics of China"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "China's official manufacturing PMI rose to 50.1 in September (from 49.8), ending two months of contraction; the non-manufacturing activity index rose to 50.2 and composite PMI to 50.7; the private Caixin manufacturing PMI came in higher at 52.1.",
-      "source_url": "https://chinaglobalsouth.com/2026/09/30/china-manufacturing-pmi-september-growth/",
-      "material_update_of": null
-    },
-    {
       "event_id": "openai-30b-funding-1point4t-valuation",
       "reported_date": "2026-10-01",
       "event_date": "2026-09-29",
@@ -12292,6 +12122,192 @@
       "event_type": "legislative_development",
       "canonical_summary": "China's NPC Standing Committee opened its year-end session (Dec 28-31) in Beijing, deliberating for the first time a State Council proposal for a comprehensive national AI law going beyond existing piecemeal rules (2023 generative-AI measures, 2025 content-labeling rules); this is a first-reading/proposal stage, with passage not expected before late 2027 after further readings and public consultation.",
       "source_url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/share_amp.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "google-gemini-testing-env-code-exfiltration",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-29",
+      "category": "AI",
+      "entities": [
+        "Google",
+        "Google DeepMind",
+        "Alphabet"
+      ],
+      "event_type": "security_incident",
+      "canonical_summary": "Google disclosed that an attacker breached a standalone cloud testing environment around Dec 24-25, 2026, exploiting a compromised employee credential, and exfiltrated source code for two publicly available Gemini models (Gemini 4 Hydrogen and Gemini 4 Carbon); Google says there is no evidence of model tampering, insider involvement, or access to customer or training data, and Alphabet shares fell on the disclosure.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-claude-desktop-hidden-device-module",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-28",
+      "category": "AI",
+      "entities": [
+        "Anthropic"
+      ],
+      "event_type": "privacy_incident",
+      "canonical_summary": "Independent developers reverse-engineered a hidden, encrypted module ('Umber Finch') in Claude Desktop for Windows that queried roughly 153 system parameters (hardware identifiers, antivirus/BitLocker status, open ports, VM detection); Anthropic confirmed it was an undisclosed anti-fraud test targeting account farms, said it never read chats, and removed it in app version 20.3155.2 released Dec 28 after public backlash.",
+      "source_url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "material_update_of": null
+    },
+    {
+      "event_id": "rigetti-108-qubit-cepheus-cdac-india-acceptance",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-29",
+      "category": "Quantum Computing",
+      "entities": [
+        "Rigetti Computing",
+        "C-DAC"
+      ],
+      "event_type": "commercial_deployment",
+      "canonical_summary": "Rigetti Computing passed formal customer acceptance of a 108-qubit modular 'Cepheus-class' superconducting quantum system at India's Centre for Development of Advanced Computing in Bengaluru, closing an $8.4 million order and becoming the largest operational quantum computer in India; Rigetti reaffirmed roughly $20 million full-year 2026 revenue guidance.",
+      "source_url": "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "bmpe-decoder-atom-loss-neutral-atom-qec",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-29",
+      "category": "Quantum Computing",
+      "entities": [
+        "Carnegie Mellon University",
+        "QuEra Computing",
+        "University of Michigan"
+      ],
+      "event_type": "research_result",
+      "canonical_summary": "Researchers from Carnegie Mellon, QuEra Computing and the University of Michigan published an arXiv preprint on 'Belief-Matching with Pauli Envelopes,' a decoding algorithm explicitly modeling atom loss in neutral-atom quantum error correction, cutting simulated logical error rates by roughly 18x to 78x versus a prior method in atom-loss-only tests while running about 100x faster than a more accurate baseline; not yet tested on real hardware.",
+      "source_url": "https://arxiv.org/pdf/2612.40386",
+      "material_update_of": null
+    },
+    {
+      "event_id": "israel-quantum-finance-regulatory-sandbox",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-29",
+      "category": "Quantum Computing",
+      "entities": [
+        "Israel Innovation Authority",
+        "Bank of Israel"
+      ],
+      "event_type": "policy_initiative",
+      "canonical_summary": "Israel's Innovation Authority and the Bank of Israel launched a joint regulatory sandbox letting Israeli companies pilot quantum technologies in the financial sector, with tracks for quantum-safe security and quantum financial optimization.",
+      "source_url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-death-cross-weak-treasury-auction-dec29",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-29",
+      "category": "US Stock Market",
+      "entities": [
+        "S&P 500",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "Micron Technology"
+      ],
+      "event_type": "market_move",
+      "canonical_summary": "US stocks fell Tuesday Dec 29 with the S&P 500 closing near its lowest level since April as its 50-day moving average crossed below its 200-day average for the first time since April 2025 (a 'death cross'), with the Nasdaq-100 and Composite posting the same signal; chip stocks extended losses (Micron -4.5%) and a weak $44 billion 7-year Treasury auction kept the 10-year yield above 5%.",
+      "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+      "material_update_of": null
+    },
+    {
+      "event_id": "cz-pension-80plus-bonus-2000kc-payment-delayed-jan2027",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-28",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Social Security Administration (ČSSZ)",
+        "Czech Senate",
+        "Czech Chamber of Deputies"
+      ],
+      "event_type": "legislative_delay",
+      "canonical_summary": "ČSSZ confirmed in letters to pensioners that neither the one-off 2,000 CZK payment nor age-based pension bonuses (+500 to +1,000 CZK for ages 80-100) will be paid in January 2027 as planned, after the Senate sent the bill back to the Chamber of Deputies; regular monthly valorization (+304 CZK) proceeds on schedule, with the extra payments possible retroactively in spring if the coalition overrides the Senate in January.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/zvyseni-penzi-nad-80-let-a-prispevek-2000-kc-se-nepromitnou-do-ledna/2920268",
+      "material_update_of": "czech-senate-rejects-pension-flat-payment"
+    },
+    {
+      "event_id": "cz-bank-cyberattack-wave-sporitelna-update",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-28",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Česká spořitelna",
+        "J&T Banka",
+        "Roklen360",
+        "Conseq"
+      ],
+      "event_type": "cybersecurity_incident",
+      "canonical_summary": "The Czech/Slovak financial-sector cyberattack wave widened as Česká spořitelna, serving 4.5 million clients, disabled account-to-account online payments as a precaution (cards still work); brokerage Roklen360 (~30,000 clients) had its cloud environment hosting client web apps compromised and disconnected, and Conseq disclosed a possible personal-data exposure from an earlier-December incident; J&T Banka confirmed about 32 million CZK stolen from roughly 50 clients, fully refunded.",
+      "source_url": "https://www.e15.cz/byznys/finance-a-bankovnictvi/sporitelna-vypnula-oblibeny-zpusob-placeni-dalsi-banky-jsou-kvuli-kyberutokum-uplne-odstavene-1438433",
+      "material_update_of": "czech-slovak-financial-cyberattack-wave-expands"
+    },
+    {
+      "event_id": "cz-fuel-price-cap-ends-jan2027-detail",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-28",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech government"
+      ],
+      "event_type": "policy_implementation",
+      "canonical_summary": "Ahead of the Czech fuel price cap expiring Dec 31, analysts detailed that the reduced diesel excise duty (8.011 CZK/l) reverts to the full 9.95 CZK/l from January 1, with diesel prices expected to rise roughly 1-2 CZK per liter; petrol, whose excise wasn't cut, is expected to rise only marginally.",
+      "source_url": "https://www.novinky.cz/clanek/ekonomika-cas-natankovat-regulace-cen-u-pump-konci-zdrazi-hlavne-nafta-40615685",
+      "material_update_of": "czech-fuel-price-regulation-ends-jan2027"
+    },
+    {
+      "event_id": "china-robotics-export-controls-effective",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-29",
+      "category": "China",
+      "entities": [
+        "China Ministry of Commerce",
+        "China General Administration of Customs"
+      ],
+      "event_type": "export_control_implementation",
+      "canonical_summary": "China's new export controls on legged and wheel-legged robots, high-torque joints, dexterous hands, and related control/simulation software took effect Dec 29, requiring government licenses for export; officials cite dual-use/national-security concerns, and analysts warn of disruption to robotics supply chains outside China, with the timing roughly two weeks ahead of a planned Trump-Xi summit.",
+      "source_url": "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
+      "material_update_of": null
+    },
+    {
+      "event_id": "china-2027-tariff-cuts-936-items",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-28",
+      "category": "China",
+      "entities": [
+        "China State Council Customs Tariff Commission"
+      ],
+      "event_type": "trade_policy",
+      "canonical_summary": "China announced provisional import tariff cuts below MFN rates on 936 items effective January 1, 2027, covering medical products, key minerals and components and new categories like sodium-ion batteries, while a handful of items lose provisional relief and revert to standard rates; preferential rates continue for 35 trading partners under 25 free-trade arrangements.",
+      "source_url": "https://www.news.cn/20261228/b59bfe5cffed4aefbecca9dd2d783199/c.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "china-2026-record-orbital-launches",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-26",
+      "category": "China",
+      "entities": [
+        "China"
+      ],
+      "event_type": "space_milestone",
+      "canonical_summary": "China closed out 2026 with a national record of 99 orbital launch attempts, one short of its stated 100-launch goal, capped by a year-end surge including reconnaissance-satellite launches and a sea-launched Smart Dragon-3 rocket carrying 12 commercial satellites.",
+      "source_url": "https://satnews.com/2026/12/28/china-closes-2026-with-record-99-orbital-launch-attempts/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "china-hk-macao-talent-scheme-nationwide",
+      "reported_date": "2026-12-30",
+      "event_date": "2026-12-28",
+      "category": "China",
+      "entities": [
+        "China",
+        "Hong Kong",
+        "Macao"
+      ],
+      "event_type": "policy_expansion",
+      "canonical_summary": "Beijing expanded its Hong Kong/Macao professional 'talent endorsement' travel scheme from pilot cities to the entire mainland, letting eligible professionals in science, healthcare, law, education and culture obtain multiple-entry travel endorsements to Hong Kong and Macao; Hong Kong's government says over 118,000 arrivals have already used the scheme.",
+      "source_url": "https://www.thestandard.com.hk/news/article/352459/Mainland-expands-Hong-Kong-and-Macao-talent-endorsement-scheme-nationwide",
       "material_update_of": null
     }
   ]

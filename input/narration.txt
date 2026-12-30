@@ -1,27 +1,37 @@
-Daily News for Tuesday, December 29, 2026.
+Daily News for Wednesday, December 30, 2026.
 
 Artificial intelligence.
 
-Google DeepMind added new cryptanalysis safeguards to its latest Gemini models, including Gemini Carbon and Gemini Neon, blocking attempts to use them to weaken widely used cryptographic systems. The company also updated its usage policy to explicitly prohibit breaking encryption, while still allowing defensive security uses such as post-quantum migration.
+Google disclosed that attackers breached a cloud testing environment around December 24th, exploiting a compromised employee credential, and stole source code for two of its public Gemini models; the company says there is no sign of tampering or access to customer data, and Alphabet shares fell on the news.
+
+Anthropic removed a hidden module from its Claude Desktop app for Windows after outside developers discovered it secretly checked around one hundred fifty system details, including hardware identifiers and antivirus status; Anthropic says it was an undisclosed anti-fraud test, not spyware, and has deleted the data it collected.
+
+Quantum computing.
+
+Rigetti Computing's one hundred eight qubit Cepheus system passed customer acceptance at India's Centre for Development of Advanced Computing, becoming the country's largest operational quantum computer and closing an eight point four million dollar order.
+
+Researchers at Carnegie Mellon, QuEra Computing, and the University of Michigan published a new decoding method that cut simulated error rates from atom loss in neutral atom quantum computers by up to seventy eight times, though it has not yet been tested on real hardware.
+
+Israel's Innovation Authority and its central bank launched a regulatory sandbox letting companies pilot quantum technologies in the financial sector, covering quantum safe security and quantum portfolio optimization.
 
 United States stock market.
 
-U.S. stocks dipped after President Trump announced a precision military strike on Cuban drone and missile facilities near Havana, the first direct American strike on the island after weeks of warnings. Cuba severed diplomatic ties in response, and big technology shares led Wall Street's pullback.
-
-Chip and China-linked stocks fell after Trump confirmed he will let the new Export Controls Modernization Act, tightening advanced chip exports to China, become law without his signature. Asian chip suppliers including SK Hynix and Taiwan Semiconductor rallied instead, on bets they gain from tighter American restrictions.
+US stocks fell Tuesday as the S and P 500 closed near its lowest level since April, with its fifty day moving average crossing below its two hundred day average for the first time since April of last year, a bearish signal known as a death cross; chip stocks extended losses, with Micron down four and a half percent, while a weak seven year Treasury auction kept the ten year yield above five percent.
 
 Czech Republic and Slovakia.
 
-A wave of cyberattacks hit Czech and Slovak financial firms. J and T Banka confirmed about fifty-one clients had a combined one point three million euros withdrawn, since fully refunded, while Patria Finance, Penta Bank and the ticketing platform GoOut also reported exposed data or restricted banking access.
+The Czech Social Security Administration confirmed that neither the planned two thousand crown one-time pension payment nor age-based bonuses for pensioners over eighty will arrive in January as planned, after the Senate sent the bill back to the lower house; regular monthly pension increases are unaffected.
 
-Parcel delivery company Packeta, whose Z-Box pickup points are used by millions of Czechs, disclosed a data breach exposing names, phone numbers and email addresses for a small share of customers, and warned of possible phishing attempts using its brand.
+A cyberattack wave hitting Czech and Slovak financial firms widened as Česká spořitelna, which serves four and a half million clients, switched off some online payments as a precaution, and brokerage Roklen360 confirmed its systems were compromised; J&T Banka said about thirty two million crowns stolen from its clients has been fully refunded.
 
-Slovakia confirmed its twenty twenty-seven household energy aid will hold heating and electricity costs at this year's levels for eligible families, saving on average roughly three hundred to three hundred forty-six euros a year, with eligibility checked automatically through state registers, no application required.
-
-Ahead of Slovakia's mandatory electronic invoicing system taking effect January first, about five hundred thousand businesses have now chosen a certified delivery provider, with tens of thousands signing up over the holidays to meet the new nationwide requirement.
+Diesel prices are set to rise roughly one to two crowns per liter from January first as the Czech government's fuel price cap and reduced diesel excise duty expire; gasoline prices should see only a marginal increase.
 
 China.
 
-China's commerce ministry said it concluded two retaliatory investigations into United States trade practices, covering industrial supply chains and green-product trade, but withheld its findings for now, keeping open the option of countermeasures amid ongoing trade tensions with Washington.
+China's new export controls on legged robots, robotic joints, and related control software took effect, requiring government licenses for export, with officials citing national security concerns weeks ahead of a planned meeting between presidents Trump and Xi.
 
-China's top legislature opened its year-end session in Beijing, deliberating for the first time a proposal for a comprehensive national artificial intelligence law, a step beyond its existing piecemeal rules on generative AI and content labeling, with passage not expected before late twenty twenty-seven.
+China announced tariff cuts on nine hundred thirty six imported goods, including medical products and key minerals, effective January first, while keeping preferential rates in place for thirty five trading partners.
+
+China closed out 2026 with a record ninety nine orbital launch attempts, just short of its goal of one hundred, capped by a year end surge of satellite launches.
+
+Beijing expanded a travel scheme letting professionals in science, healthcare, law, and education obtain multi-entry endorsements to Hong Kong and Macao, extending it from pilot cities to the entire mainland.
