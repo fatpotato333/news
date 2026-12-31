@@ -1,37 +1,19 @@
-Daily News for Wednesday, December 30, 2026.
+Daily News for Wednesday, December 31, 2026.
 
 Artificial intelligence.
 
-Google disclosed that attackers breached a cloud testing environment around December 24th, exploiting a compromised employee credential, and stole source code for two of its public Gemini models; the company says there is no sign of tampering or access to customer data, and Alphabet shares fell on the news.
+The New York Times reported that SpaceX engineers used Anthropic's Claude models to train Elon Musk's Grok chatbot through a technique called distillation, violating Anthropic's terms of service; Anthropic cut off SpaceX's access and permanently barred the employees involved, while Tesla's access was restored and Tesla signed a new long-term agreement with Anthropic.
 
-Anthropic removed a hidden module from its Claude Desktop app for Windows after outside developers discovered it secretly checked around one hundred fifty system details, including hardware identifiers and antivirus status; Anthropic says it was an undisclosed anti-fraud test, not spyware, and has deleted the data it collected.
+Anthropic said it detected and blocked an attempted hack of its own systems, with no data, source code, or model weights stolen, just days after Google disclosed a separate breach that exposed source code for two of its Gemini models.
+
+Anthropic chief executive Dario Amodei said security is now the company's top priority heading into 2027, with capabilities staff being moved into security roles and the company backing new legislation that would tie computing access to security standards.
 
 Quantum computing.
 
-Rigetti Computing's one hundred eight qubit Cepheus system passed customer acceptance at India's Centre for Development of Advanced Computing, becoming the country's largest operational quantum computer and closing an eight point four million dollar order.
+The European Commission awarded a 25 million euro contract to a Thales Alenia Space led consortium to build and fly a microsatellite that will test space based quantum key distribution for Europe's future secure communications network.
 
-Researchers at Carnegie Mellon, QuEra Computing, and the University of Michigan published a new decoding method that cut simulated error rates from atom loss in neutral atom quantum computers by up to seventy eight times, though it has not yet been tested on real hardware.
-
-Israel's Innovation Authority and its central bank launched a regulatory sandbox letting companies pilot quantum technologies in the financial sector, covering quantum safe security and quantum portfolio optimization.
+The state of California awarded UC San Diego 6 million dollars to launch the Quantum California Innovation Center, giving university researchers across the state shared access to quantum computing systems.
 
 United States stock market.
 
-US stocks fell Tuesday as the S and P 500 closed near its lowest level since April, with its fifty day moving average crossing below its two hundred day average for the first time since April of last year, a bearish signal known as a death cross; chip stocks extended losses, with Micron down four and a half percent, while a weak seven year Treasury auction kept the ten year yield above five percent.
-
-Czech Republic and Slovakia.
-
-The Czech Social Security Administration confirmed that neither the planned two thousand crown one-time pension payment nor age-based bonuses for pensioners over eighty will arrive in January as planned, after the Senate sent the bill back to the lower house; regular monthly pension increases are unaffected.
-
-A cyberattack wave hitting Czech and Slovak financial firms widened as Česká spořitelna, which serves four and a half million clients, switched off some online payments as a precaution, and brokerage Roklen360 confirmed its systems were compromised; J&T Banka said about thirty two million crowns stolen from its clients has been fully refunded.
-
-Diesel prices are set to rise roughly one to two crowns per liter from January first as the Czech government's fuel price cap and reduced diesel excise duty expire; gasoline prices should see only a marginal increase.
-
-China.
-
-China's new export controls on legged robots, robotic joints, and related control software took effect, requiring government licenses for export, with officials citing national security concerns weeks ahead of a planned meeting between presidents Trump and Xi.
-
-China announced tariff cuts on nine hundred thirty six imported goods, including medical products and key minerals, effective January first, while keeping preferential rates in place for thirty five trading partners.
-
-China closed out 2026 with a record ninety nine orbital launch attempts, just short of its goal of one hundred, capped by a year end surge of satellite launches.
-
-Beijing expanded a travel scheme letting professionals in science, healthcare, law, and education obtain multi-entry endorsements to Hong Kong and Macao, extending it from pilot cities to the entire mainland.
+Minutes from the Federal Reserve's December meeting showed officials see further interest rate hikes as likely appropriate, sending stocks lower for a third straight session; the S&P 500 fell nearly 1 percent, the Dow dropped almost 500 points to close below 50,000 for the first time in weeks, and chip stocks led the decline while cybersecurity shares rallied.

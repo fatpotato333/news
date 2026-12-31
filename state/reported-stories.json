@@ -2,216 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "openai-30b-funding-1point4t-valuation",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-29",
-      "category": "AI",
-      "entities": [
-        "OpenAI"
-      ],
-      "event_type": "funding_round",
-      "canonical_summary": "OpenAI is seeking a $30 billion funding round at a valuation near $1.4 trillion, nearly double its March valuation, as a substitute for a delayed IPO.",
-      "source_url": "https://www.bloomberg.com/news/newsletters/2026-09-30/openai-targets-30-billion-in-new-funding-round",
-      "material_update_of": null
-    },
-    {
-      "event_id": "white-house-ai-superintelligence-accord",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-29",
-      "category": "AI",
-      "entities": [
-        "White House",
-        "Anthropic",
-        "Google",
-        "Meta",
-        "OpenAI",
-        "Nvidia",
-        "xAI"
-      ],
-      "event_type": "policy_agreement",
-      "canonical_summary": "Trump and the CEOs of Anthropic, Google, Meta, OpenAI, Nvidia, and xAI signed a voluntary 'Accord on Super Intelligence' requiring internal safety controls, outside audits, and board review of frontier AI models.",
-      "source_url": "https://www.aljazeera.com/news/2026/9/29/trump-top-tech-firms-sign-accord-to-self-police-ai-development",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ftc-frontier-ai-labs-investigation",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "AI",
-      "entities": [
-        "FTC",
-        "Anthropic",
-        "OpenAI",
-        "METR"
-      ],
-      "event_type": "regulatory_investigation",
-      "canonical_summary": "The FTC is preparing civil investigative demands against Anthropic, OpenAI, and METR, opening a sweeping inquiry into frontier AI labs under its unfair/deceptive practices authority.",
-      "source_url": "https://dailyhodl.com/2026/09/30/ftc-opens-sweeping-probe-of-anthropic-openai-and-other-frontier-ai-labs/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "google-deepmind-gemini-4-argon-release",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "AI",
-      "entities": [
-        "Google DeepMind"
-      ],
-      "event_type": "model_release",
-      "canonical_summary": "Google DeepMind released Gemini 4 Argon in restricted preview, a 1M-token model for long-horizon coding and cyber defense, initially limited to vetted cyber defenders.",
-      "source_url": "https://www.martincid.com/technology-sv/gemini-4-argon-google-deepmind-cyber-defenders-access/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ornl-lugo-quantum-algorithm-fluid-flow",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "Quantum Computing",
-      "entities": [
-        "Oak Ridge National Laboratory"
-      ],
-      "event_type": "algorithm_advance",
-      "canonical_summary": "ORNL researchers unveiled the LuGo algorithm, cutting quantum gate count for a fluid-flow simulation by over 95%, validated across Quantinuum, IBM, and IQM hardware.",
-      "source_url": "https://thequantuminsider.com/2026/09/30/new-quantum-algorithm-targets-bottleneck-in-fluid-flow-modeling/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "vienna-first-in-orbit-quantum-photonic-processor",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-28",
-      "category": "Quantum Computing",
-      "entities": [
-        "University of Vienna",
-        "VCQ"
-      ],
-      "event_type": "scientific_result",
-      "canonical_summary": "University of Vienna researchers reported the first in-orbit operation of a programmable quantum photonic processor on a nanosatellite, demonstrating photon generation and interference in space.",
-      "source_url": "https://phys.org/news/2026-09-quantum-boldly-space.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "hpe-amd-helios-vultr-order-stock-jump",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "US Stock Market",
-      "entities": [
-        "Hewlett Packard Enterprise",
-        "AMD",
-        "Vultr"
-      ],
-      "event_type": "stock_move",
-      "canonical_summary": "HPE shares jumped about 5% to a record high after Vultr placed a $1.2 billion order for AMD Helios AI racks, and HPE raised its networking growth outlook.",
-      "source_url": "https://finance.yahoo.com/technology/ai/articles/hpe-stock-climbs-landing-1-143000700.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "micron-q4-earnings-beat-capex-selloff",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "US Stock Market",
-      "entities": [
-        "Micron"
-      ],
-      "event_type": "earnings",
-      "canonical_summary": "Micron beat Q4 FY2026 estimates with record $54.23B revenue on AI memory demand, but shares dipped after-hours as investors focused on sharply higher planned capex.",
-      "source_url": "https://www.cnbc.com/2026/09/30/micron-mu-q4-earnings-report-2026.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "august-pce-inflation-cools-fed-hike-odds",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "US Stock Market",
-      "entities": [
-        "Federal Reserve",
-        "PCE"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "August PCE inflation data (core +3.0% y/y) came in cooler than expected, cutting odds of an October Fed rate hike to around 35%, even as the Dow fell on lingering yield concerns.",
-      "source_url": "https://www.benzinga.com/markets/economic-data/26/09/62076994/august-pce-inflation-core-fed-preferred-gauge",
-      "material_update_of": null
-    },
-    {
-      "event_id": "cz-eru-2027-energy-price-determinations",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Energy Regulatory Office (ERU)"
-      ],
-      "event_type": "regulatory_decision",
-      "canonical_summary": "The Czech ERU published six 2027 price determinations covering district heating and renewable/biogas/CHP support, the framework for next year's household heating tariffs.",
-      "source_url": "https://eru.gov.cz/eru-vydal-sest-novych-cenovych-vymeru-na-rok-2027",
-      "material_update_of": null
-    },
-    {
-      "event_id": "slovakia-anti-radicalization-school-law-fasttrack",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Slovak government"
-      ],
-      "event_type": "legislation",
-      "canonical_summary": "Slovakia's government fast-tracked a new law establishing a system to identify early radicalization warning signs in schools, after a fatal attack at a school in Staskov.",
-      "source_url": "https://www.teraz.sk/slovensko/vlada-schvalila-skratene-legislativ/996139-clanok.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "ppf-real-estate-telehouse-prague-acquisition",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "PPF Group",
-      "entities": [
-        "PPF Real Estate"
-      ],
-      "event_type": "acquisition",
-      "canonical_summary": "PPF Real Estate agreed to acquire the Telehouse office building in Prague's Dejvice district from BPD Development and Engine Prague Development.",
-      "source_url": "https://www.ppf.eu/en/press-release/ppf-real-estate-rozsiruje-sve-portfolio-o-kancelarskou-budovu-telehouse-v-praze",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-warns-eu-trade-defense-tool",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-29",
-      "category": "China",
-      "entities": [
-        "China Ministry of Commerce",
-        "European Union"
-      ],
-      "event_type": "geopolitical_statement",
-      "canonical_summary": "China's commerce ministry warned of a firm response if the EU adopts a proposed fast-acting trade-defense tool able to cut Chinese firms from the EU market within 24 hours.",
-      "source_url": "https://www.usnews.com/news/world/articles/2026-09-29/china-vows-response-if-eu-introduces-moves-targeting-chinese-trade",
-      "material_update_of": null
-    },
-    {
-      "event_id": "xi-national-day-hardened-taiwan-language",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "China",
-      "entities": [
-        "Xi Jinping",
-        "Taiwan"
-      ],
-      "event_type": "geopolitical_statement",
-      "canonical_summary": "In his National Day address, Xi Jinping used notably harder language on Taiwan, vowing to crack down on separatist forces, days after pressing Washington on the issue.",
-      "source_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/10/01/2003865216",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-financial-product-online-marketing-rules",
-      "reported_date": "2026-10-01",
-      "event_date": "2026-09-30",
-      "category": "China",
-      "entities": [
-        "China financial regulators"
-      ],
-      "event_type": "regulation",
-      "canonical_summary": "New rules from eight Chinese ministries took effect restricting online marketing of financial products, barring unlicensed platforms and influencers from promoting loans and investments.",
-      "source_url": "https://www.sznews.com/news/content/2026-09/30/content_32183340.htm",
-      "material_update_of": null
-    },
-    {
       "event_id": "anthropic-barclays-claude-expansion",
       "reported_date": "2026-10-02",
       "event_date": "2026-10-01",
@@ -12308,6 +12098,95 @@
       "event_type": "policy_expansion",
       "canonical_summary": "Beijing expanded its Hong Kong/Macao professional 'talent endorsement' travel scheme from pilot cities to the entire mainland, letting eligible professionals in science, healthcare, law, education and culture obtain multiple-entry travel endorsements to Hong Kong and Macao; Hong Kong's government says over 118,000 arrivals have already used the scheme.",
       "source_url": "https://www.thestandard.com.hk/news/article/352459/Mainland-expands-Hong-Kong-and-Macao-talent-endorsement-scheme-nationwide",
+      "material_update_of": null
+    },
+    {
+      "event_id": "spacex-claude-distillation-tesla-anthropic-deal",
+      "reported_date": "2026-12-31",
+      "event_date": "2026-12-30",
+      "category": "AI",
+      "entities": [
+        "Anthropic",
+        "SpaceX",
+        "xAI",
+        "Tesla"
+      ],
+      "event_type": "corporate_dispute",
+      "canonical_summary": "The New York Times reported SpaceX engineers used Anthropic's Claude models via distillation to train xAI's Grok for over a year, violating Anthropic's terms; Anthropic cut off and audited SpaceX's access and barred the engineers involved, while Tesla's access was restored and Tesla signed a new long-term agreement with Anthropic.",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-foils-hack-attempt-dec2026",
+      "reported_date": "2026-12-31",
+      "event_date": "2026-12-30",
+      "category": "AI",
+      "entities": [
+        "Anthropic"
+      ],
+      "event_type": "security_incident",
+      "canonical_summary": "Anthropic said it detected and thwarted an attempted hack of its systems, with no evidence of stolen source code, customer/employee data or model weights, days after Google disclosed a separate breach exposing Gemini 4 model source code.",
+      "source_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-amodei-security-top-priority-2027",
+      "reported_date": "2026-12-31",
+      "event_date": "2026-12-30",
+      "category": "AI",
+      "entities": [
+        "Anthropic",
+        "Dario Amodei"
+      ],
+      "event_type": "policy_statement",
+      "canonical_summary": "Anthropic CEO Dario Amodei said the company is making security its top priority for 2027, moving capabilities staff into security roles and backing legislation tying compute availability to security milestones, following a recent wave of attacks on AI labs.",
+      "source_url": "https://www.businesstoday.in/technology/story/having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo-calls-for-ai-security-overhaul-576517-2026-12-31",
+      "material_update_of": null
+    },
+    {
+      "event_id": "eu-iris2-qkd-microsatellite-contract",
+      "reported_date": "2026-12-31",
+      "event_date": "2026-12-17",
+      "category": "Quantum Computing",
+      "entities": [
+        "European Commission",
+        "Thales Alenia Space España",
+        "Indra Espacio",
+        "Hispasat"
+      ],
+      "event_type": "investment",
+      "canonical_summary": "The European Commission awarded a 25 million euro, 42-month contract under the IRIS2 program to a Thales Alenia Space España-led consortium to build and fly a microsatellite pilot validating space-based quantum key distribution for Europe's future quantum-secure communications network.",
+      "source_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "ucsd-quantum-california-innovation-center",
+      "reported_date": "2026-12-31",
+      "event_date": "2026-12-29",
+      "category": "Quantum Computing",
+      "entities": [
+        "UC San Diego",
+        "State of California"
+      ],
+      "event_type": "investment",
+      "canonical_summary": "California awarded UC San Diego's Qualcomm Institute 6 million dollars, part of a 30 million dollar statewide quantum push, to launch the Quantum California Innovation Center giving university researchers shared access to quantum computing systems tied to the San Diego Supercomputer Center.",
+      "source_url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "fed-dec-minutes-hawkish-hike-outlook",
+      "reported_date": "2026-12-31",
+      "event_date": "2026-12-30",
+      "category": "US Stock Market",
+      "entities": [
+        "Federal Reserve",
+        "S&P 500",
+        "Dow Jones",
+        "Nasdaq Composite"
+      ],
+      "event_type": "fed_decision",
+      "canonical_summary": "Minutes from the Fed's December 8-9 meeting showed officials see further rate hikes as 'likely appropriate,' sending stocks down a third straight session: S&P 500 -0.84% to 7,331.44, Dow -493 points (-0.98%) to 49,962.51 (first close below 50,000 in weeks), Nasdaq -0.83%; chip stocks led losses while cybersecurity shares rallied.",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "material_update_of": null
     }
   ]
