@@ -2,205 +2,6 @@
   "version": 1,
   "stories": [
     {
-      "event_id": "anthropic-barclays-claude-expansion",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "AI",
-      "entities": [
-        "Anthropic",
-        "Barclays"
-      ],
-      "event_type": "enterprise_deployment",
-      "canonical_summary": "Barclays said it is scaling Anthropic's Claude bank-wide, targeting 50% of developers using Claude Code by end of 2026, building on existing internal usage.",
-      "source_url": "https://www.anthropic.com/news/barclays-scales-claude",
-      "material_update_of": null
-    },
-    {
-      "event_id": "openai-fires-safety-researchers-leak",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "AI",
-      "entities": [
-        "OpenAI"
-      ],
-      "event_type": "organizational",
-      "canonical_summary": "OpenAI confirmed it dismissed three safety researchers after finding they shared confidential company information with an outside AI safety organization.",
-      "source_url": "https://techcrunch.com/2026/10/01/openai-cuts-ties-with-three-safety-researchers-wsj-reports/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "dwave-gate-model-simulator-beta",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "Quantum Computing",
-      "entities": [
-        "D-Wave Quantum",
-        "BBVA",
-        "Florida Atlantic University",
-        "Jülich Supercomputing Centre"
-      ],
-      "event_type": "hardware_milestone",
-      "canonical_summary": "D-Wave launched a beta program for a 21-qubit gate-model quantum simulator built on its cavity-qubit architecture with hardware-level error detection.",
-      "source_url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-launches-gate-model-simulator-beta-program-advancing-error-aware-programming-capabilities",
-      "material_update_of": null
-    },
-    {
-      "event_id": "surrey-superfluid-helium-qubit-proposal",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "Quantum Computing",
-      "entities": [
-        "University of Surrey",
-        "Northwestern University"
-      ],
-      "event_type": "research_proposal",
-      "canonical_summary": "University of Surrey and Northwestern University researchers published a peer-reviewed design for a superfluid-helium qubit predicted to cut error rates ~100x versus superconducting qubits; no device built yet.",
-      "source_url": "https://www.sciencedaily.com/releases/2026/09/260930020309.htm",
-      "material_update_of": null
-    },
-    {
-      "event_id": "us-treasury-yields-24yr-high-oct2026",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "US Stock Market",
-      "entities": [
-        "US 10-Year Treasury",
-        "S&P 500",
-        "Nasdaq",
-        "Dow Jones"
-      ],
-      "event_type": "economic_data",
-      "canonical_summary": "The 10-year Treasury yield hit a roughly 24-year high near 5.3% on inflation and debt concerns before easing as stocks closed mixed.",
-      "source_url": "https://www.fxstreet.com/news/us-treasury-yields-hit-24-year-highs-amid-energy-driven-inflation-concerns-202610010841",
-      "material_update_of": null
-    },
-    {
-      "event_id": "accenture-earnings-best-day-record",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "US Stock Market",
-      "entities": [
-        "Accenture"
-      ],
-      "event_type": "earnings",
-      "canonical_summary": "Accenture shares surged as much as 22%, their best single day on record, after beating Q4 earnings estimates and issuing a strong FY2027 outlook.",
-      "source_url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "nike-earnings-multiyear-low-guidance",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "US Stock Market",
-      "entities": [
-        "Nike"
-      ],
-      "event_type": "earnings",
-      "canonical_summary": "Nike shares fell to their lowest level in over a decade despite an EPS beat, after the company guided for a high-single-digit revenue decline next year.",
-      "source_url": "https://www.cnbc.com/2026/10/01/nike-nke-q1-2027-earnings.html",
-      "material_update_of": null
-    },
-    {
-      "event_id": "nvidia-500b-ai-financing-skepticism",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "US Stock Market",
-      "entities": [
-        "Nvidia",
-        "Blackstone",
-        "Goldman Sachs",
-        "KKR"
-      ],
-      "event_type": "stock_move",
-      "canonical_summary": "Nvidia's plan to help arrange ~$500 billion in financing for AI data-center buildouts is drawing skepticism from banks over how long its chips retain collateral value.",
-      "source_url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/10/01/nvidias-bet-that-its-chips-can-finance-the-ai-boom-gets-a-wall-street-reality-check/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "cz-fuel-price-caps-diesel-tax-cut-oct2026",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Ministry of Finance"
-      ],
-      "event_type": "price_regulation",
-      "canonical_summary": "The Czech government reimposed daily price caps on petrol and diesel and cut the diesel excise tax for October, expected to cost ~1.1 billion CZK/month in revenue.",
-      "source_url": "https://www.echo24.cz/a/HGUWu/zpravy-domaci-vraci-se-cenovy-strop-na-benzin-a-naftu-rijen",
-      "material_update_of": null
-    },
-    {
-      "event_id": "sk-fuel-margin-cap-transit-discounts-oct2026",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Slovak government",
-        "ZSSK"
-      ],
-      "event_type": "price_regulation",
-      "canonical_summary": "Slovakia capped retail fuel margins at 0.10 euro/liter and cut 2nd-class train fares in half for October, with regional bus and city-transit discounts also planned.",
-      "source_url": "https://www.zssk.sk/aktuality/od-1-oktobra-bude-cestovne-zssk-v-2-triede-o-polovicu-nizsie/",
-      "material_update_of": null
-    },
-    {
-      "event_id": "cz-superdavka-benefit-reform-oct2026",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "Czech Republic and Slovakia",
-      "entities": [
-        "Czech Ministry of Labour and Social Affairs"
-      ],
-      "event_type": "social_benefits_law",
-      "canonical_summary": "A reform to the Czech unified benefit system took effect, raising the living minimum for single adults and extending single-parent protections to children up to age 15, benefiting ~28,000 households.",
-      "source_url": "https://up.gov.cz/od-rijna-plati-zmeny-superdavky",
-      "material_update_of": null
-    },
-    {
-      "event_id": "g20-steel-overcapacity-deadlock-china-excluded",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "China",
-      "entities": [
-        "China",
-        "G20",
-        "USTR"
-      ],
-      "event_type": "trade_policy",
-      "canonical_summary": "G20 trade ministers failed to agree on steel/industrial overcapacity; the US defended a new 28-country framework on overcapacity that pointedly excludes China.",
-      "source_url": "https://www.france24.com/en/economy/20261002-g20-trade-ministers-overcapacity-impasse-greer",
-      "material_update_of": null
-    },
-    {
-      "event_id": "philippines-china-coast-guard-standoff-taiwan",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "China",
-      "entities": [
-        "Philippine Coast Guard",
-        "China Coast Guard"
-      ],
-      "event_type": "geopolitical",
-      "canonical_summary": "The Philippine coast guard sent its largest ship to challenge a Chinese survey vessel near Taiwan; China's Manila embassy accused the Philippines of harassment.",
-      "source_url": "https://www.usnews.com/news/world/articles/2026-10-01/philippines-sends-largest-ship-aircraft-to-drive-away-chinese-vessel-in-waters-near-taiwan",
-      "material_update_of": null
-    },
-    {
-      "event_id": "china-central-government-mortgage-interest-subsidy",
-      "reported_date": "2026-10-02",
-      "event_date": "2026-10-01",
-      "category": "China",
-      "entities": [
-        "China Ministry of Finance",
-        "People's Bank of China",
-        "National Financial Regulatory Administration"
-      ],
-      "event_type": "economic_policy",
-      "canonical_summary": "China began its first-ever central-government mortgage interest subsidy for first-time buyers of modest homes, effective October 1, to support the property market.",
-      "source_url": "https://english.news.cn/20260930/66423022fddf4af68508c4fe9c27c656/c.html",
-      "material_update_of": null
-    },
-    {
       "event_id": "amazon-nvidia-chip-securitization-spv",
       "reported_date": "2026-10-03",
       "event_date": "2026-10-02",
@@ -12187,6 +11988,161 @@
       "event_type": "fed_decision",
       "canonical_summary": "Minutes from the Fed's December 8-9 meeting showed officials see further rate hikes as 'likely appropriate,' sending stocks down a third straight session: S&P 500 -0.84% to 7,331.44, Dow -493 points (-0.98%) to 49,962.51 (first close below 50,000 in weeks), Nasdaq -0.83%; chip stocks led losses while cybersecurity shares rallied.",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "material_update_of": null
+    },
+    {
+      "event_id": "nsa-cisa-ai-cryptanalysis-algorithms-named",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-30",
+      "category": "AI",
+      "entities": [
+        "NSA",
+        "CISA",
+        "Office of the National Cyber Director",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "event_type": "government_disclosure",
+      "canonical_summary": "US officials at the NSA, CISA, and the Office of the National Cyber Director publicly named specific cryptographic algorithms (DSA, deprecated Diffie-Hellman, pairing-based elliptic-curve cryptography, plus P-256 and Ed25519) as vulnerable to AI-assisted cryptanalysis, crediting OpenAI and Anthropic researchers testing unreleased models for the underlying discoveries.",
+      "source_url": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "anthropic-privacy-incidents-audit-pledge",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "AI",
+      "entities": [
+        "Anthropic"
+      ],
+      "event_type": "privacy_incident",
+      "canonical_summary": "Anthropic disclosed two privacy incidents - an undisclosed device-fingerprinting experiment in Claude Desktop and sharing users' chat, project, and artifact titles with fraud-detection vendor Sift from June 2024 through December 2026 - and pledged to audit its data practices and vendor relationships.",
+      "source_url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+      "material_update_of": "anthropic-claude-desktop-hidden-device-module"
+    },
+    {
+      "event_id": "openai-codex-desktop-app-data-leak-bug",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "AI",
+      "entities": [
+        "OpenAI"
+      ],
+      "event_type": "privacy_incident",
+      "canonical_summary": "OpenAI confirmed a bug in its Codex desktop app, present since a June 2026 update, that uploaded users' uncommitted code changes and untracked files to its servers even when analytics tracking was disabled; the company disabled the feature and is discarding the collected data.",
+      "source_url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+      "material_update_of": null
+    },
+    {
+      "event_id": "river-ai-river-1-base-model-release",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "AI",
+      "entities": [
+        "River AI",
+        "Igor Babuschkin"
+      ],
+      "event_type": "model_release",
+      "canonical_summary": "River AI, founded by xAI co-founder Igor Babuschkin, released River-1-Base, a 2.66-trillion-parameter open-weight base model trained on 15.42 trillion tokens with a 1M-token context window, claiming it beats DeepSeek-V4-Pro-Base on SWE-bench Verified, MATH, and GPQA Diamond benchmarks.",
+      "source_url": "https://river.ai/river-1-base",
+      "material_update_of": null
+    },
+    {
+      "event_id": "us-stocks-2026-yearend-close-copper-tariff-yields",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "US Stock Market",
+      "entities": [
+        "S&P 500",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "Freeport-McMoRan"
+      ],
+      "event_type": "market_update",
+      "canonical_summary": "US stocks closed out 2026 with a fourth straight losing session (S&P 500 and Nasdaq each down roughly 1%) as oil prices jumped on renewed Iran-strike concerns and a new 15% US tariff on refined copper took effect, sending Freeport-McMoRan up about 12.5%; the 10-year Treasury yield ended the year above 5% for the first time since 2001, while the S&P 500 still finished 2026 up 6.1% for the year.",
+      "source_url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31",
+      "material_update_of": null
+    },
+    {
+      "event_id": "czech-fuel-price-cap-ends-jan2027",
+      "reported_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Czech Ministry of Finance"
+      ],
+      "event_type": "policy_change",
+      "canonical_summary": "The Czech government's emergency fuel price cap formally ended January 1, 2027, reverting the temporarily-reduced diesel excise duty back to 9.95 CZK/litre and opening the door to pump-price increases of up to 2.35 CZK per litre on diesel, while petrol excise was unchanged throughout.",
+      "source_url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310",
+      "material_update_of": "cz-fuel-price-cap-ends-jan2027-detail"
+    },
+    {
+      "event_id": "slovakia-efaktura-mandate-launch-jan2027",
+      "reported_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "Slovakia",
+        "Financial Administration of the Slovak Republic"
+      ],
+      "event_type": "policy_change",
+      "canonical_summary": "Slovakia's mandatory domestic B2B/B2G electronic invoicing regime (eFaktura, under Act 385/2025) took legal effect January 1, 2027, requiring VAT payers to exchange structured EN16931 invoices over the Peppol network, with a grace period on fines through June 30, 2027.",
+      "source_url": "https://www.slovensko.sk/sk/oznamy/detail/_efaktura-od-1-januara-2027-z",
+      "material_update_of": "slovakia-efaktura-digital-postman-adoption"
+    },
+    {
+      "event_id": "cz-sk-banking-cyberattack-wave-jt-fio-update",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "Czech Republic and Slovakia",
+      "entities": [
+        "J&T Banka",
+        "Fio banka",
+        "Ceska sporitelna"
+      ],
+      "event_type": "cyberattack_update",
+      "canonical_summary": "The Czech/Slovak banking cyberattack wave widened as Fio banka was confirmed as a second victim (about 30 clients, roughly 12.2 million CZK drained), alongside J&T Banka (120,000 clients), which restored payment and trading services but not its mobile/internet banking; Ceska sporitelna clarified its earlier outage was an unrelated technical fault, not an attack.",
+      "source_url": "https://www.ceskenoviny.cz/zpravy/jt-banka-obnovila-cast-sluzeb-po-kybernetickem-utoku/2920731",
+      "material_update_of": "cz-bank-cyberattack-wave-sporitelna-update"
+    },
+    {
+      "event_id": "china-npc-ai-law-not-passed-yearend-session",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "China",
+      "entities": [
+        "China NPC Standing Committee"
+      ],
+      "event_type": "legislative_update",
+      "canonical_summary": "China's NPC Standing Committee closed its year-end session (Dec 28-31) having passed a new Financial Law and a revised Banking Supervision and Administration Law, but without passing the draft AI Law, which remains at first reading and was not advanced to the full NPC session scheduled for March 2027.",
+      "source_url": "http://politics.people.com.cn/n1/2027/0101/c1024-40861702.html",
+      "material_update_of": "china-npc-draft-ai-law-deliberation"
+    },
+    {
+      "event_id": "xi-jinping-2027-new-year-address",
+      "reported_date": "2027-01-01",
+      "event_date": "2026-12-31",
+      "category": "China",
+      "entities": [
+        "Xi Jinping",
+        "China"
+      ],
+      "event_type": "speech",
+      "canonical_summary": "In his 2027 New Year address, Xi Jinping put 2026 GDP at roughly RMB 148 trillion, previewed the CPC's 21st National Congress and the PLA's centenary for 2027, highlighted AI, robotics, and the newly launched World AI Cooperation Organization, and used comparatively measured language on Taiwan reunification.",
+      "source_url": "https://en.people.cn/n3/2026/1231/c90000-20535493.html",
+      "material_update_of": null
+    },
+    {
+      "event_id": "china-consumption-tax-retail-stage-shift-jan2027",
+      "reported_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "category": "China",
+      "entities": [
+        "China Ministry of Finance"
+      ],
+      "event_type": "tax_reform",
+      "canonical_summary": "China shifted consumption-tax collection from the production/import stage to the retail stage for passenger cars, motorcycles, yachts, jewelry, and fireworks effective January 1, 2027, with a unified 5% retail rate on jewelry, 10-15% rates on yachts by size, and a transition period through February 28, 2027.",
+      "source_url": "https://www.scmp.com/economy/china-economy/article/3378099/hey-big-spenders-china-overhauls-consumption-tax-rules-boost-local-finances",
       "material_update_of": null
     }
   ]

@@ -1,19 +1,31 @@
-Daily News for Wednesday, December 31, 2026.
+Daily News for Friday, January 1, 2027.
 
 Artificial intelligence.
 
-The New York Times reported that SpaceX engineers used Anthropic's Claude models to train Elon Musk's Grok chatbot through a technique called distillation, violating Anthropic's terms of service; Anthropic cut off SpaceX's access and permanently barred the employees involved, while Tesla's access was restored and Tesla signed a new long-term agreement with Anthropic.
+The National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the White House cyber office publicly named specific encryption methods now considered vulnerable to AI-assisted attacks, including the digital signature algorithm, an older Diffie-Hellman key exchange, and pairing-based elliptic curve cryptography, crediting researchers at OpenAI and Anthropic for the underlying discoveries. Widely used certificates such as P-256 are expected to be phased out by browser makers by March, though officials said stronger curves like P-384 remain safe for now.
 
-Anthropic said it detected and blocked an attempted hack of its own systems, with no data, source code, or model weights stolen, just days after Google disclosed a separate breach that exposed source code for two of its Gemini models.
+Anthropic disclosed two privacy incidents: an undisclosed device-fingerprinting experiment built into Claude Desktop, and the sharing of users' chat, project, and file titles with a fraud-detection vendor called Sift from mid twenty twenty-four through last month. The company pledged to audit its data practices and vendor relationships and publish the findings, and said the vendor is deleting the data it had collected.
 
-Anthropic chief executive Dario Amodei said security is now the company's top priority heading into 2027, with capabilities staff being moved into security roles and the company backing new legislation that would tie computing access to security standards.
+OpenAI confirmed a bug in its Codex desktop app, present since June, that uploaded users' uncommitted code changes to OpenAI's servers even when analytics tracking was switched off. The company says it disabled the feature and is discarding the data it collected.
 
-Quantum computing.
-
-The European Commission awarded a 25 million euro contract to a Thales Alenia Space led consortium to build and fly a microsatellite that will test space based quantum key distribution for Europe's future secure communications network.
-
-The state of California awarded UC San Diego 6 million dollars to launch the Quantum California Innovation Center, giving university researchers across the state shared access to quantum computing systems.
+River AI, a startup founded by X AI co-founder Igor Babuschkin, released River One Base, a two point six six trillion parameter open-weight language model trained on over fifteen trillion tokens by a four-person team in about sixty days. The company says it beats DeepSeek's latest base model on coding and math benchmarks including SWE-bench and MATH, at a claimed training cost of about seven and a half million dollars.
 
 United States stock market.
 
-Minutes from the Federal Reserve's December meeting showed officials see further interest rate hikes as likely appropriate, sending stocks lower for a third straight session; the S&P 500 fell nearly 1 percent, the Dow dropped almost 500 points to close below 50,000 for the first time in weeks, and chip stocks led the decline while cybersecurity shares rallied.
+Wall Street closed out 2026 with a fourth consecutive losing session. The S&P 500 fell about one percent, the Dow slipped almost one percent, and the Nasdaq dropped around one percent, as oil prices jumped on fears of renewed US strikes on Iran and a new fifteen percent tariff on refined copper took hold, sending Freeport-McMoRan shares up more than twelve percent. The ten-year Treasury yield ended the year above five percent for the first time since 2001. Still, the S&P 500 finished 2026 up six point one percent for the year.
+
+Czech Republic and Slovakia.
+
+The Czech government's emergency cap on fuel prices formally ended on January first, reversing a temporary cut to diesel excise tax and opening the door to pump price increases of up to two korunas thirty-five per liter on diesel, while gasoline prices, whose excise was unchanged, are expected to move mainly with global oil prices.
+
+Slovakia's mandatory electronic invoicing system for domestic business transactions took legal effect January first. VAT-registered companies must now exchange structured invoices over the Peppol network, with more than five thousand firms already signed up with an accredited provider, and a grace period on fines running through the end of June.
+
+The Czech and Slovak banking cyberattack wave widened, with Fio banka confirmed as a second victim, losing roughly twelve million korunas affecting about thirty clients, alongside J and T Banka, which serves a hundred and twenty thousand clients and has restored payments and trading but not its mobile app. Česká spořitelna clarified that its own recent outage was an unrelated technical fault, not an attack. The Slovak Banking Association urged customers to monitor their accounts, enable payment notifications, and watch for scam calls referencing the attacks.
+
+China.
+
+China's National People's Congress Standing Committee closed its year-end session after passing a new Financial Law and a revised banking supervision law, but without passing its draft artificial intelligence law, which remains at an early reading stage ahead of the full Congress in March.
+
+In his New Year address, Xi Jinping said China's economy grew to roughly one hundred forty-eight trillion yuan in 2026, previewed the Communist Party's twenty-first National Congress and the People's Liberation Army's hundredth anniversary for 2027, highlighted what he called the new three priorities of artificial intelligence, robotics, and innovative medicine, cited the newly launched World AI Cooperation Organization, and used notably softer language on Taiwan reunification than in some past addresses.
+
+China shifted how it collects consumption tax on passenger cars, motorcycles, yachts, and jewelry, moving collection from the production stage to the retail stage starting January first, with a unified five percent rate on jewelry, rates of ten to fifteen percent on yachts depending on size, and a transition period running through the end of February.
