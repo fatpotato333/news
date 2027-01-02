@@ -1,31 +1,15 @@
-Daily News for Friday, January 1, 2027.
-
-Artificial intelligence.
-
-The National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the White House cyber office publicly named specific encryption methods now considered vulnerable to AI-assisted attacks, including the digital signature algorithm, an older Diffie-Hellman key exchange, and pairing-based elliptic curve cryptography, crediting researchers at OpenAI and Anthropic for the underlying discoveries. Widely used certificates such as P-256 are expected to be phased out by browser makers by March, though officials said stronger curves like P-384 remain safe for now.
-
-Anthropic disclosed two privacy incidents: an undisclosed device-fingerprinting experiment built into Claude Desktop, and the sharing of users' chat, project, and file titles with a fraud-detection vendor called Sift from mid twenty twenty-four through last month. The company pledged to audit its data practices and vendor relationships and publish the findings, and said the vendor is deleting the data it had collected.
-
-OpenAI confirmed a bug in its Codex desktop app, present since June, that uploaded users' uncommitted code changes to OpenAI's servers even when analytics tracking was switched off. The company says it disabled the feature and is discarding the data it collected.
-
-River AI, a startup founded by X AI co-founder Igor Babuschkin, released River One Base, a two point six six trillion parameter open-weight language model trained on over fifteen trillion tokens by a four-person team in about sixty days. The company says it beats DeepSeek's latest base model on coding and math benchmarks including SWE-bench and MATH, at a claimed training cost of about seven and a half million dollars.
-
-United States stock market.
-
-Wall Street closed out 2026 with a fourth consecutive losing session. The S&P 500 fell about one percent, the Dow slipped almost one percent, and the Nasdaq dropped around one percent, as oil prices jumped on fears of renewed US strikes on Iran and a new fifteen percent tariff on refined copper took hold, sending Freeport-McMoRan shares up more than twelve percent. The ten-year Treasury yield ended the year above five percent for the first time since 2001. Still, the S&P 500 finished 2026 up six point one percent for the year.
+Daily News for Saturday, January 2, 2027.
 
 Czech Republic and Slovakia.
 
-The Czech government's emergency cap on fuel prices formally ended on January first, reversing a temporary cut to diesel excise tax and opening the door to pump price increases of up to two korunas thirty-five per liter on diesel, while gasoline prices, whose excise was unchanged, are expected to move mainly with global oil prices.
+Czech fuel prices jumped at the pump as the government's price caps and a temporary cut to diesel excise tax expired on January first. Some motorway filling stations raised diesel prices by more than two crowns per liter overnight, with the steepest increases concentrated at highway pumps, while stations off major routes held steady for now.
 
-Slovakia's mandatory electronic invoicing system for domestic business transactions took legal effect January first. VAT-registered companies must now exchange structured invoices over the Peppol network, with more than five thousand firms already signed up with an accredited provider, and a grace period on fines running through the end of June.
-
-The Czech and Slovak banking cyberattack wave widened, with Fio banka confirmed as a second victim, losing roughly twelve million korunas affecting about thirty clients, alongside J and T Banka, which serves a hundred and twenty thousand clients and has restored payments and trading but not its mobile app. Česká spořitelna clarified that its own recent outage was an unrelated technical fault, not an attack. The Slovak Banking Association urged customers to monitor their accounts, enable payment notifications, and watch for scam calls referencing the attacks.
+Slovakia raised its minimum wage to nine hundred seventy-two euros a month, up from nine hundred fifteen, with higher required pay for night, weekend, and holiday shifts. The government also overhauled home care benefits, paying the allowance directly to the person needing care, who can now hire up to three rotating caregivers without those caregivers losing eligibility for other income-based support.
 
 China.
 
-China's National People's Congress Standing Committee closed its year-end session after passing a new Financial Law and a revised banking supervision law, but without passing its draft artificial intelligence law, which remains at an early reading stage ahead of the full Congress in March.
+China's most sweeping revision yet of its Trademark Law took effect January first, tightening rules against bad-faith trademark filings and strengthening enforcement against squatted and unused marks, a change that directly affects foreign and European brand owners doing business in China.
 
-In his New Year address, Xi Jinping said China's economy grew to roughly one hundred forty-eight trillion yuan in 2026, previewed the Communist Party's twenty-first National Congress and the People's Liberation Army's hundredth anniversary for 2027, highlighted what he called the new three priorities of artificial intelligence, robotics, and innovative medicine, cited the newly launched World AI Cooperation Organization, and used notably softer language on Taiwan reunification than in some past addresses.
+China's first standalone Healthcare Security Law also took effect January first, making enrollment in basic medical insurance mandatory for citizens who lack other state coverage, reversing the previously voluntary principle as the insurance fund's revenues shrink.
 
-China shifted how it collects consumption tax on passenger cars, motorcycles, yachts, and jewelry, moving collection from the production stage to the retail stage starting January first, with a unified five percent rate on jewelry, rates of ten to fifteen percent on yachts depending on size, and a transition period running through the end of February.
+China ended trade-in subsidies for new gasoline-powered passenger cars effective January first, replacing them with a subsidy worth six percent of the purchase price, capped at roughly thirteen thousand yuan, for electric vehicle buyers who have no vehicle to trade in, while plug-in hybrid and range-extended vehicles lost their annual vehicle tax exemption.
